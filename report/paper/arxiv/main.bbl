@@ -1,4 +1,4 @@
-\begin{thebibliography}{22}
+\begin{thebibliography}{23}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -176,5 +176,10 @@ Jeff Gostick, Mahmoudreza Aghighi, James Hinebaugh, Tom Tranter, Michael~A.
 \newblock \emph{Computing in Science \& Engineering}, 18\penalty0 (4):\penalty0
   60--74, 2016.
 \newblock \doi{10.1109/MCSE.2016.49}.
+
+\bibitem[{Langfuse}(2024)]{langfuse}
+{Langfuse}.
+\newblock Langfuse: open-source {LLM} engineering platform.
+\newblock \url{https://github.com/langfuse/langfuse}, 2024.
 
 \end{thebibliography}
