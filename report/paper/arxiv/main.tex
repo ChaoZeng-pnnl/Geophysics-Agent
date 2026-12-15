@@ -14,7 +14,7 @@
 \usepackage{xcolor}
 \usepackage{microtype}
 \usepackage{listings}
-\lstset{basicstyle=\ttfamily\scriptsize,columns=fullflexible,frame=lines,showstringspaces=false,keywordstyle=\bfseries}
+\lstset{captionpos=t,basicstyle=\ttfamily\scriptsize,columns=fullflexible,frame=lines,showstringspaces=false,keywordstyle=\bfseries}
 \usepackage[section]{placeins}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
@@ -102,7 +102,7 @@ The fourth capability is not a tool but a record. A self-hosted Langfuse~\citep{
 \small
 \caption{System components.}
 \label{tab:components}
-\begin{tabularx}{\textwidth}{@{}llX@{}}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}X@{}}
 \toprule
 Layer & Component & Responsibility \\
 \midrule
