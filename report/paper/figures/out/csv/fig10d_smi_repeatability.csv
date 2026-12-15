@@ -1,0 +1,15 @@
+fluid_version_or_reference,stage_or_label,fraction
+agw,day26,
+agw,day27,
+agw,day33,
+agw,day46,0.1783
+agw,day55,0.193
+bulk,day26,
+bulk,day27,
+bulk,day33,
+bulk,day46,0.1391
+bulk,day55,0.1521
+reference,"col32
+(1 mM)",0.05203603377900962
+reference,"col11
+(10 mM)",0.6506585031671068

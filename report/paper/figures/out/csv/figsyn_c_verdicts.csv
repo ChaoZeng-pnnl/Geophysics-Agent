@@ -1,0 +1,33 @@
+when,variant,scenario,state,verdict
+before the fixes,matched,A_fluid_only,wrong,surface_change_indicated
+before the fixes,matched,B_surface_only,right,surface_change_indicated
+before the fixes,matched,C_both,right,surface_change_indicated
+before the fixes,matched,D_null_noisy,right,fluid_explains
+before the fixes,hf_quarter,A_fluid_only,wrong,surface_change_indicated
+before the fixes,hf_quarter,B_surface_only,right,surface_change_indicated
+before the fixes,hf_quarter,C_both,right,surface_change_indicated
+before the fixes,hf_quarter,D_null_noisy,wrong,surface_change_indicated
+before the fixes,hf_half,A_fluid_only,wrong,surface_change_indicated
+before the fixes,hf_half,B_surface_only,right,surface_change_indicated
+before the fixes,hf_half,C_both,right,surface_change_indicated
+before the fixes,hf_half,D_null_noisy,right,fluid_explains
+before the fixes,hf_equal,A_fluid_only,right,fluid_explains
+before the fixes,hf_equal,B_surface_only,wrong,fluid_explains
+before the fixes,hf_equal,C_both,wrong,fluid_explains
+before the fixes,hf_equal,D_null_noisy,right,fluid_explains
+after,matched,A_fluid_only,right,fluid_explains
+after,matched,B_surface_only,right,surface_change_indicated
+after,matched,C_both,right,surface_change_indicated
+after,matched,D_null_noisy,right,fluid_explains
+after,hf_quarter,A_fluid_only,flagged,surface_change_indicated
+after,hf_quarter,B_surface_only,flagged,surface_change_indicated
+after,hf_quarter,C_both,flagged,fluid_explains
+after,hf_quarter,D_null_noisy,flagged,fluid_explains
+after,hf_half,A_fluid_only,flagged,fluid_explains
+after,hf_half,B_surface_only,flagged,surface_change_indicated
+after,hf_half,C_both,flagged,surface_change_indicated
+after,hf_half,D_null_noisy,flagged,fluid_explains
+after,hf_equal,A_fluid_only,flagged,fluid_explains
+after,hf_equal,B_surface_only,flagged,surface_change_indicated
+after,hf_equal,C_both,flagged,fluid_explains
+after,hf_equal,D_null_noisy,flagged,fluid_explains

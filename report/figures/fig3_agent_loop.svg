@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="780" viewBox="0 0 1180 780" font-family="Helvetica,Arial,sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#37474F"/></marker><marker id="arrowrev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#37474F"/></marker></defs>
+<rect width="1180" height="780" fill="#FFFFFF"/>
+<text x="28" y="34" font-size="17" font-weight="700" fill="#1A2327">Figure 3. Agent orchestration — one question, one bounded tool-calling loop</text>
+<text x="28" y="55" font-size="11.5" fill="#546E7A">LangGraph state graph over a ReAct agent; every numerical claim in the answer originates in a tool result</text>
+<rect x="40" y="76" width="400" height="190" rx="8" ry="8" fill="#FAFAFA" stroke="#B0BEC5" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="52" y="95" font-size="11" font-weight="600" letter-spacing="0.6" fill="#546E7A">REQUEST</text>
+<rect x="470" y="76" width="670" height="470" rx="8" ry="8" fill="#FAFAFA" stroke="#B0BEC5" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="482" y="95" font-size="11" font-weight="600" letter-spacing="0.6" fill="#546E7A">BOUNDED REASONING LOOP</text>
+<rect x="40" y="300" width="400" height="246" rx="8" ry="8" fill="#FAFAFA" stroke="#B0BEC5" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="52" y="319" font-size="11" font-weight="600" letter-spacing="0.6" fill="#546E7A">CALLABLE CAPABILITY SET</text>
+<rect x="40" y="574" width="1100" height="132" rx="8" ry="8" fill="#FAFAFA" stroke="#B0BEC5" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="52" y="593" font-size="11" font-weight="600" letter-spacing="0.6" fill="#546E7A">RESPONSE AND EVIDENCE TRAIL</text>
+<path d="M 240.0 168.0 L 240.0 190.0" fill="none" stroke="#37474F" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 410.0 221.0 L 505.0 221.0 L 505.0 253.0 L 600.0 253.0" fill="none" stroke="#37474F" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="483.2" y="228.0" width="43.6" height="15" rx="3" ry="3" fill="#FFFFFF" fill-opacity="0.92"/><text x="505.0" y="239.0" font-size="9.8" fill="#37474F" text-anchor="middle">invoke</text>
+<path d="M 716.5 182.0 L 716.5 199.0 L 743.5 199.0 L 743.5 216.0" fill="none" stroke="#37474F" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 805.0 290.0 L 805.0 328.0" fill="none" stroke="#37474F" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 620.0 366.0 L 515.0 366.0 L 515.0 352.4 L 410.0 352.4" fill="none" stroke="#37474F" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="498.8" y="350.2" width="32.4" height="15" rx="3" ry="3" fill="#FFFFFF" fill-opacity="0.92"/><text x="515.0" y="361.2" font-size="9.8" fill="#37474F" text-anchor="middle">call</text>
+<path d="M 410.0 374.8 L 490.0 375.0 L 490.0 455.0 L 600.0 455.2" fill="none" stroke="#37474F" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<path d="M 410.0 426.0 L 512.0 426.0 L 512.0 470.0 L 600.0 470.4" fill="none" stroke="#37474F" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<path d="M 410.0 481.0 L 534.0 481.0 L 534.0 486.0 L 600.0 485.6" fill="none" stroke="#37474F" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<path d="M 410.0 521.0 L 556.0 521.0 L 556.0 501.0 L 600.0 500.8" fill="none" stroke="#37474F" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<path d="M 1010.0 478.0 L 1062.0 478.0 L 1062.0 253.0 L 1010.0 253.0" fill="none" stroke="#37474F" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="1031.8" y="356.5" width="60.4" height="15" rx="3" ry="3" fill="#FFFFFF" fill-opacity="0.92"/><text x="1062.0" y="367.5" font-size="9.8" fill="#37474F" text-anchor="middle">next step</text>
+<path d="M 620.0 392.6 L 452.0 393.0 L 452.0 592.0 L 250.0 592.0 L 250.0 610.0" fill="none" stroke="#37474F" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="441.4" y="509.3" width="21.2" height="15" rx="3" ry="3" fill="#FFFFFF" fill-opacity="0.92"/><text x="452.0" y="520.3" font-size="9.8" fill="#37474F" text-anchor="middle">no</text>
+<path d="M 410.0 648.0 L 450.0 648.0" fill="none" stroke="#37474F" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M 750.0 648.0 L 790.0 648.0" fill="none" stroke="#37474F" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="70" y="106" width="340" height="62" rx="5" ry="5" fill="#FFF3E0" stroke="#E65100" stroke-width="1.6"/>
+<text x="240.0" y="132.6" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#4E2600" text-anchor="middle">POST /agent/query</text><text x="240.0" y="147.1" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#4E2600" text-anchor="middle">question · thread_id · expertise level</text>
+<rect x="70" y="190" width="340" height="62" rx="5" ry="5" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.6"/>
+<text x="240.0" y="216.6" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#14401A" text-anchor="middle">LangGraph state</text><text x="240.0" y="231.1" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#14401A" text-anchor="middle">messages · expertise · tool metadata</text>
+<rect x="510" y="106" width="590" height="76" rx="5" ry="5" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.6"/>
+<text x="805.0" y="132.3" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#14401A" text-anchor="middle">System prompt — role, tool contract, guardrails</text><text x="805.0" y="146.9" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#14401A" text-anchor="middle">cell-constant convention · series-level tool preference ·</text><text x="805.0" y="161.4" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#14401A" text-anchor="middle">artifact handling · scientific guardrails · response format</text>
+<rect x="600" y="216" width="410" height="74" rx="5" ry="5" fill="#ECEFF1" stroke="#455A64" stroke-width="1.6"/>
+<text x="805.0" y="241.3" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#20292E" text-anchor="middle">Reasoning model</text><text x="805.0" y="255.9" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#20292E" text-anchor="middle">Claude Sonnet 5.5 on Amazon Bedrock</text><text x="805.0" y="270.4" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#20292E" text-anchor="middle">history trimmed to recent human turns</text>
+<polygon points="638.0,328 972.0,328 990,366.0 972.0,404 638.0,404 620,366.0" fill="#FCE4EC" stroke="#AD1457" stroke-width="1.6"/>
+<text x="805.0" y="361.6" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#5C0A2E" text-anchor="middle">Tool call needed?</text><text x="805.0" y="376.1" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#5C0A2E" text-anchor="middle">recursion limit 150 steps</text>
+<rect x="600" y="440" width="410" height="76" rx="5" ry="5" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.6"/>
+<text x="805.0" y="466.3" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#14401A" text-anchor="middle">Observation</text><text x="805.0" y="480.9" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#14401A" text-anchor="middle">tool result summarised into the transcript;</text><text x="805.0" y="495.4" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#14401A" text-anchor="middle">truncation signals trigger artifact inspection</text>
+<rect x="70" y="330" width="340" height="56" rx="5" ry="5" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="1.6"/>
+<text x="240.0" y="353.6" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#3A0D53" text-anchor="middle">Characterization tools</text><text x="240.0" y="368.1" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#3A0D53" text-anchor="middle">QC · fitting · features · series batch</text>
+<rect x="70" y="398" width="340" height="56" rx="5" ry="5" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="1.6"/>
+<text x="240.0" y="421.6" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#3A0D53" text-anchor="middle">Modeling tools</text><text x="240.0" y="436.1" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#3A0D53" text-anchor="middle">PHREEQC · OpenPNM · mechanism</text>
+<rect x="70" y="466" width="340" height="30" rx="5" ry="5" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="1.6"/>
+<text x="240.0" y="483.9" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#3A0D53" text-anchor="middle">Literature search (keyword / neural / hybrid)</text>
+<rect x="70" y="506" width="340" height="30" rx="5" ry="5" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="1.6"/>
+<text x="240.0" y="523.9" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#3A0D53" text-anchor="middle">Sandbox — analysis and visualization engines</text>
+<rect x="90" y="610" width="320" height="76" rx="5" ry="5" fill="#FFF3E0" stroke="#E65100" stroke-width="1.6"/>
+<text x="250.0" y="636.3" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#4E2600" text-anchor="middle">Final message to the user</text><text x="250.0" y="650.9" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#4E2600" text-anchor="middle">tool calls hidden; every figure and</text><text x="250.0" y="665.4" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#4E2600" text-anchor="middle">number traced to a tool result</text>
+<rect x="450" y="610" width="300" height="76" rx="5" ry="5" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.6"/>
+<text x="600.0" y="636.3" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#14401A" text-anchor="middle">Figures</text><text x="600.0" y="650.9" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#14401A" text-anchor="middle">rendered in the sandbox,</text><text x="600.0" y="665.4" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#14401A" text-anchor="middle">captioned with run or series</text>
+<rect x="790" y="610" width="300" height="76" rx="5" ry="5" fill="#ECEFF1" stroke="#455A64" stroke-width="1.6"/>
+<text x="940.0" y="636.3" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="600" fill="#20292E" text-anchor="middle">Langfuse trace + review items</text><text x="940.0" y="650.9" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#20292E" text-anchor="middle">per-request spans, tags,</text><text x="940.0" y="665.4" font-family="Helvetica,Arial,sans-serif" font-size="10.0" font-weight="400" fill="#20292E" text-anchor="middle">flagged fits surfaced to the user</text>
+<text x="60" y="742" font-size="10" fill="#607D8B">The step budget is deliberate: a single multi-run question spends 40–50 steps, and the library default of 50 discarded completed work.</text>
+<text x="60" y="756" font-size="10" fill="#607D8B">Series-level tools (qc_series, fit_series, features_series) exist so that a time series is one call rather than one call per run.</text>
+</svg>

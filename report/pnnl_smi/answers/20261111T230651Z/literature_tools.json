@@ -1,0 +1,50 @@
+[
+ {
+  "name": "search_hybrid",
+  "input": {
+   "question": "spectral induced polarization response to iron sulfide or iron oxide precipitation chargeability relaxation time",
+   "size": 10
+  }
+ },
+ {
+  "name": "search_hybrid",
+  "input": {
+   "question": "column experiment iron precipitation induced polarization Fe(II) oxidation ferrihydrite goethite SIP",
+   "size": 10
+  }
+ },
+ {
+  "name": "search_hybrid",
+  "input": {
+   "question": "relaxation time and pore size or grain size of metallic minerals pyrite magnetite Cole-Cole",
+   "size": 10
+  }
+ },
+ {
+  "name": "search_keyword",
+  "input": {
+   "terms": [
+    "induced polarization",
+    "iron",
+    "precipitation",
+    "chargeability"
+   ],
+   "size": 10
+  }
+ },
+ {
+  "name": "search_hybrid",
+  "input": {
+   "question": "iron oxide precipitation decreases or increases relaxation time; Fe(III) hydroxide coating pore throat SIP sand column",
+   "size": 8
+  }
+ },
+ {
+  "name": "search_hybrid",
+  "input": {
+   "question": "Ntarlagiannis FeS precipitation SIP relaxation time interpretation particle size, Fe sulfide biomineralization",
+   "size": 6,
+   "chunk_type": "text"
+  }
+ }
+]

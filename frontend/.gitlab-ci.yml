@@ -1,0 +1,54 @@
+variables:
+  IMAGE_NAME: sip-frontend
+  IMAGE_TAG: latest
+  DOCKERFILE_PATH: Dockerfile
+  AWS_ACCOUNT_ID: "096429910977"
+  ECR_REGISTRY: $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com
+  FULL_IMAGE_REF: $ECR_REGISTRY/$IMAGE_NAME:$IMAGE_TAG
+  ECS_CLUSTER: sip-cluster-dev
+  ECS_SERVICE: sip-frontend-dev
+
+.runner_tags:
+  tags:
+    - forge
+
+stages:
+  - build-and-push
+  - deploy
+
+build-and-push-docker-image-ecr:
+  image:
+    name: gcr.io/kaniko-project/executor:debug
+    entrypoint: [""]
+  extends:
+    .runner_tags
+  stage: build-and-push
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+      variables:
+        REGISTRY_IMAGE: $FULL_IMAGE_REF
+  script:
+    - mkdir -p /kaniko/.docker
+    - echo '{"credsStore":"ecr-login"}' > /kaniko/.docker/config.json
+    - /kaniko/executor
+      --context "${CI_PROJECT_DIR}"
+      --dockerfile "${CI_PROJECT_DIR}/${DOCKERFILE_PATH}"
+      --destination "${REGISTRY_IMAGE}"
+
+deploy-ecs:
+  image:
+    name: amazon/aws-cli
+    entrypoint: [""]
+  extends:
+    .runner_tags
+  stage: deploy
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+      variables:
+        CLUSTER: $ECS_CLUSTER
+        SERVICE: $ECS_SERVICE
+  script:
+    - aws ecs update-service
+      --cluster $CLUSTER
+      --service $SERVICE
+      --force-new-deployment

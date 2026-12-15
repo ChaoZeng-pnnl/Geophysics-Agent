@@ -1,0 +1,2056 @@
+{
+ "fig3_tau": [
+  {
+   "spread": 0.049999999999999996,
+   "tau_mean_s": 0.0029666625,
+   "tau_peak_s": 0.0029430949,
+   "c": 0.99707332
+  },
+  {
+   "spread": 0.05930067540220754,
+   "tau_mean_s": 0.0029695148,
+   "tau_peak_s": 0.0029364074,
+   "c": 0.99589897
+  },
+  {
+   "spread": 0.07033140206315962,
+   "tau_mean_s": 0.0029735256,
+   "tau_peak_s": 0.0029270415,
+   "c": 0.9942617
+  },
+  {
+   "spread": 0.08341399288659158,
+   "tau_mean_s": 0.0029791646,
+   "tau_peak_s": 0.0029139477,
+   "c": 0.99198675
+  },
+  {
+   "spread": 0.09893012232339628,
+   "tau_mean_s": 0.0029870913,
+   "tau_peak_s": 0.0028956876,
+   "c": 0.98884039
+  },
+  {
+   "spread": 0.1173324614280082,
+   "tau_mean_s": 0.0029982309,
+   "tau_peak_s": 0.0028703114,
+   "c": 0.98451621
+  },
+  {
+   "spread": 0.13915788418568703,
+   "tau_mean_s": 0.0030138795,
+   "tau_peak_s": 0.0028352173,
+   "c": 0.97862345
+  },
+  {
+   "spread": 0.16504313039506832,
+   "tau_mean_s": 0.0030358505,
+   "tau_peak_s": 0.0027870136,
+   "c": 0.97068281
+  },
+  {
+   "spread": 0.19574338205844316,
+   "tau_mean_s": 0.0030666748,
+   "tau_peak_s": 0.0027214261,
+   "c": 0.96013754
+  },
+  {
+   "spread": 0.23215429523156061,
+   "tau_mean_s": 0.0031098733,
+   "tau_peak_s": 0.002633343,
+   "c": 0.94639002
+  },
+  {
+   "spread": 0.27533813009510066,
+   "tau_mean_s": 0.0031703209,
+   "tau_peak_s": 0.0025171366,
+   "c": 0.92887232
+  },
+  {
+   "spread": 0.32655474157240716,
+   "tau_mean_s": 0.0032547225,
+   "tau_peak_s": 0.0023674563,
+   "c": 0.90715163
+  },
+  {
+   "spread": 0.38729833462074165,
+   "tau_mean_s": 0.003372209,
+   "tau_peak_s": 0.0021806503,
+   "c": 0.88105717
+  },
+  {
+   "spread": 0.4593410565032031,
+   "tau_mean_s": 0.0035350411,
+   "tau_peak_s": 0.0019567676,
+   "c": 0.85079701
+  },
+  {
+   "spread": 0.5447846978120705,
+   "tau_mean_s": 0.0037593481,
+   "tau_peak_s": 0.001701609,
+   "c": 0.81702112
+  },
+  {
+   "spread": 0.646122010580866,
+   "tau_mean_s": 0.004065736,
+   "tau_peak_s": 0.0014276973,
+   "c": 0.78078857
+  },
+  {
+   "spread": 0.766309432393553,
+   "tau_mean_s": 0.0044794584,
+   "tau_peak_s": 0.0011528879,
+   "c": 0.74342211
+  },
+  {
+   "spread": 0.9088533381603999,
+   "tau_mean_s": 0.0050297185,
+   "tau_peak_s": 0.00089631818,
+   "c": 0.70627916
+  },
+  {
+   "spread": 1.0779123358892524,
+   "tau_mean_s": 0.0057476703,
+   "tau_peak_s": 0.00067327324,
+   "c": 0.67051502
+  },
+  {
+   "spread": 1.2784185908520773,
+   "tau_mean_s": 0.0066629609,
+   "tau_peak_s": 0.00049166096,
+   "c": 0.63692568
+  },
+  {
+   "spread": 1.5162217176853316,
+   "tau_mean_s": 0.0077992222,
+   "tau_peak_s": 0.000351734,
+   "c": 0.60591532
+  },
+  {
+   "spread": 1.7982594383647084,
+   "tau_mean_s": 0.0091695329,
+   "tau_peak_s": 0.00024842336,
+   "c": 0.57756697
+  },
+  {
+   "spread": 2.1327599848684327,
+   "tau_mean_s": 0.010773093,
+   "tau_peak_s": 0.00017438332,
+   "c": 0.55175656
+  },
+  {
+   "spread": 2.5294821514699986,
+   "tau_mean_s": 0.012593992,
+   "tau_peak_s": 0.00012228389,
+   "c": 0.52825731
+  },
+  {
+   "spread": 3.0,
+   "tau_mean_s": 0.014602196,
+   "tau_peak_s": 8.5959097e-05,
+   "c": 0.50681129
+  }
+ ],
+ "fig4": {
+  "col32_1mMNaCl": {
+   "residual_sigma": {
+    "generic defaults": {
+     "tau_s": 168.1653,
+     "chargeability": -16.9447,
+     "predicted_c": 0.91771575
+    },
+    "radius only": {
+     "tau_s": -1.0355,
+     "chargeability": -11.9347,
+     "predicted_c": 0.91807195
+    },
+    "full calibration": {
+     "tau_s": -0.4612,
+     "chargeability": -0.343,
+     "predicted_c": 0.9184941
+    }
+   },
+   "c_vs_spread": [
+    {
+     "spread": 0.049999999999999996,
+     "c": 0.99707332
+    },
+    {
+     "spread": 0.05956266782606652,
+     "c": 0.99586313
+    },
+    {
+     "spread": 0.07095422797116681,
+     "c": 0.99416149
+    },
+    {
+     "spread": 0.08452446223003214,
+     "c": 0.99177745
+    },
+    {
+     "spread": 0.10069004933968619,
+     "c": 0.98845397
+    },
+    {
+     "spread": 0.11994735924419955,
+     "c": 0.98385237
+    },
+    {
+     "spread": 0.14288769430552253,
+     "c": 0.97753971
+    },
+    {
+     "spread": 0.17021544544704753,
+     "c": 0.96898551
+    },
+    {
+     "spread": 0.2027697207205688,
+     "c": 0.95757794
+    },
+    {
+     "spread": 0.24155011040927038,
+     "c": 0.94267144
+    },
+    {
+     "spread": 0.2877473797931413,
+     "c": 0.92367481
+    },
+    {
+     "spread": 0.3427800320087976,
+     "c": 0.90017821
+    },
+    {
+     "spread": 0.4083378636789693,
+     "c": 0.87209808
+    },
+    {
+     "spread": 0.48643385070232165,
+     "c": 0.83979793
+    },
+    {
+     "spread": 0.5794659573747363,
+     "c": 0.80413134
+    },
+    {
+     "spread": 0.6902907667125009,
+     "c": 0.76636329
+    },
+    {
+     "spread": 0.8223111928219494,
+     "c": 0.72796558
+    },
+    {
+     "spread": 0.9795809685542064,
+     "c": 0.69034237
+    },
+    {
+     "spread": 1.1669291167746143,
+     "c": 0.65458796
+    },
+    {
+     "spread": 1.390108227180231,
+     "c": 0.62136696
+    },
+    {
+     "spread": 1.6559710915563666,
+     "c": 0.59093668
+    },
+    {
+     "spread": 1.9726811211188122,
+     "c": 0.56325919
+    },
+    {
+     "spread": 2.3499630068790465,
+     "c": 0.53813047
+    },
+    {
+     "spread": 2.799401319645623,
+     "c": 0.51528028
+    },
+    {
+     "spread": 3.33479621827809,
+     "c": 0.49443212
+    },
+    {
+     "spread": 3.972587188338415,
+     "c": 0.47533181
+    },
+    {
+     "spread": 4.732357822181772,
+     "c": 0.45775736
+    },
+    {
+     "spread": 5.637437139934007,
+     "c": 0.44151962
+    },
+    {
+     "spread": 6.7156159151243955,
+     "c": 0.42645904
+    },
+    {
+     "spread": 7.999999999999999,
+     "c": 0.41244146
+    }
+   ],
+   "measured_c": 0.5626355177212395,
+   "measured_c_std": 0.0154305432599276,
+   "calibration": {
+    "column": "col32_1mMNaCl",
+    "n_runs": 3,
+    "pore_radius_m": 2.774e-06,
+    "pore_radius_std_m": 5.38e-08,
+    "pore_radius_spread_fraction": 0.3,
+    "porosity": 0.35,
+    "surface_conductance_s": 5.701e-09,
+    "surface_conductance_std_s": 2.99e-10,
+    "surface_diffusivity_m2_s": 1.3e-09,
+    "ionic_strength_mol_l": 0.001,
+    "fluid_conductivity_s_m": 0.010948,
+    "reduced_chi_square": 0.98,
+    "held_parameter": "surface_diffusivity_m2_s",
+    "notes": [
+     "surface_diffusivity_m2_s was held at 1.3e-09 m^2/s, not recovered. Two observables cannot determine three parameters -- tau constrains r^2/D_eff and chargeability constrains Sigma_s/r -- so the radius and surface conductance here are conditional on that value. An independent pore radius would break the degeneracy properly.",
+     "Sigma_s is 3.6x the scaled default here. Compare against Sigma_s_ref*sqrt(I/I_ref) = 1.58e-09 S at this ionic strength, not against the 5e-09 reference value itself.",
+     "The default 10 um radius gives a tau about 12x too long on this column.",
+     "It reproduces tau and m but not the spectral shape: the model predicts Cole-Cole c = 0.92 against a measured 0.56 +/- 0.02. Fitting the pore-size spread (fit_distribution_width) reaches c = 0.64 only by giving up tau and m (reduced chi2 13.6) while D_eff is held; an independent radius would be needed to free D_eff and test whether the shape can be matched."
+    ]
+   }
+  },
+  "col11_10mMNaCl": {
+   "residual_sigma": {
+    "generic defaults": {
+     "tau_s": -1.4426,
+     "chargeability": -1.4072,
+     "predicted_c": 0.91758668
+    },
+    "radius only": {
+     "tau_s": -0.1421,
+     "chargeability": -1.4421,
+     "predicted_c": 0.91756774
+    },
+    "full calibration": {
+     "tau_s": -0.0379,
+     "chargeability": 0.3311,
+     "predicted_c": 0.91827449
+    }
+   },
+   "c_vs_spread": [
+    {
+     "spread": 0.049999999999999996,
+     "c": 0.99707303
+    },
+    {
+     "spread": 0.05956266782606652,
+     "c": 0.99586255
+    },
+    {
+     "spread": 0.07095422797116681,
+     "c": 0.99416033
+    },
+    {
+     "spread": 0.08452446223003214,
+     "c": 0.99177515
+    },
+    {
+     "spread": 0.10069004933968619,
+     "c": 0.98844942
+    },
+    {
+     "spread": 0.11994735924419955,
+     "c": 0.98384349
+    },
+    {
+     "spread": 0.14288769430552253,
+     "c": 0.97752255
+    },
+    {
+     "spread": 0.17021544544704753,
+     "c": 0.96895285
+    },
+    {
+     "spread": 0.2027697207205688,
+     "c": 0.95751705
+    },
+    {
+     "spread": 0.24155011040927038,
+     "c": 0.94256099
+    },
+    {
+     "spread": 0.2877473797931413,
+     "c": 0.92348143
+    },
+    {
+     "spread": 0.3427800320087976,
+     "c": 0.89985467
+    },
+    {
+     "spread": 0.4083378636789693,
+     "c": 0.87158724
+    },
+    {
+     "spread": 0.48643385070232165,
+     "c": 0.83904879
+    },
+    {
+     "spread": 0.5794659573747363,
+     "c": 0.80313258
+    },
+    {
+     "spread": 0.6902907667125009,
+     "c": 0.76519117
+    },
+    {
+     "spread": 0.8223111928219494,
+     "c": 0.72682658
+    },
+    {
+     "spread": 0.9795809685542064,
+     "c": 0.68957794
+    },
+    {
+     "spread": 1.1669291167746143,
+     "c": 0.65462054
+    },
+    {
+     "spread": 1.390108227180231,
+     "c": 0.62260402
+    },
+    {
+     "spread": 1.6559710915563666,
+     "c": 0.59368031
+    },
+    {
+     "spread": 1.9726811211188122,
+     "c": 0.56766068
+    },
+    {
+     "spread": 2.3499630068790465,
+     "c": 0.54419544
+    },
+    {
+     "spread": 2.799401319645623,
+     "c": 0.52290448
+    },
+    {
+     "spread": 3.33479621827809,
+     "c": 0.50344446
+    },
+    {
+     "spread": 3.972587188338415,
+     "c": 0.48553062
+    },
+    {
+     "spread": 4.732357822181772,
+     "c": 0.4689354
+    },
+    {
+     "spread": 5.637437139934007,
+     "c": 0.45347898
+    },
+    {
+     "spread": 6.7156159151243955,
+     "c": 0.43901874
+    },
+    {
+     "spread": 7.999999999999999,
+     "c": 0.42544038
+    }
+   ],
+   "measured_c": 0.39346348511038565,
+   "measured_c_std": 0.028471377128455537,
+   "calibration": {
+    "column": "col11_10mMNaCl",
+    "n_runs": 6,
+    "pore_radius_m": 1.374e-05,
+    "pore_radius_std_m": 1.07e-06,
+    "pore_radius_spread_fraction": 0.3,
+    "porosity": 0.35,
+    "surface_conductance_s": 1.273e-07,
+    "surface_conductance_std_s": 3.71e-08,
+    "surface_diffusivity_m2_s": 1.3e-09,
+    "ionic_strength_mol_l": 0.01,
+    "fluid_conductivity_s_m": 0.104527,
+    "reduced_chi_square": 0.63,
+    "held_parameter": "surface_diffusivity_m2_s",
+    "notes": [
+     "surface_diffusivity_m2_s was held at 1.3e-09 m^2/s, not recovered. Two observables cannot determine three parameters -- tau constrains r^2/D_eff and chargeability constrains Sigma_s/r -- so the radius and surface conductance here are conditional on that value. An independent pore radius would break the degeneracy properly.",
+     "Sigma_s is 25x the default at this ionic strength.",
+     "This column's chargeability varies 65% between runs, so it constrains the calibration loosely; the fit is good because the uncertainty is wide.",
+     "It reproduces tau and m but not the spectral shape: measured Cole-Cole c is 0.39 +/- 0.03, broader than any single lognormal pore population in this model produces (floor about 0.43). More than one polarization mechanism, or one not set by pore size, is indicated."
+    ]
+   }
+  }
+ },
+ "fig5_axis": {
+  "best": {
+   "pore_volumes_per_day": 0.058008,
+   "pore_volumes_at_day_zero": 1.385031,
+   "formation_factor": 8.4305,
+   "rms_log_residual": 0.1972,
+   "relative_scatter_pct": 21.8,
+   "n_points_matched": 12,
+   "n_starting_points": 48,
+   "converged": true,
+   "is_a_measurement": false,
+   "interpretation": "PV = 1.385 + 0.0580 x day aligns the two records, implying a formation factor of 8.43 and matching 12 stages to about +/-22%. This is an inference from curve shape; a recorded flow rate should replace it wherever one exists.",
+   "limitations": [
+    "Inferred by matching the shape of two curves, not read from a flow record. Every pore volume assigned to a SIP stage through it carries the scatter above, and so does anything fitted to the fluid chemistry it attaches.",
+    "It assumes the bulk and effluent conductivities track each other through a single formation factor, which fails if the column develops a gradient or if surface conduction contributes materially to the bulk value."
+   ]
+  },
+  "bootstrap": [
+   {
+    "pore_volumes_per_day": 0.055792,
+    "pore_volumes_at_day_zero": 0.732667,
+    "formation_factor": 9.5525
+   },
+   {
+    "pore_volumes_per_day": 0.056075,
+    "pore_volumes_at_day_zero": 0.723719,
+    "formation_factor": 9.5913
+   },
+   {
+    "pore_volumes_per_day": 0.039607,
+    "pore_volumes_at_day_zero": 3.046556,
+    "formation_factor": 3.3322
+   },
+   {
+    "pore_volumes_per_day": 0.048133,
+    "pore_volumes_at_day_zero": 1.845131,
+    "formation_factor": 7.3972
+   },
+   {
+    "pore_volumes_per_day": 0.030805,
+    "pore_volumes_at_day_zero": 2.326893,
+    "formation_factor": 4.8875
+   },
+   {
+    "pore_volumes_per_day": 0.070656,
+    "pore_volumes_at_day_zero": 0.5781,
+    "formation_factor": 9.5268
+   },
+   {
+    "pore_volumes_per_day": 0.062055,
+    "pore_volumes_at_day_zero": 0.0,
+    "formation_factor": 9.5396
+   },
+   {
+    "pore_volumes_per_day": 0.048032,
+    "pore_volumes_at_day_zero": 0.965139,
+    "formation_factor": 9.5798
+   },
+   {
+    "pore_volumes_per_day": 0.05332,
+    "pore_volumes_at_day_zero": 0.849371,
+    "formation_factor": 9.6676
+   },
+   {
+    "pore_volumes_per_day": 0.03162,
+    "pore_volumes_at_day_zero": 2.322598,
+    "formation_factor": 5.3592
+   },
+   {
+    "pore_volumes_per_day": 0.048206,
+    "pore_volumes_at_day_zero": 1.256158,
+    "formation_factor": 9.456
+   },
+   {
+    "pore_volumes_per_day": 0.059718,
+    "pore_volumes_at_day_zero": 0.700241,
+    "formation_factor": 9.5265
+   },
+   {
+    "pore_volumes_per_day": 0.061766,
+    "pore_volumes_at_day_zero": 0.0,
+    "formation_factor": 9.5858
+   },
+   {
+    "pore_volumes_per_day": 0.027746,
+    "pore_volumes_at_day_zero": 2.43319,
+    "formation_factor": 4.837
+   },
+   {
+    "pore_volumes_per_day": 0.065424,
+    "pore_volumes_at_day_zero": 0.721582,
+    "formation_factor": 9.7351
+   },
+   {
+    "pore_volumes_per_day": 0.052169,
+    "pore_volumes_at_day_zero": 0.978375,
+    "formation_factor": 9.5954
+   },
+   {
+    "pore_volumes_per_day": 0.048358,
+    "pore_volumes_at_day_zero": 1.190954,
+    "formation_factor": 8.8574
+   },
+   {
+    "pore_volumes_per_day": 0.059587,
+    "pore_volumes_at_day_zero": 1.386983,
+    "formation_factor": 7.5087
+   },
+   {
+    "pore_volumes_per_day": 0.055887,
+    "pore_volumes_at_day_zero": 0.727922,
+    "formation_factor": 9.7161
+   },
+   {
+    "pore_volumes_per_day": 0.049803,
+    "pore_volumes_at_day_zero": 1.133136,
+    "formation_factor": 8.9794
+   },
+   {
+    "pore_volumes_per_day": 0.030121,
+    "pore_volumes_at_day_zero": 2.378663,
+    "formation_factor": 5.4189
+   },
+   {
+    "pore_volumes_per_day": 0.044204,
+    "pore_volumes_at_day_zero": 1.235489,
+    "formation_factor": 9.3691
+   },
+   {
+    "pore_volumes_per_day": 0.028161,
+    "pore_volumes_at_day_zero": 2.410269,
+    "formation_factor": 4.7941
+   },
+   {
+    "pore_volumes_per_day": 0.049435,
+    "pore_volumes_at_day_zero": 1.209368,
+    "formation_factor": 9.6094
+   },
+   {
+    "pore_volumes_per_day": 0.047756,
+    "pore_volumes_at_day_zero": 0.973165,
+    "formation_factor": 9.6037
+   },
+   {
+    "pore_volumes_per_day": 0.048476,
+    "pore_volumes_at_day_zero": 1.231256,
+    "formation_factor": 9.7161
+   },
+   {
+    "pore_volumes_per_day": 0.048439,
+    "pore_volumes_at_day_zero": 1.832896,
+    "formation_factor": 7.1706
+   },
+   {
+    "pore_volumes_per_day": 0.029657,
+    "pore_volumes_at_day_zero": 2.381025,
+    "formation_factor": 4.9818
+   },
+   {
+    "pore_volumes_per_day": 0.040642,
+    "pore_volumes_at_day_zero": 1.477552,
+    "formation_factor": 9.5417
+   },
+   {
+    "pore_volumes_per_day": 0.074934,
+    "pore_volumes_at_day_zero": 0.158873,
+    "formation_factor": 9.5132
+   },
+   {
+    "pore_volumes_per_day": 0.042924,
+    "pore_volumes_at_day_zero": 1.311915,
+    "formation_factor": 9.5609
+   },
+   {
+    "pore_volumes_per_day": 0.050494,
+    "pore_volumes_at_day_zero": 2.478235,
+    "formation_factor": 3.6909
+   },
+   {
+    "pore_volumes_per_day": 0.029869,
+    "pore_volumes_at_day_zero": 2.379364,
+    "formation_factor": 5.2654
+   },
+   {
+    "pore_volumes_per_day": 0.055685,
+    "pore_volumes_at_day_zero": 0.735807,
+    "formation_factor": 9.56
+   },
+   {
+    "pore_volumes_per_day": 0.049157,
+    "pore_volumes_at_day_zero": 1.804183,
+    "formation_factor": 8.464
+   },
+   {
+    "pore_volumes_per_day": 0.047752,
+    "pore_volumes_at_day_zero": 1.252398,
+    "formation_factor": 9.7251
+   },
+   {
+    "pore_volumes_per_day": 0.030292,
+    "pore_volumes_at_day_zero": 2.385935,
+    "formation_factor": 5.6598
+   },
+   {
+    "pore_volumes_per_day": 0.048828,
+    "pore_volumes_at_day_zero": 1.817328,
+    "formation_factor": 7.8771
+   },
+   {
+    "pore_volumes_per_day": 0.061592,
+    "pore_volumes_at_day_zero": 1.277505,
+    "formation_factor": 8.7662
+   },
+   {
+    "pore_volumes_per_day": 0.048778,
+    "pore_volumes_at_day_zero": 1.174142,
+    "formation_factor": 8.8084
+   }
+  ],
+  "stage_pore_volumes": {
+   "pre": {
+    "best": 1.385031,
+    "p5": 0.15092935000000002,
+    "p95": 2.43544225
+   },
+   "day7": {
+    "best": 1.7910869999999999,
+    "p5": 0.6709597,
+    "p95": 2.6376260499999993
+   },
+   "day12": {
+    "best": 2.081127,
+    "p5": 1.0424099500000001,
+    "p95": 2.7820430499999995
+   },
+   "day30": {
+    "best": 3.1252709999999997,
+    "p5": 2.3773879,
+    "p95": 3.329612999999998
+   },
+   "day40": {
+    "best": 3.7053509999999994,
+    "p5": 2.86334475,
+    "p95": 3.806839599999998
+   },
+   "day70": {
+    "best": 5.445590999999999,
+    "p5": 4.322197149999999,
+    "p95": 5.600450049999999
+   }
+  },
+  "reconcile_days": [
+   12.0,
+   30.0,
+   7.0,
+   70.0,
+   12.0,
+   40.0,
+   7.0,
+   70.0,
+   12.0,
+   30.0,
+   7.0,
+   70.0
+  ],
+  "reconcile_bulk": [
+   690.0,
+   360.0,
+   720.0,
+   70.0,
+   700.0,
+   495.0,
+   725.0,
+   110.0,
+   695.0,
+   555.0,
+   735.0,
+   85.0
+  ]
+ },
+ "fig6": {
+  "1": {
+   "timeline": {
+    "column": "pair1",
+    "points": [
+     {
+      "label": "pre",
+      "time_days": 0.0,
+      "pore_volumes": 1.385031,
+      "fluid_conductivity_s_m": null,
+      "ionic_strength_mol_l": null,
+      "fluid_chemistry_source": "unspecified",
+      "observed_tau_s": 0.8288365534846194,
+      "observed_tau_s_std": 0.023563602615565775,
+      "tau_is_identifiable": true,
+      "observed_chargeability": 0.08747013566407422,
+      "observed_chargeability_std": 0.0011103574853715723,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 28.0,
+      "notes": [
+       "This stage is at 1.39 PV, outside the effluent record (2.37-7.38 PV). No measured fluid state applies to it, so none was attached."
+      ]
+     },
+     {
+      "label": "day7",
+      "time_days": 7.0,
+      "pore_volumes": 1.7910869999999999,
+      "fluid_conductivity_s_m": null,
+      "ionic_strength_mol_l": null,
+      "fluid_chemistry_source": "unspecified",
+      "observed_tau_s": 0.0008440148300774097,
+      "observed_tau_s_std": 0.0003495945141507534,
+      "tau_is_identifiable": false,
+      "observed_chargeability": 0.007030461199727295,
+      "observed_chargeability_std": 0.0047237643533436695,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 720.0,
+      "notes": [
+       "This stage is at 1.79 PV, outside the effluent record (2.37-7.38 PV). No measured fluid state applies to it, so none was attached.",
+       "tau is not resolved by this spectrum and is excluded from fitting."
+      ]
+     },
+     {
+      "label": "day12",
+      "time_days": 12.0,
+      "pore_volumes": 2.081127,
+      "fluid_conductivity_s_m": null,
+      "ionic_strength_mol_l": null,
+      "fluid_chemistry_source": "unspecified",
+      "observed_tau_s": 0.06043094313629049,
+      "observed_tau_s_std": 0.011982498517769705,
+      "tau_is_identifiable": true,
+      "observed_chargeability": 0.011913335877518959,
+      "observed_chargeability_std": 0.0007156799226787037,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 690.0,
+      "notes": [
+       "This stage is at 2.08 PV, outside the effluent record (2.37-7.38 PV). No measured fluid state applies to it, so none was attached."
+      ]
+     },
+     {
+      "label": "day30",
+      "time_days": 30.0,
+      "pore_volumes": 3.1252709999999997,
+      "fluid_conductivity_s_m": 0.316103769,
+      "ionic_strength_mol_l": 0.03160782,
+      "fluid_chemistry_source": "measured_effluent_phreeqc_equivalent",
+      "observed_tau_s": 1.164753716738048,
+      "observed_tau_s_std": 0.161063430765673,
+      "tau_is_identifiable": true,
+      "observed_chargeability": 0.008453973346841927,
+      "observed_chargeability_std": 0.002184367040614578,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 360.0,
+      "notes": [
+       "Fluid state from the effluent sample at 3.13 PV (3161 uS/cm)."
+      ]
+     },
+     {
+      "label": "day70",
+      "time_days": 70.0,
+      "pore_volumes": 5.445590999999999,
+      "fluid_conductivity_s_m": 0.0753480176,
+      "ionic_strength_mol_l": 0.00713868,
+      "fluid_chemistry_source": "measured_effluent_phreeqc_equivalent",
+      "observed_tau_s": 1.1930400929327922,
+      "observed_tau_s_std": 0.14867105840985345,
+      "tau_is_identifiable": true,
+      "observed_chargeability": 0.06686761403263658,
+      "observed_chargeability_std": 0.00486286019860449,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 70.0,
+      "notes": [
+       "Fluid state from the effluent sample at 5.37 PV (753 uS/cm)."
+      ]
+     }
+    ],
+    "n_points": 5,
+    "n_with_fluid_chemistry": 2,
+    "n_with_identifiable_tau": 4,
+    "time_axis_note": "SIP stages mapped to pore volumes as PV = 1.38503 + 0.058008 x day, then matched to the nearest effluent sample. This mapping is a supplied assumption, not a measurement.",
+    "limitations": [
+     "Stages outside the span of the effluent record carry no fluid chemistry. A pre-amendment baseline usually falls here, so the baseline is normally the point the confounder cannot be removed from.",
+     "Effluent conductivity is the conductivity of water that has left the column, taken as the pore fluid at that time. It cannot represent a gradient along the column, which is what an injected amendment creates."
+    ]
+   },
+   "budget": {
+    "points": [
+     {
+      "label": "day30",
+      "fluid_conductivity_s_m": 0.316103769,
+      "chargeability": 0.008453973346841927,
+      "surface_term": 0.002672332837962277,
+      "surface_term_std": 0.0006904866544176441,
+      "determined": true
+     },
+     {
+      "label": "day70",
+      "fluid_conductivity_s_m": 0.0753480176,
+      "chargeability": 0.06686761403263658,
+      "surface_term": 0.005038342159001108,
+      "surface_term_std": 0.0003664068758307906,
+      "determined": true
+     }
+    ],
+    "chargeability_fold_change": 7.91,
+    "surface_term_fold_change": 1.885,
+    "surface_term_spread_pct": 30.7,
+    "excluded_from_fold_change": [],
+    "explained_by_fluid": true,
+    "verdict": "mostly_fluid",
+    "interpretation": "Chargeability varies 7.9x across these points while the surface term varies only 1.9x, so most of the apparent change is the pore fluid getting fresher or saltier. Nothing about the surface need have changed, and a precipitation explanation is not required by this data.",
+    "limitations": [
+     "Only 2 points. A fold-change over so few values is easily produced by scatter in any one of them, so read this verdict as a hint rather than a result.",
+     "The surface term uses the surface-conduction limit m ~ Sigma_s/(sigma_w r/3). Where the Dukhin number approaches 1 the relation saturates and m stops scaling as 1/sigma_w, so the correction under-removes the fluid.",
+     "A surviving trend identifies no mineral. Surface area, pore radius and surface chemistry all move this term, and solid-phase work is required to attribute it.",
+     "Only points carrying a measured fluid conductivity can appear here. A pre-amendment baseline usually has none, so the comparison typically starts after the amendment arrived."
+    ]
+   },
+   "fluid_only": {
+    "reference_label": "day30",
+    "surface_conductance_at_reference_s": 1.6515009374520073e-08,
+    "points": [
+     {
+      "label": "day30",
+      "fluid_conductivity_s_m": 0.316103769,
+      "ionic_strength_mol_l": 0.03160782,
+      "observed_chargeability": 0.008453973346841927,
+      "observed_chargeability_std": 0.002184367040614578,
+      "predicted_constant_surface": 0.0084539733,
+      "predicted_scaled_surface": 0.0084539733,
+      "prediction_std": 0.0021843668499999997,
+      "residual_sigma_constant": null,
+      "residual_sigma_scaled": null,
+      "predicted_fitted_exponent": null,
+      "predicted_fitted_exponent_std": null,
+      "residual_sigma_fitted": null,
+      "used_for_exponent_fit": false
+     },
+     {
+      "label": "day70",
+      "fluid_conductivity_s_m": 0.0753480176,
+      "ionic_strength_mol_l": 0.00713868,
+      "observed_chargeability": 0.06686761403263658,
+      "observed_chargeability_std": 0.00486286019860449,
+      "predicted_constant_surface": 0.034458818,
+      "predicted_scaled_surface": 0.016702906,
+      "prediction_std": 0.008652081,
+      "residual_sigma_constant": 3.265,
+      "residual_sigma_scaled": 5.054,
+      "predicted_fitted_exponent": null,
+      "predicted_fitted_exponent_std": null,
+      "residual_sigma_fitted": null,
+      "used_for_exponent_fit": false
+     }
+    ],
+    "verdict_constant_surface": "surface_change_indicated",
+    "verdict_scaled_surface": "surface_change_indicated",
+    "surface_salinity_exponent": null,
+    "surface_salinity_exponent_std": null,
+    "verdict_fitted_exponent": null,
+    "verdict": "surface_change_indicated",
+    "interpretation": "With the surface unchanged under either reading, the fluid cannot reproduce day70: observed m is higher than predicted by 3.3 sigma at best. Something about the solid surface changed, or the chargeability there is not what it seems.",
+    "limitations": [
+     "No fluid error was supplied, so every fluid conductivity is taken as exact. A stage whose fluid is off by its normal measurement error can then read as a surface change; pass fluid_conductivity_std_sm.",
+     "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+     "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+     "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+    ]
+   },
+   "sensitivity": {
+    "n_samples": 40,
+    "pore_volumes_per_day_p5_p50_p95": [
+     0.0198,
+     0.043,
+     0.0699
+    ],
+    "formation_factor_p5_p50_p95": [
+     4.382,
+     8.9792,
+     9.603
+    ],
+    "effluent_relative_error": 0.05,
+    "by_matching": [
+     {
+      "matching": "nearest",
+      "n_samples_usable": 36,
+      "budget_verdicts": {
+       "mostly_fluid": 0.694,
+       "surface_change_survives": 0.306
+      },
+      "fluid_only_verdicts": {
+       "depends_on_surface_scaling": 0.25,
+       "fluid_explains": 0.222,
+       "surface_change_indicated": 0.528
+      },
+      "surface_term_fold_change_p5_p50_p95": [
+       1.1473,
+       1.9985,
+       30.9733
+      ]
+     },
+     {
+      "matching": "interpolate",
+      "n_samples_usable": 36,
+      "budget_verdicts": {
+       "mostly_fluid": 0.722,
+       "surface_change_survives": 0.278
+      },
+      "fluid_only_verdicts": {
+       "depends_on_surface_scaling": 0.194,
+       "fluid_explains": 0.222,
+       "surface_change_indicated": 0.583
+      },
+      "surface_term_fold_change_p5_p50_p95": [
+       1.165,
+       1.7845,
+       24.1908
+      ]
+     }
+    ],
+    "robust": false,
+    "interpretation": "The verdict is not robust: it changes with the inferred time axis or the effluent-matching rule (nearest: {'mostly_fluid': 0.694, 'surface_change_survives': 0.306}; interpolate: {'mostly_fluid': 0.722, 'surface_change_survives': 0.278}). Report it as dependent on the mapping; a recorded flow rate would remove most of this.",
+    "limitations": [
+     "The bootstrap resamples the stages used for the time-axis fit; it does not explore mappings that no resample of these stages would produce.",
+     "Stage chargeabilities are held at their fitted values; their own error enters only through each verdict's uncertainty, not by resampling.",
+     "Seed 0: rerunning with the same inputs and seed reproduces this exactly."
+    ]
+   },
+   "fit_d_held": {
+    "parameters": [
+     {
+      "name": "pore_radius_m",
+      "value": 6.271509027036062e-05,
+      "std": 6.8105867983433755e-06,
+      "units": "m",
+      "identifiable": true
+     },
+     {
+      "name": "surface_diffusivity_m2_s",
+      "value": 1.2999999999999988e-09,
+      "std": null,
+      "units": "m^2/s",
+      "identifiable": false
+     },
+     {
+      "name": "surface_conductance_s",
+      "value": 9.070802339732183e-08,
+      "std": 1.8944575849664366e-08,
+      "units": "S",
+      "identifiable": true
+     }
+    ],
+    "chi_square": 11.009158,
+    "reduced_chi_square": 5.504579,
+    "n_residuals": 4,
+    "n_parameters": 2,
+    "converged": true,
+    "degenerate_combinations": [
+     "surface_diffusivity_m2_s was held at its supplied value and not fitted; every other recovered value is conditional on it"
+    ],
+    "data_chi_square": 11.009158,
+    "constraint_chi_square": null,
+    "constraints": [],
+    "interpretation": "Fitted to 4 residuals from 2 timepoints (2 with a usable tau, 2 with a chargeability), chi2 = 11.01. 1 parameter direction(s) are not constrained by this data: the fit reproduces the observations but the individual values are one member of a family, not a recovered answer. Reduced chi2 is 5.5, far above 1, so the model does not reproduce these observations within their stated uncertainties at any calibration -- the fitted values are the least-bad point of a model that does not fit, and should not be read as recovered properties.",
+    "limitations": [
+     "2 point(s) were weighted by a single fit's standard error because no between-run scatter was supplied. That error describes one spectrum, not how repeatable the series is, and on these columns it runs 3 to 24 times too small -- so chi2 here is inflated by roughly its square. Supply reproducibility from characterization__series_reproducibility.",
+     "These are forward-model calibration constants, not chemistry. A good fit says the petrophysical model can reproduce the observations under some calibration; it does not establish that any mineral precipitated.",
+     "Residuals use each observation's own standard error only. Error in the digitized values, in the pore-volume mapping and in the NaCl-equivalent ionic strength is not propagated, so the intervals here are optimistic.",
+     "Stages outside the span of the effluent record carry no fluid chemistry. A pre-amendment baseline usually falls here, so the baseline is normally the point the confounder cannot be removed from.",
+     "Effluent conductivity is the conductivity of water that has left the column, taken as the pore fluid at that time. It cannot represent a gradient along the column, which is what an injected amendment creates."
+    ]
+   }
+  },
+  "2": {
+   "timeline": {
+    "column": "pair2",
+    "points": [
+     {
+      "label": "pre",
+      "time_days": 0.0,
+      "pore_volumes": 1.385031,
+      "fluid_conductivity_s_m": null,
+      "ionic_strength_mol_l": null,
+      "fluid_chemistry_source": "unspecified",
+      "observed_tau_s": 0.6809853833237911,
+      "observed_tau_s_std": 0.024491456332729845,
+      "tau_is_identifiable": true,
+      "observed_chargeability": 0.04967538688682335,
+      "observed_chargeability_std": 0.0008353759973667961,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 33.0,
+      "notes": [
+       "This stage is at 1.39 PV, outside the effluent record (2.37-7.38 PV). No measured fluid state applies to it, so none was attached."
+      ]
+     },
+     {
+      "label": "day7",
+      "time_days": 7.0,
+      "pore_volumes": 1.7910869999999999,
+      "fluid_conductivity_s_m": null,
+      "ionic_strength_mol_l": null,
+      "fluid_chemistry_source": "unspecified",
+      "observed_tau_s": 2.470317769154469e-06,
+      "observed_tau_s_std": 8.866084625792113e-05,
+      "tau_is_identifiable": false,
+      "observed_chargeability": 0.015375653543831795,
+      "observed_chargeability_std": 0.08498586797539395,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 725.0,
+      "notes": [
+       "This stage is at 1.79 PV, outside the effluent record (2.37-7.38 PV). No measured fluid state applies to it, so none was attached.",
+       "tau is not resolved by this spectrum and is excluded from fitting."
+      ]
+     },
+     {
+      "label": "day12",
+      "time_days": 12.0,
+      "pore_volumes": 2.081127,
+      "fluid_conductivity_s_m": null,
+      "ionic_strength_mol_l": null,
+      "fluid_chemistry_source": "unspecified",
+      "observed_tau_s": 0.709614881381219,
+      "observed_tau_s_std": 0.5278110080940449,
+      "tau_is_identifiable": false,
+      "observed_chargeability": 0.006052255720998772,
+      "observed_chargeability_std": 0.0024599737782932205,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 700.0,
+      "notes": [
+       "This stage is at 2.08 PV, outside the effluent record (2.37-7.38 PV). No measured fluid state applies to it, so none was attached.",
+       "tau is not resolved by this spectrum and is excluded from fitting."
+      ]
+     },
+     {
+      "label": "day40",
+      "time_days": 40.0,
+      "pore_volumes": 3.7053509999999994,
+      "fluid_conductivity_s_m": 0.3278857938,
+      "ionic_strength_mol_l": 0.03284531,
+      "fluid_chemistry_source": "measured_effluent_phreeqc_equivalent",
+      "observed_tau_s": 0.7614559886080225,
+      "observed_tau_s_std": 0.21016765345219882,
+      "tau_is_identifiable": true,
+      "observed_chargeability": 0.005909859568699401,
+      "observed_chargeability_std": 0.0013759537979451941,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 495.0,
+      "notes": [
+       "Fluid state from the effluent sample at 3.77 PV (3279 uS/cm)."
+      ]
+     },
+     {
+      "label": "day70",
+      "time_days": 70.0,
+      "pore_volumes": 5.445590999999999,
+      "fluid_conductivity_s_m": 0.0753480176,
+      "ionic_strength_mol_l": 0.00713868,
+      "fluid_chemistry_source": "measured_effluent_phreeqc_equivalent",
+      "observed_tau_s": 0.8805155251624099,
+      "observed_tau_s_std": 0.022660860740435333,
+      "tau_is_identifiable": true,
+      "observed_chargeability": 0.02134447096217813,
+      "observed_chargeability_std": 0.0004980504187641833,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 110.0,
+      "notes": [
+       "Fluid state from the effluent sample at 5.37 PV (753 uS/cm)."
+      ]
+     }
+    ],
+    "n_points": 5,
+    "n_with_fluid_chemistry": 2,
+    "n_with_identifiable_tau": 3,
+    "time_axis_note": "SIP stages mapped to pore volumes as PV = 1.38503 + 0.058008 x day, then matched to the nearest effluent sample. This mapping is a supplied assumption, not a measurement.",
+    "limitations": [
+     "Stages outside the span of the effluent record carry no fluid chemistry. A pre-amendment baseline usually falls here, so the baseline is normally the point the confounder cannot be removed from.",
+     "Effluent conductivity is the conductivity of water that has left the column, taken as the pore fluid at that time. It cannot represent a gradient along the column, which is what an injected amendment creates."
+    ]
+   },
+   "budget": {
+    "points": [
+     {
+      "label": "day40",
+      "fluid_conductivity_s_m": 0.3278857938,
+      "chargeability": 0.005909859568699401,
+      "surface_term": 0.0019377589959295287,
+      "surface_term_std": 0.00045115570327138477,
+      "determined": true
+     },
+     {
+      "label": "day70",
+      "fluid_conductivity_s_m": 0.0753480176,
+      "chargeability": 0.02134447096217813,
+      "surface_term": 0.0016082635737208865,
+      "surface_term_std": 3.752711171873105e-05,
+      "determined": true
+     }
+    ],
+    "chargeability_fold_change": 3.612,
+    "surface_term_fold_change": 1.205,
+    "surface_term_spread_pct": 9.3,
+    "excluded_from_fold_change": [],
+    "explained_by_fluid": true,
+    "verdict": "mostly_fluid",
+    "interpretation": "Chargeability varies 3.6x across these points while the surface term varies only 1.2x, so most of the apparent change is the pore fluid getting fresher or saltier. Nothing about the surface need have changed, and a precipitation explanation is not required by this data.",
+    "limitations": [
+     "Only 2 points. A fold-change over so few values is easily produced by scatter in any one of them, so read this verdict as a hint rather than a result.",
+     "The surface term uses the surface-conduction limit m ~ Sigma_s/(sigma_w r/3). Where the Dukhin number approaches 1 the relation saturates and m stops scaling as 1/sigma_w, so the correction under-removes the fluid.",
+     "A surviving trend identifies no mineral. Surface area, pore radius and surface chemistry all move this term, and solid-phase work is required to attribute it.",
+     "Only points carrying a measured fluid conductivity can appear here. A pre-amendment baseline usually has none, so the comparison typically starts after the amendment arrived."
+    ]
+   },
+   "fluid_only": {
+    "reference_label": "day40",
+    "surface_conductance_at_reference_s": 1.1942062753601496e-08,
+    "points": [
+     {
+      "label": "day40",
+      "fluid_conductivity_s_m": 0.3278857938,
+      "ionic_strength_mol_l": 0.03284531,
+      "observed_chargeability": 0.005909859568699401,
+      "observed_chargeability_std": 0.0013759537979451941,
+      "predicted_constant_surface": 0.0059098596,
+      "predicted_scaled_surface": 0.0059098596,
+      "prediction_std": 0.0013759538,
+      "residual_sigma_constant": null,
+      "residual_sigma_scaled": null,
+      "predicted_fitted_exponent": null,
+      "predicted_fitted_exponent_std": null,
+      "residual_sigma_fitted": null,
+      "used_for_exponent_fit": false
+     },
+     {
+      "label": "day70",
+      "fluid_conductivity_s_m": 0.0753480176,
+      "ionic_strength_mol_l": 0.00713868,
+      "observed_chargeability": 0.02134447096217813,
+      "observed_chargeability_std": 0.0004980504187641833,
+      "predicted_constant_surface": 0.025176985,
+      "predicted_scaled_surface": 0.011910902,
+      "prediction_std": 0.005739097,
+      "residual_sigma_constant": -0.665,
+      "residual_sigma_scaled": 1.638,
+      "predicted_fitted_exponent": null,
+      "predicted_fitted_exponent_std": null,
+      "residual_sigma_fitted": null,
+      "used_for_exponent_fit": false
+     }
+    ],
+    "verdict_constant_surface": "fluid_explains",
+    "verdict_scaled_surface": "fluid_explains",
+    "surface_salinity_exponent": null,
+    "surface_salinity_exponent_std": null,
+    "verdict_fitted_exponent": null,
+    "verdict": "fluid_explains",
+    "interpretation": "The fluid change alone reproduces every stage within 2 sigma, whether or not the surface conductance follows salinity. No change in the solid is required -- which is not evidence that none occurred.",
+    "limitations": [
+     "No fluid error was supplied, so every fluid conductivity is taken as exact. A stage whose fluid is off by its normal measurement error can then read as a surface change; pass fluid_conductivity_std_sm.",
+     "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+     "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+     "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+    ]
+   },
+   "sensitivity": {
+    "n_samples": 40,
+    "pore_volumes_per_day_p5_p50_p95": [
+     0.0198,
+     0.043,
+     0.0699
+    ],
+    "formation_factor_p5_p50_p95": [
+     4.382,
+     8.9792,
+     9.603
+    ],
+    "effluent_relative_error": 0.05,
+    "by_matching": [
+     {
+      "matching": "nearest",
+      "n_samples_usable": 40,
+      "budget_verdicts": {
+       "mostly_fluid": 0.55,
+       "surface_change_survives": 0.45
+      },
+      "fluid_only_verdicts": {
+       "depends_on_surface_scaling": 0.3,
+       "fluid_explains": 0.325,
+       "surface_change_indicated": 0.375
+      },
+      "surface_term_fold_change_p5_p50_p95": [
+       1.0462,
+       1.381,
+       53.4508
+      ]
+     },
+     {
+      "matching": "interpolate",
+      "n_samples_usable": 40,
+      "budget_verdicts": {
+       "mostly_fluid": 0.45,
+       "surface_change_survives": 0.55
+      },
+      "fluid_only_verdicts": {
+       "depends_on_surface_scaling": 0.275,
+       "fluid_explains": 0.3,
+       "surface_change_indicated": 0.425
+      },
+      "surface_term_fold_change_p5_p50_p95": [
+       1.0757,
+       2.0695,
+       37.9498
+      ]
+     }
+    ],
+    "robust": false,
+    "interpretation": "The verdict is not robust: it changes with the inferred time axis or the effluent-matching rule (nearest: {'mostly_fluid': 0.55, 'surface_change_survives': 0.45}; interpolate: {'mostly_fluid': 0.45, 'surface_change_survives': 0.55}). Report it as dependent on the mapping; a recorded flow rate would remove most of this.",
+    "limitations": [
+     "The bootstrap resamples the stages used for the time-axis fit; it does not explore mappings that no resample of these stages would produce.",
+     "Stage chargeabilities are held at their fitted values; their own error enters only through each verdict's uncertainty, not by resampling.",
+     "Seed 0: rerunning with the same inputs and seed reproduces this exactly."
+    ]
+   },
+   "fit_d_held": {
+    "parameters": [
+     {
+      "name": "pore_radius_m",
+      "value": 5.422083989130342e-05,
+      "std": 6.947248443452289e-07,
+      "units": "m",
+      "identifiable": true
+     },
+     {
+      "name": "surface_diffusivity_m2_s",
+      "value": 1.2999999999999988e-09,
+      "std": null,
+      "units": "m^2/s",
+      "identifiable": false
+     },
+     {
+      "name": "surface_conductance_s",
+      "value": 2.7367890430989143e-08,
+      "std": 7.380536145568393e-10,
+      "units": "S",
+      "identifiable": true
+     }
+    ],
+    "chi_square": 0.703411,
+    "reduced_chi_square": 0.351706,
+    "n_residuals": 4,
+    "n_parameters": 2,
+    "converged": true,
+    "degenerate_combinations": [
+     "surface_diffusivity_m2_s was held at its supplied value and not fitted; every other recovered value is conditional on it"
+    ],
+    "data_chi_square": 0.703411,
+    "constraint_chi_square": null,
+    "constraints": [],
+    "interpretation": "Fitted to 4 residuals from 2 timepoints (2 with a usable tau, 2 with a chargeability), chi2 = 0.70. 1 parameter direction(s) are not constrained by this data: the fit reproduces the observations but the individual values are one member of a family, not a recovered answer.",
+    "limitations": [
+     "2 point(s) were weighted by a single fit's standard error because no between-run scatter was supplied. That error describes one spectrum, not how repeatable the series is, and on these columns it runs 3 to 24 times too small -- so chi2 here is inflated by roughly its square. Supply reproducibility from characterization__series_reproducibility.",
+     "These are forward-model calibration constants, not chemistry. A good fit says the petrophysical model can reproduce the observations under some calibration; it does not establish that any mineral precipitated.",
+     "Residuals use each observation's own standard error only. Error in the digitized values, in the pore-volume mapping and in the NaCl-equivalent ionic strength is not propagated, so the intervals here are optimistic.",
+     "Stages outside the span of the effluent record carry no fluid chemistry. A pre-amendment baseline usually falls here, so the baseline is normally the point the confounder cannot be removed from.",
+     "Effluent conductivity is the conductivity of water that has left the column, taken as the pore fluid at that time. It cannot represent a gradient along the column, which is what an injected amendment creates."
+    ]
+   }
+  },
+  "3": {
+   "timeline": {
+    "column": "pair3",
+    "points": [
+     {
+      "label": "pre",
+      "time_days": 0.0,
+      "pore_volumes": 1.385031,
+      "fluid_conductivity_s_m": null,
+      "ionic_strength_mol_l": null,
+      "fluid_chemistry_source": "unspecified",
+      "observed_tau_s": 0.8099458053604176,
+      "observed_tau_s_std": 0.029026571244300133,
+      "tau_is_identifiable": true,
+      "observed_chargeability": 0.042071202662430696,
+      "observed_chargeability_std": 0.0009160610683692343,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 35.0,
+      "notes": [
+       "This stage is at 1.39 PV, outside the effluent record (2.37-7.38 PV). No measured fluid state applies to it, so none was attached."
+      ]
+     },
+     {
+      "label": "day7",
+      "time_days": 7.0,
+      "pore_volumes": 1.7910869999999999,
+      "fluid_conductivity_s_m": null,
+      "ionic_strength_mol_l": null,
+      "fluid_chemistry_source": "unspecified",
+      "observed_tau_s": 1.1128483396822084,
+      "observed_tau_s_std": 0.09924708793856121,
+      "tau_is_identifiable": true,
+      "observed_chargeability": 0.003369939507070935,
+      "observed_chargeability_std": 0.001344829002922587,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 735.0,
+      "notes": [
+       "This stage is at 1.79 PV, outside the effluent record (2.37-7.38 PV). No measured fluid state applies to it, so none was attached."
+      ]
+     },
+     {
+      "label": "day12",
+      "time_days": 12.0,
+      "pore_volumes": 2.081127,
+      "fluid_conductivity_s_m": null,
+      "ionic_strength_mol_l": null,
+      "fluid_chemistry_source": "unspecified",
+      "observed_tau_s": 1.112769204574959,
+      "observed_tau_s_std": 0.07506713320515374,
+      "tau_is_identifiable": true,
+      "observed_chargeability": 0.003401520055208912,
+      "observed_chargeability_std": 0.0011724694485029123,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 695.0,
+      "notes": [
+       "This stage is at 2.08 PV, outside the effluent record (2.37-7.38 PV). No measured fluid state applies to it, so none was attached."
+      ]
+     },
+     {
+      "label": "day30",
+      "time_days": 30.0,
+      "pore_volumes": 3.1252709999999997,
+      "fluid_conductivity_s_m": 0.316103769,
+      "ionic_strength_mol_l": 0.03160782,
+      "fluid_chemistry_source": "measured_effluent_phreeqc_equivalent",
+      "observed_tau_s": 1.3862966198332227,
+      "observed_tau_s_std": 0.2619123858352171,
+      "tau_is_identifiable": true,
+      "observed_chargeability": 0.004395511314439297,
+      "observed_chargeability_std": 0.001421765435530559,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 555.0,
+      "notes": [
+       "Fluid state from the effluent sample at 3.13 PV (3161 uS/cm)."
+      ]
+     },
+     {
+      "label": "day70",
+      "time_days": 70.0,
+      "pore_volumes": 5.445590999999999,
+      "fluid_conductivity_s_m": 0.0753480176,
+      "ionic_strength_mol_l": 0.00713868,
+      "fluid_chemistry_source": "measured_effluent_phreeqc_equivalent",
+      "observed_tau_s": 0.6533700646826939,
+      "observed_tau_s_std": 0.16018481568601564,
+      "tau_is_identifiable": true,
+      "observed_chargeability": 0.03579553645200824,
+      "observed_chargeability_std": 0.004359198368616605,
+      "tau_s_reproducibility": null,
+      "chargeability_reproducibility": null,
+      "observed_c": null,
+      "observed_c_std": null,
+      "sigma_real_us_cm": 85.0,
+      "notes": [
+       "Fluid state from the effluent sample at 5.37 PV (753 uS/cm)."
+      ]
+     }
+    ],
+    "n_points": 5,
+    "n_with_fluid_chemistry": 2,
+    "n_with_identifiable_tau": 5,
+    "time_axis_note": "SIP stages mapped to pore volumes as PV = 1.38503 + 0.058008 x day, then matched to the nearest effluent sample. This mapping is a supplied assumption, not a measurement.",
+    "limitations": [
+     "Stages outside the span of the effluent record carry no fluid chemistry. A pre-amendment baseline usually falls here, so the baseline is normally the point the confounder cannot be removed from.",
+     "Effluent conductivity is the conductivity of water that has left the column, taken as the pore fluid at that time. It cannot represent a gradient along the column, which is what an injected amendment creates."
+    ]
+   },
+   "budget": {
+    "points": [
+     {
+      "label": "day30",
+      "fluid_conductivity_s_m": 0.316103769,
+      "chargeability": 0.004395511314439297,
+      "surface_term": 0.001389437693176406,
+      "surface_term_std": 0.0004494254128051362,
+      "determined": true
+     },
+     {
+      "label": "day70",
+      "fluid_conductivity_s_m": 0.0753480176,
+      "chargeability": 0.03579553645200824,
+      "surface_term": 0.002697122710587358,
+      "surface_term_std": 0.0003284569554004152,
+      "determined": true
+     }
+    ],
+    "chargeability_fold_change": 8.144,
+    "surface_term_fold_change": 1.941,
+    "surface_term_spread_pct": 32.0,
+    "excluded_from_fold_change": [],
+    "explained_by_fluid": true,
+    "verdict": "mostly_fluid",
+    "interpretation": "Chargeability varies 8.1x across these points while the surface term varies only 1.9x, so most of the apparent change is the pore fluid getting fresher or saltier. Nothing about the surface need have changed, and a precipitation explanation is not required by this data.",
+    "limitations": [
+     "Only 2 points. A fold-change over so few values is easily produced by scatter in any one of them, so read this verdict as a hint rather than a result.",
+     "The surface term uses the surface-conduction limit m ~ Sigma_s/(sigma_w r/3). Where the Dukhin number approaches 1 the relation saturates and m stops scaling as 1/sigma_w, so the correction under-removes the fluid.",
+     "A surviving trend identifies no mineral. Surface area, pore radius and surface chemistry all move this term, and solid-phase work is required to attribute it.",
+     "Only points carrying a measured fluid conductivity can appear here. A pre-amendment baseline usually has none, so the comparison typically starts after the amendment arrived."
+    ]
+   },
+   "fluid_only": {
+    "reference_label": "day30",
+    "surface_conductance_at_reference_s": 8.548709129651688e-09,
+    "points": [
+     {
+      "label": "day30",
+      "fluid_conductivity_s_m": 0.316103769,
+      "ionic_strength_mol_l": 0.03160782,
+      "observed_chargeability": 0.004395511314439297,
+      "observed_chargeability_std": 0.001421765435530559,
+      "predicted_constant_surface": 0.0043955113,
+      "predicted_scaled_surface": 0.0043955113,
+      "prediction_std": 0.0014217654,
+      "residual_sigma_constant": null,
+      "residual_sigma_scaled": null,
+      "predicted_fitted_exponent": null,
+      "predicted_fitted_exponent_std": null,
+      "residual_sigma_fitted": null,
+      "used_for_exponent_fit": false
+     },
+     {
+      "label": "day70",
+      "fluid_conductivity_s_m": 0.0753480176,
+      "ionic_strength_mol_l": 0.00713868,
+      "observed_chargeability": 0.03579553645200824,
+      "observed_chargeability_std": 0.004359198368616605,
+      "predicted_constant_surface": 0.018163584,
+      "predicted_scaled_surface": 0.0087221698,
+      "prediction_std": 0.005787344,
+      "residual_sigma_constant": 2.434,
+      "residual_sigma_scaled": 3.737,
+      "predicted_fitted_exponent": null,
+      "predicted_fitted_exponent_std": null,
+      "residual_sigma_fitted": null,
+      "used_for_exponent_fit": false
+     }
+    ],
+    "verdict_constant_surface": "surface_change_indicated",
+    "verdict_scaled_surface": "surface_change_indicated",
+    "surface_salinity_exponent": null,
+    "surface_salinity_exponent_std": null,
+    "verdict_fitted_exponent": null,
+    "verdict": "surface_change_indicated",
+    "interpretation": "With the surface unchanged under either reading, the fluid cannot reproduce day70: observed m is higher than predicted by 2.4 sigma at best. Something about the solid surface changed, or the chargeability there is not what it seems.",
+    "limitations": [
+     "No fluid error was supplied, so every fluid conductivity is taken as exact. A stage whose fluid is off by its normal measurement error can then read as a surface change; pass fluid_conductivity_std_sm.",
+     "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+     "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+     "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+    ]
+   },
+   "sensitivity": {
+    "n_samples": 40,
+    "pore_volumes_per_day_p5_p50_p95": [
+     0.0198,
+     0.043,
+     0.0699
+    ],
+    "formation_factor_p5_p50_p95": [
+     4.382,
+     8.9792,
+     9.603
+    ],
+    "effluent_relative_error": 0.05,
+    "by_matching": [
+     {
+      "matching": "nearest",
+      "n_samples_usable": 36,
+      "budget_verdicts": {
+       "mostly_fluid": 0.694,
+       "surface_change_survives": 0.306
+      },
+      "fluid_only_verdicts": {
+       "depends_on_surface_scaling": 0.444,
+       "fluid_explains": 0.083,
+       "surface_change_indicated": 0.472
+      },
+      "surface_term_fold_change_p5_p50_p95": [
+       1.175,
+       2.5355,
+       29.6225
+      ]
+     },
+     {
+      "matching": "interpolate",
+      "n_samples_usable": 36,
+      "budget_verdicts": {
+       "mostly_fluid": 0.722,
+       "surface_change_survives": 0.278
+      },
+      "fluid_only_verdicts": {
+       "depends_on_surface_scaling": 0.417,
+       "fluid_explains": 0.083,
+       "surface_change_indicated": 0.5
+      },
+      "surface_term_fold_change_p5_p50_p95": [
+       1.1995,
+       1.764,
+       24.174
+      ]
+     }
+    ],
+    "robust": false,
+    "interpretation": "The verdict is not robust: it changes with the inferred time axis or the effluent-matching rule (nearest: {'mostly_fluid': 0.694, 'surface_change_survives': 0.306}; interpolate: {'mostly_fluid': 0.722, 'surface_change_survives': 0.278}). Report it as dependent on the mapping; a recorded flow rate would remove most of this.",
+    "limitations": [
+     "The bootstrap resamples the stages used for the time-axis fit; it does not explore mappings that no resample of these stages would produce.",
+     "Stage chargeabilities are held at their fitted values; their own error enters only through each verdict's uncertainty, not by resampling.",
+     "Seed 0: rerunning with the same inputs and seed reproduces this exactly."
+    ]
+   },
+   "fit_d_held": {
+    "parameters": [
+     {
+      "name": "pore_radius_m",
+      "value": 5.920614483763766e-05,
+      "std": 1.0832548091453107e-05,
+      "units": "m",
+      "identifiable": true
+     },
+     {
+      "name": "surface_diffusivity_m2_s",
+      "value": 1.2999999999999988e-09,
+      "std": null,
+      "units": "m^2/s",
+      "identifiable": false
+     },
+     {
+      "name": "surface_conductance_s",
+      "value": 4.131122627671889e-08,
+      "std": 1.4441059279882761e-08,
+      "units": "S",
+      "identifiable": true
+     }
+    ],
+    "chi_square": 11.962667,
+    "reduced_chi_square": 5.981334,
+    "n_residuals": 4,
+    "n_parameters": 2,
+    "converged": true,
+    "degenerate_combinations": [
+     "surface_diffusivity_m2_s was held at its supplied value and not fitted; every other recovered value is conditional on it"
+    ],
+    "data_chi_square": 11.962667,
+    "constraint_chi_square": null,
+    "constraints": [],
+    "interpretation": "Fitted to 4 residuals from 2 timepoints (2 with a usable tau, 2 with a chargeability), chi2 = 11.96. 1 parameter direction(s) are not constrained by this data: the fit reproduces the observations but the individual values are one member of a family, not a recovered answer. Reduced chi2 is 6.0, far above 1, so the model does not reproduce these observations within their stated uncertainties at any calibration -- the fitted values are the least-bad point of a model that does not fit, and should not be read as recovered properties.",
+    "limitations": [
+     "2 point(s) were weighted by a single fit's standard error because no between-run scatter was supplied. That error describes one spectrum, not how repeatable the series is, and on these columns it runs 3 to 24 times too small -- so chi2 here is inflated by roughly its square. Supply reproducibility from characterization__series_reproducibility.",
+     "These are forward-model calibration constants, not chemistry. A good fit says the petrophysical model can reproduce the observations under some calibration; it does not establish that any mineral precipitated.",
+     "Residuals use each observation's own standard error only. Error in the digitized values, in the pore-volume mapping and in the NaCl-equivalent ionic strength is not propagated, so the intervals here are optimistic.",
+     "Stages outside the span of the effluent record carry no fluid chemistry. A pre-amendment baseline usually falls here, so the baseline is normally the point the confounder cannot be removed from.",
+     "Effluent conductivity is the conductivity of water that has left the column, taken as the pore fluid at that time. It cannot represent a gradient along the column, which is what an injected amendment creates."
+    ]
+   }
+  }
+ },
+ "fig7": {
+  "truth": {
+   "r": 1.2e-05,
+   "d": 1e-09,
+   "s": 3e-09
+  },
+  "noise": 0.03,
+  "radius_constraint_rel": 0.2,
+  "profile": [
+   {
+    "k": 0.44668359215096315,
+    "data_chi2": 3.350539188516488,
+    "with_radius_chi2": 19.910220701581125
+   },
+   {
+    "k": 0.4650503761666063,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 18.295651109619538
+   },
+   {
+    "k": 0.4841723675840993,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 16.76388056966106
+   },
+   {
+    "k": 0.5040806191026694,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 15.314908437267908
+   },
+   {
+    "k": 0.5248074602497727,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 13.948734712440068
+   },
+   {
+    "k": 0.5463865498818543,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 12.665359395177557
+   },
+   {
+    "k": 0.5688529308438415,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 11.464782485480375
+   },
+   {
+    "k": 0.5922430868761307,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 10.347003983348511
+   },
+   {
+    "k": 0.6165950018614822,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 9.312023888781972
+   },
+   {
+    "k": 0.6419482215080358,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 8.359842201780758
+   },
+   {
+    "k": 0.6683439175686147,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 7.490458922344863
+   },
+   {
+    "k": 0.6958249547006052,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 6.703874050474295
+   },
+   {
+    "k": 0.72443596007499,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 6.000087586169049
+   },
+   {
+    "k": 0.7542233958475708,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 5.379099529429123
+   },
+   {
+    "k": 0.7852356346100717,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 4.840909880254524
+   },
+   {
+    "k": 0.81752303794365,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 4.385518638645245
+   },
+   {
+    "k": 0.8511380382023764,
+    "data_chi2": 3.350539188516488,
+    "with_radius_chi2": 4.012926449039074
+   },
+   {
+    "k": 0.8861352236594998,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 3.7231313781226603
+   },
+   {
+    "k": 0.9225714271547631,
+    "data_chi2": 3.350539188516488,
+    "with_radius_chi2": 3.5161360036471345
+   },
+   {
+    "k": 0.9605058183867305,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 3.3919377478613675
+   },
+   {
+    "k": 1.0,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 3.350538544078706
+   },
+   {
+    "k": 1.0411181076233393,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 3.391937747861367
+   },
+   {
+    "k": 1.0839269140212036,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 3.5161353592093523
+   },
+   {
+    "k": 1.1284959375277617,
+    "data_chi2": 3.350539188516488,
+    "with_radius_chi2": 3.7231320225604425
+   },
+   {
+    "k": 1.1748975549395295,
+    "data_chi2": 3.350539188516488,
+    "with_radius_chi2": 4.012926449039073
+   },
+   {
+    "k": 1.2232071190499314,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 4.3855186386452445
+   },
+   {
+    "k": 1.2735030810166617,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 4.8409098802545225
+   },
+   {
+    "k": 1.3258671177605592,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 5.379099529429123
+   },
+   {
+    "k": 1.3803842646028848,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 6.000087586169046
+   },
+   {
+    "k": 1.4371430533563905,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 6.703874050474293
+   },
+   {
+    "k": 1.4962356560944332,
+    "data_chi2": 3.350539188516488,
+    "with_radius_chi2": 7.490459566782645
+   },
+   {
+    "k": 1.5577580348316022,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 8.359842201780758
+   },
+   {
+    "k": 1.6218100973589298,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 9.312023888781972
+   },
+   {
+    "k": 1.688495859486753,
+    "data_chi2": 3.350539188516488,
+    "with_radius_chi2": 10.347004627786292
+   },
+   {
+    "k": 1.7579236139586927,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 11.464782485480375
+   },
+   {
+    "k": 1.830206106311056,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 12.66535939517756
+   },
+   {
+    "k": 1.9054607179632468,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 13.948734712440064
+   },
+   {
+    "k": 1.9838096568365056,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 15.314908437267901
+   },
+   {
+    "k": 2.065380155810529,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 16.763880569661055
+   },
+   {
+    "k": 2.150304679340256,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 18.295651109619527
+   },
+   {
+    "k": 2.2387211385683394,
+    "data_chi2": 3.350538544078706,
+    "with_radius_chi2": 19.910220057143334
+   }
+  ],
+  "ranking": {
+   "1": {
+    "parameters_evaluated_at": {
+     "pore_radius_m": 6.271509027036062e-05,
+     "surface_diffusivity_m2_s": 1.2999999999999988e-09,
+     "surface_conductance_s": 9.070802339732183e-08
+    },
+    "relative_std_now": {
+     "pore_radius_m": null,
+     "surface_diffusivity_m2_s": null,
+     "surface_conductance_s": null
+    },
+    "candidates": [
+     {
+      "name": "independent_pore_radius",
+      "description": "A pore radius from XCT or MICP at +/-20%.",
+      "relative_std_after": {
+       "pore_radius_m": 0.2,
+       "surface_diffusivity_m2_s": 0.4242,
+       "surface_conductance_s": 0.2146
+      },
+      "newly_identifiable": [
+       "pore_radius_m",
+       "surface_diffusivity_m2_s",
+       "surface_conductance_s"
+      ],
+      "information_gain": 13.466
+     },
+     {
+      "name": "independent_surface_conductance",
+      "description": "Sigma_s from BET surface area or CEC at +/-30%.",
+      "relative_std_after": {
+       "pore_radius_m": 0.3105,
+       "surface_diffusivity_m2_s": 0.6762,
+       "surface_conductance_s": 0.3
+      },
+      "newly_identifiable": [
+       "pore_radius_m",
+       "surface_conductance_s"
+      ],
+      "information_gain": 12.678
+     },
+     {
+      "name": "measure_fluid_at_every_stage",
+      "description": "Effluent conductivity sampled at the 3 stage(s) the record misses (evaluated with sigma_w ~ F x bulk sigma', F = 8.43).",
+      "relative_std_after": {
+       "pore_radius_m": null,
+       "surface_diffusivity_m2_s": null,
+       "surface_conductance_s": null
+      },
+      "newly_identifiable": [],
+      "information_gain": 8.893
+     },
+     {
+      "name": "replicate_runs",
+      "description": "3 more runs at each stage, shrinking every stage's error by sqrt(4).",
+      "relative_std_after": {
+       "pore_radius_m": null,
+       "surface_diffusivity_m2_s": null,
+       "surface_conductance_s": null
+      },
+      "newly_identifiable": [],
+      "information_gain": 4.159
+     }
+    ],
+    "not_quantified_here": [
+     "A recorded flow rate. It does not add information about pore parameters; it removes the uncertainty in which fluid belongs to which stage. modeling_timeline_sensitivity measures that directly."
+    ],
+    "interpretation": "Most informative next measurement: independent_pore_radius (log-det gain 13.47), which makes pore_radius_m, surface_diffusivity_m2_s, surface_conductance_s identifiable. Now: pore_radius_m undetermined, surface_diffusivity_m2_s undetermined, surface_conductance_s undetermined.",
+    "limitations": [
+     "Linearised at the supplied estimate: if that estimate is far from the truth (reduced chi2 well above 1), the ranking is approximate.",
+     "Assumed measurement errors drive the ranking of the independent measurements; rerun with your own if the instrument's are known.",
+     "The model's own adequacy is not scored: if it cannot reproduce the spectral width (see fit_distribution_width), no measurement makes its parameters physical properties."
+    ]
+   },
+   "2": {
+    "parameters_evaluated_at": {
+     "pore_radius_m": 5.422083989130342e-05,
+     "surface_diffusivity_m2_s": 1.2999999999999988e-09,
+     "surface_conductance_s": 2.7367890430989143e-08
+    },
+    "relative_std_now": {
+     "pore_radius_m": null,
+     "surface_diffusivity_m2_s": null,
+     "surface_conductance_s": null
+    },
+    "candidates": [
+     {
+      "name": "independent_pore_radius",
+      "description": "A pore radius from XCT or MICP at +/-20%.",
+      "relative_std_after": {
+       "pore_radius_m": 0.2,
+       "surface_diffusivity_m2_s": 0.4131,
+       "surface_conductance_s": 0.2014
+      },
+      "newly_identifiable": [
+       "pore_radius_m",
+       "surface_diffusivity_m2_s",
+       "surface_conductance_s"
+      ],
+      "information_gain": 17.052
+     },
+     {
+      "name": "independent_surface_conductance",
+      "description": "Sigma_s from BET surface area or CEC at +/-30%.",
+      "relative_std_after": {
+       "pore_radius_m": 0.3012,
+       "surface_diffusivity_m2_s": 0.6451,
+       "surface_conductance_s": 0.3
+      },
+      "newly_identifiable": [
+       "pore_radius_m",
+       "surface_conductance_s"
+      ],
+      "information_gain": 16.264
+     },
+     {
+      "name": "measure_fluid_at_every_stage",
+      "description": "Effluent conductivity sampled at the 3 stage(s) the record misses (evaluated with sigma_w ~ F x bulk sigma', F = 8.43).",
+      "relative_std_after": {
+       "pore_radius_m": null,
+       "surface_diffusivity_m2_s": null,
+       "surface_conductance_s": null
+      },
+      "newly_identifiable": [],
+      "information_gain": 6.257
+     },
+     {
+      "name": "replicate_runs",
+      "description": "3 more runs at each stage, shrinking every stage's error by sqrt(4).",
+      "relative_std_after": {
+       "pore_radius_m": null,
+       "surface_diffusivity_m2_s": null,
+       "surface_conductance_s": null
+      },
+      "newly_identifiable": [],
+      "information_gain": 4.159
+     }
+    ],
+    "not_quantified_here": [
+     "A recorded flow rate. It does not add information about pore parameters; it removes the uncertainty in which fluid belongs to which stage. modeling_timeline_sensitivity measures that directly."
+    ],
+    "interpretation": "Most informative next measurement: independent_pore_radius (log-det gain 17.05), which makes pore_radius_m, surface_diffusivity_m2_s, surface_conductance_s identifiable. Now: pore_radius_m undetermined, surface_diffusivity_m2_s undetermined, surface_conductance_s undetermined.",
+    "limitations": [
+     "Linearised at the supplied estimate: if that estimate is far from the truth (reduced chi2 well above 1), the ranking is approximate.",
+     "Assumed measurement errors drive the ranking of the independent measurements; rerun with your own if the instrument's are known.",
+     "The model's own adequacy is not scored: if it cannot reproduce the spectral width (see fit_distribution_width), no measurement makes its parameters physical properties."
+    ]
+   }
+  }
+ }
+}

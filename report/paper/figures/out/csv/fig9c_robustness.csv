@@ -1,0 +1,15 @@
+pair,row,verdict,fraction
+1,"pair 1 · budget, old mapping (bootstrap)",mostly_fluid,0.694
+1,"pair 1 · budget, old mapping (bootstrap)",surface_change_survives,0.306
+1,"pair 1 · budget, protocol",mostly_fluid,1.0
+1,"pair 1 · fluid-only, protocol, b measured",fluid_explains,1.0
+2,"pair 2 · budget, old mapping (bootstrap)",mostly_fluid,0.55
+2,"pair 2 · budget, old mapping (bootstrap)",surface_change_survives,0.45
+2,"pair 2 · budget, protocol",mostly_fluid,0.6666666666666666
+2,"pair 2 · budget, protocol",surface_change_survives,0.3333333333333333
+2,"pair 2 · fluid-only, protocol, b measured",fluid_explains,0.6666666666666666
+2,"pair 2 · fluid-only, protocol, b measured",surface_change_indicated,0.3333333333333333
+3,"pair 3 · budget, old mapping (bootstrap)",mostly_fluid,0.694
+3,"pair 3 · budget, old mapping (bootstrap)",surface_change_survives,0.306
+3,"pair 3 · budget, protocol",mostly_fluid,1.0
+3,"pair 3 · fluid-only, protocol, b measured",fluid_explains,1.0

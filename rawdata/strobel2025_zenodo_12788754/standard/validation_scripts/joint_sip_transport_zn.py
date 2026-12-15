@@ -1,0 +1,190 @@
+"""ZnBr2 OM01: fit the Zn exchange parameters and kappa_Zn to outflow AND Delta-sigma'' at both pairs.
+
+Why: Zn never reaches the outflow, so the outflow alone cannot place the Zn exchange front in the
+column; the SIP at the top and mid pairs can. Porosity, dispersivity, s_max and inflow Br are held at
+the agent's independent outflow fit (constrained by Br and Me); free: K_Me, K_Zn, kd_Me, kd_Zn,
+kprecip_Zn (log space) and kappa_Zn. No posterior value of the paper's model is used; its
+Delta-sigma'' is the independent check (in sip_coupled_zn_joint.png).
+
+Usage: joint_sip_transport_zn.py <standard_dir> <out_dir>
+"""
+import sys, os, json, time
+STD_DIR, OUT_DIR = sys.argv[1], sys.argv[2]
+sys.argv = [sys.argv[0], STD_DIR, OUT_DIR]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from datetime import datetime, timedelta
+from pathlib import Path
+import numpy as np, pandas as pd
+from scipy.optimize import least_squares
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import joint_fit as J
+import fluid_only_repeat as F
+from tools.sip_column_coupling import calibrate_sip_reference, predict_sip_from_column_state
+
+X = {"top": 0.0595, "mid": 0.0915}
+PI = {"top": 0, "mid": 1}
+REF_FLUID, I0, POROSITY = 808.0, 0.019314887828353448, 0.604
+SIP_SD = 0.05            # uS/cm; weight of a Delta-sigma'' point (repeatability ~0.02 plus model error)
+SIP_STRIDE = 2           # every second sweep (consecutive sweeps are correlated)
+WALL = 40.0
+T0 = datetime(2023, 5, 8, 9, 15)
+v2 = json.load(open(f"{STD_DIR}/fluid_only_v2/fluid_only_v2_summary.json"))
+B = {p: v2["pairs"][p]["calibrations"]["first_front_0_13h"]["exponent_b"] for p in X}
+EC = v2["ec_relation_uS_cm"]
+cfg = J.EXPS["ZnBr2"]
+p0 = json.load(open(f"{STD_DIR}/transport_fit/single_fit_ZnBr2_indep.json"))["params"]
+FREE = ["K_Me", "K_Zn", "kd_Me", "kd_Zn", "kprecip_Zn"]
+LO = {"K_Me": 1e-4, "K_Zn": 1e-5, "kd_Me": 1e-7, "kd_Zn": 1e-6, "kprecip_Zn": 1e-8}
+HI = {"K_Me": 10, "K_Zn": 10, "kd_Me": 0.01, "kd_Zn": 0.05, "kprecip_Zn": 1e-3}
+KAPPA_LO, KAPPA_HI = -1.9, 5.0
+po = J.po
+t_post_h = po["time"].values / 3600
+
+
+def sigma_imag_1hz(pair):
+    rows = []
+    for mp in sorted((Path(STD_DIR) / "ZnBr2_OM01").glob(f"*OM01_ZnBr2-{pair}_*.csv.meta.json")):
+        meta = json.loads(mp.read_text())
+        t_h = (datetime.fromisoformat(meta["measured_at"]) + timedelta(hours=2) - T0).total_seconds() / 3600
+        f, phi, z = F.read_run(Path(str(mp)[: -len(".meta.json")]))
+        j = int(np.argmin(np.abs(np.log(f))))
+        rows.append((t_h, -(1.0 / (F.K_CM[pair] / 100.0 * z[j]) * 1e4) * np.sin(phi[j])))
+    rows.sort()
+    return pd.DataFrame(rows, columns=["t_h", "s2"])
+
+
+S = {}
+for pair in X:
+    fit = pd.read_csv(f"{STD_DIR}/agent_fit_{pair}.csv").sort_values("t_h").reset_index(drop=True)
+    fit["sigma0"] = F.sigma0_series(pair)["sigma0_uS_cm"].to_numpy()
+    fit["m"] = fit["d_sigma_uS_cm"] / (fit["sigma0"] + fit["d_sigma_uS_cm"])
+    fit["s2"] = sigma_imag_1hz(pair)["s2"].to_numpy()
+    good = fit["peak_in_band"].astype(bool) & np.isfinite(fit["m"])
+    pre = fit[good & (fit["t_h"] < 0)]
+    post = fit[fit["t_h"] >= 0].reset_index(drop=True)
+    cal = calibrate_sip_reference(reference_tau_s=float(pre["tau_s"].median()), reference_c=float(pre["c"].median()),
+                                  reference_chargeability=float(pre["m"].mean()),
+                                  reference_fluid_conductivity_s_m=REF_FLUID * 1e-4, reference_ionic_strength_mol_l=I0,
+                                  reference_sigma0_us_cm=float(pre["sigma0"].mean()), porosity=POROSITY)
+    S[pair] = dict(cal=cal, th=np.concatenate([[float(pre["t_h"].mean())], post["t_h"].to_numpy()]),
+                   dobs=np.concatenate([[0.0], post["s2"].to_numpy() - float(pre["s2"].mean())]))
+# one simulation serves outflow and both electrodes
+t_out = np.asarray(cfg["t"], float)
+t_sip = np.maximum(S["top"]["th"][1:] * 3600 + 240, 1.0)
+if np.max(np.abs(S["top"]["th"] - S["mid"]["th"])) > 0.05:
+    t_sip_mid = np.maximum(S["mid"]["th"][1:] * 3600 + 240, 1.0)
+else:
+    t_sip_mid = t_sip
+t_all = np.unique(np.concatenate([t_out, t_sip, t_sip_mid]))
+i_out = np.searchsorted(t_all, t_out)
+i_sip = {"top": np.searchsorted(t_all, t_sip), "mid": np.searchsorted(t_all, t_sip_mid)}
+N_FAIL = [0]
+
+
+def unpack(x):
+    p = dict(p0)
+    p.update({n: float(np.exp(v)) for n, v in zip(FREE, x[:-1])})
+    return p, float(x[-1])
+
+
+def run(p):
+    inp = J.build(cfg, p, list(t_all)).model_copy(update={"observation_positions_m": [X["top"], X["mid"]],
+                                                          "max_wall_time_s": WALL})
+    r = J.simulate_cation_exchange(inp)
+    if r.solver_status != "ok":
+        N_FAIL[0] += 1
+        raise RuntimeError(r.solver_status)
+    return r
+
+
+def electrode(r, pair, p):
+    k = 0 if pair == "top" else 1
+    g = lambda sp: np.array(r.aqueous_at_positions_mmol_l[sp][k])[i_sip[pair]]
+    br, me, zn = g("Br"), g("Me"), g("Zn")
+    szn = np.array(r.sorbed_at_positions_mmol_g["Zn"][k])[i_sip[pair]]
+    scale = REF_FLUID / (EC["e0"] + EC["e_divalent_per_mmolL"] * 5.1)
+    fluid = np.concatenate([[REF_FLUID], (EC["e0"] + EC["e_Br_per_mmolL"] * br + EC["e_divalent_per_mmolL"] * (me + zn)) * scale]) * 1e-4
+    ionic = np.concatenate([[I0], I0 + 0.5 * (br + 4 * (me - 5.1) + 4 * zn) / 1000.0])
+    theta = np.concatenate([[0.0], 2 * szn / p["smax"]])
+    return fluid, ionic, theta
+
+
+def predict(r, p, kappa, pair):
+    fluid, ionic, theta = electrode(r, pair, p)
+    pr = predict_sip_from_column_state(S[pair]["cal"], list(S[pair]["th"] * 3600), list(fluid), list(ionic),
+                                       {"Zn": list(theta)}, {"Zn": kappa}, B[pair])
+    return np.array(pr.delta_sigma_imag_us_cm), theta
+
+
+n_res = sum(len(y) for y in cfg["obs"].values()) + sum(len(S[p]["th"][1::SIP_STRIDE]) for p in X)
+
+
+def resid(x):
+    p, kappa = unpack(x)
+    try:
+        r = run(p)
+        parts = [(np.array(r.outflow_mmol_l[sp])[i_out] - y) / J.SD[sp] for sp, y in cfg["obs"].items()]
+        for pair in X:
+            d, _ = predict(r, p, kappa, pair)
+            parts.append(((d - S[pair]["dobs"]) / SIP_SD)[1::SIP_STRIDE])
+        return np.concatenate(parts)
+    except (RuntimeError, ValueError):
+        return np.full(n_res, 1e3)
+
+
+# start: independent outflow fit and the kappa from sip_coupled_zn.py
+kap0 = json.load(open(f"{OUT_DIR}/sip_coupled_zn.json"))["kappa_fit"]["sensitivity"]["Zn"]
+x0 = np.array([np.log(np.clip(p0[n], LO[n], HI[n])) for n in FREE] + [kap0])
+lo = np.array([np.log(LO[n]) for n in FREE] + [KAPPA_LO]); hi = np.array([np.log(HI[n]) for n in FREE] + [KAPPA_HI])
+t0 = time.time()
+c0 = 0.5 * float(np.sum(resid(x0) ** 2))
+print(f"start cost {c0:.1f}  ({time.time()-t0:.0f} s per simulation)", flush=True)
+sol = least_squares(resid, x0, bounds=(lo, hi), method="trf", max_nfev=40, x_scale="jac", diff_step=1e-3, verbose=0)
+p, kappa = unpack(sol.x)
+r = run(p)
+out = {"free": FREE + ["kappa_Zn"], "params": {**{n: p[n] for n in FREE}, "kappa_Zn": kappa},
+       "fixed_from_independent_outflow_fit": {k: p0[k] for k in p0 if k not in FREE},
+       "at_bound": [n for n, v, l, h in zip(FREE + ["kappa_Zn"], sol.x, lo, hi) if min(v - l, h - v) < 0.01],
+       "cost_start": c0, "cost": float(sol.cost), "nfev": int(sol.nfev), "sim_failures": N_FAIL[0],
+       "minutes": round((time.time() - t0) / 60, 1), "sip_sd_uS_cm": SIP_SD, "sip_stride": SIP_STRIDE,
+       "rmse_outflow_mmol_l": {sp: float(np.sqrt(np.mean((np.array(r.outflow_mmol_l[sp])[i_out] - y) ** 2)))
+                               for sp, y in cfg["obs"].items()},
+       "pairs": {}}
+
+fig, axes = plt.subplots(2, 2, figsize=(13, 8), sharex=True, gridspec_kw={"height_ratios": [3, 1.3]})
+for col, pair in enumerate(X):
+    d, theta = predict(r, p, kappa, pair)
+    th, dobs = S[pair]["th"], S[pair]["dobs"]
+    draws = po["delta_sigma"].sel(experiment=2).stack(s=("chain", "draw")).values[:, PI[pair], :]
+    plo, pmid, phi_ = np.nanpercentile(draws, [5, 50, 95], axis=1)
+    dp = np.interp(th, t_post_h, pmid)
+    m = th >= 0; late = th > 65
+    rm = lambda a: float(np.sqrt(np.mean((a[m] - dobs[m]) ** 2)))
+    out["pairs"][pair] = {"rmse_uS_cm": {"agent_joint": rm(d), "paper": rm(dp)},
+                          "agent_vs_paper_rms_uS_cm": float(np.sqrt(np.mean((d[m] - dp[m]) ** 2))),
+                          "after65h_mean_uS_cm": {"observed": float(dobs[late].mean()), "agent_joint": float(d[late].mean()),
+                                                  "paper": float(dp[late].mean())},
+                          "max_zn_site_fraction": float(theta.max())}
+    ax = axes[0, col]
+    ax.fill_between(t_post_h, plo, phi_, color="#4C78A8", alpha=0.2, lw=0, label="Paper's model, 90 % band (check)")
+    ax.plot(t_post_h, pmid, "--", color="#4C78A8", lw=1.8, label="Paper's model, median (check)")
+    ax.plot(th, dobs, ".", ms=3, color="black", label="Measured Δσ″ (1 Hz)")
+    ax.plot(th, d, "-", color="#F58518", lw=2.2, label=f"Agent: transport → exchange sites → pore-scale model (κ_Zn = {kappa:+.2f})")
+    e = out["pairs"][pair]["rmse_uS_cm"]
+    ax.text(0.98, 0.97, f"RMSE vs data (µS/cm)\nagent {e['agent_joint']:.3f}\npaper {e['paper']:.3f}",
+            transform=ax.transAxes, ha="right", va="top", fontsize=9, bbox=dict(boxstyle="round", fc="white", ec="0.8"))
+    ax.set_title(f"{pair} pair (x = {X[pair]*100:.2f} cm)", loc="left", fontsize=11)
+    ax.set_ylabel("Δσ″ at 1 Hz (µS/cm)"); ax.grid(alpha=0.3); ax.set_xlim(-14, 96)
+    ax = axes[1, col]
+    ax.plot(th, theta, color="0.3", lw=1.5)
+    ax.set_ylabel("Zn share of\nexchange sites"); ax.set_xlabel("Time since injection start (h)"); ax.grid(alpha=0.3)
+h, l = axes[0, 0].get_legend_handles_labels()
+fig.legend(h, l, loc="lower center", ncol=2, frameon=False, fontsize=9)
+fig.suptitle("ZnBr2 on OM01: agent's coupled model fitted to outflow and Δσ″ together; paper's model as independent check",
+             fontsize=11)
+fig.tight_layout(rect=(0, 0.08, 1, 0.96))
+fig.savefig(f"{OUT_DIR}/sip_coupled_zn_joint.png", dpi=150)
+json.dump(out, open(f"{OUT_DIR}/sip_coupled_zn_joint.json", "w"), indent=1, default=float)
+print(json.dumps(out, indent=1, default=float))

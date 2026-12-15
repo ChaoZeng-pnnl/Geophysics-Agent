@@ -1,0 +1,13 @@
+[project]
+name = "langfuse-cdk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aws-cdk-lib==2.177.0",
+    "cdk-ecr-deployment==3.0.82",
+    "constructs>=10.0.0,<11.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+]

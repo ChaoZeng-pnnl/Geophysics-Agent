@@ -1,0 +1,90 @@
+[
+ {
+  "name": "load_tool_result_into_sandbox",
+  "input": {
+   "sandbox": "analysis",
+   "tool_name": "characterization__fit_sigma_imag_series"
+  }
+ },
+ {
+  "name": "load_tool_result_into_sandbox",
+  "input": {
+   "sandbox": "analysis",
+   "tool_name": "characterization__get_digitized_series"
+  }
+ },
+ {
+  "name": "analysis_engine",
+  "input": {
+   "python_code": "import json\nd=json.load(open('fit_sigma_imag_series.json'))\nprint(list(d.keys()))\nst=d['stages']\nfor s in st:\n    print({k:(round(v,4) if isinstance(v,float) else v) for k,v in s.items() if not isinstance(v,list)})\ne=json.load(open('get_digitized_series.json'))\nprint(list(e.keys()))\nc=e['curves']['solution_conductivity_uScm']\nprint({k:(v if not isinstance(v,list) else len(v)) for k,v in c.items()})\nfor x,y,m in zip(c['x_values'],c['values'],c['digitization_methods']):print(round(x,1),round(y),m)\nprint({k:v for k,v in e.items() if k!='curves'})"
+  }
+ },
+ {
+  "name": "analysis_engine",
+  "input": {
+   "python_code": "import json\nd=json.load(open('fit_sigma_imag_series.json'))\nprint(d['digitization_methods']);print(d['interpretation']);print(d['limitations'])\ns=[x for x in d['stages'] if x['stage']=='day3'][0];print(s['tau_s'],s['tau_s_std'])\ne=json.load(open('get_digitized_series.json'));print(e['curves']['pH']['digitization_methods'].count('merged_split'))"
+  }
+ },
+ {
+  "name": "search_hybrid",
+  "input": {
+   "question": "PNNL-30440 SMI layered column sediment after 100% SMI layer effluent conductivity pH injection static period AGW flow"
+  }
+ },
+ {
+  "name": "modeling_fluid_from_bulk_conductivity",
+  "input": {
+   "labels": [
+    "day3",
+    "day15",
+    "day26",
+    "day27",
+    "day33",
+    "day46",
+    "day55"
+   ],
+   "sigma_bulk_us_cm": [
+    197.5414,
+    61.0632,
+    62.0358,
+    61.0037,
+    61.0037,
+    53.4011,
+    53.4863
+   ],
+   "reference_index": 6,
+   "reference_fluid_us_cm": 302,
+   "reference_fluid_std_us_cm": 36,
+   "check_labels": [
+    "day46",
+    "day55"
+   ],
+   "check_fluid_us_cm": [
+    285,
+    311
+   ],
+   "check_fluid_std_us_cm": [
+    15,
+    58
+   ]
+  }
+ },
+ {
+  "name": "load_tool_result_into_sandbox",
+  "input": {
+   "sandbox": "visualization",
+   "tool_name": "modeling_fluid_from_bulk_conductivity"
+  }
+ },
+ {
+  "name": "load_tool_result_into_sandbox",
+  "input": {
+   "sandbox": "visualization",
+   "tool_name": "characterization__get_digitized_series"
+  }
+ },
+ {
+  "name": "visualization_engine",
+  "input": null
+ }
+]

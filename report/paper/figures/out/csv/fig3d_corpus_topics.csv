@@ -1,0 +1,14 @@
+topic,documents,pattern_on_title_abstract_keywords
+Induced polarization / SIP,611,induced polari|spectral induced|\bsip\b
+Relaxation models,176,cole.cole|debye|warburg|relaxation time
+Electrical resistivity / ERT,142,electrical resistivity|resistivity tomograph|\bert\b
+Remediation,128,remediat
+Iron minerals / sulfides,122,\biron\b|pyrite|magnetite|zero.valent|sulfide
+Complex conductivity,116,complex (electrical )?conductiv
+Electrical double layer,82,stern layer|double layer|electric(al)? double
+Microbial / biogeophysics,69,microb|bacteri|biofilm|biogeophys
+Pore structure / X-ray CT,67,pore (size|structure|throat|network|space)|micro-?ct\b|x-ray (computed )?tomograph
+"Contaminants (U, Tc, ...)",62,uranium|technetium|contaminant
+Mineral precipitation,61,precipitat
+Hanford / vadose zone,39,hanford|vadose
+Apatite / phosphate,2,apatite|phosphat

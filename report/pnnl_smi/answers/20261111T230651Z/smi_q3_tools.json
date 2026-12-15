@@ -1,0 +1,58 @@
+[
+ {
+  "name": "analysis_engine",
+  "input": {
+   "python_code": "import json, numpy as np\ne=json.load(open('get_digitized_series.json'))['curves']['solution_conductivity_uScm']\nx=np.array(e['x_values']);y=np.array(e['values']);m=e['digitization_methods']\nfor a,b,c in zip(x,y,m):print(round(a,1),round(b),c)\nfor lo,hi in [(41,51.5),(51,58.5),(41,58.5)]:\n    s=(x>=lo)&(x<=hi);print(lo,hi,s.sum(),y[s].mean().round(1),y[s].std(ddof=1).round(1) if s.sum()>1 else None)\nprint(y.max(),x[y.argmax()])"
+  }
+ },
+ {
+  "name": "modeling_column_calibration",
+  "input": {
+   "column": "smi100"
+  }
+ },
+ {
+  "name": "modeling_fluid_state_from_conductivity",
+  "input": {
+   "specific_conductance_us_cm": 285
+  }
+ },
+ {
+  "name": "modeling_fluid_state_from_conductivity",
+  "input": {
+   "specific_conductance_us_cm": 310.9
+  }
+ },
+ {
+  "name": "modeling_confounder_budget",
+  "input": {
+   "labels": [
+    "day46",
+    "day55"
+   ],
+   "fluid_conductivity_sm": [
+    0.0285,
+    0.03109
+   ],
+   "observed_chargeability": [
+    0.113,
+    0.111
+   ],
+   "observed_chargeability_std": [
+    0.007,
+    0.011
+   ]
+  }
+ },
+ {
+  "name": "load_tool_result_into_sandbox",
+  "input": {
+   "sandbox": "visualization",
+   "tool_name": "characterization__fit_sigma_imag_series"
+  }
+ },
+ {
+  "name": "visualization_engine",
+  "input": null
+ }
+]

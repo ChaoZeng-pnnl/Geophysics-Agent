@@ -1,0 +1,11 @@
+{
+  "measured_at": "2023-05-11T06:00:00",
+  "instrument": "O&E PSIP",
+  "column_id": "OM01",
+  "condition": "ZnBr2-top",
+  "replicate": 13,
+  "series": "OM01_ZnBr2-top",
+  "geometric_factor_cm": 2.0,
+  "kind": "sip_sweep",
+  "user_comment": "Electrode pair top (channel 7); derived from 20230511T0600Z-ch3-CS_23_IE.csv; times as recorded in the raw export (GMT)"
+}

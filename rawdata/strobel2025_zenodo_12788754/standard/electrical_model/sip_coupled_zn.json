@@ -1,0 +1,80 @@
+{
+ "kappa_fit": {
+  "sensitivity": {
+   "Zn": -0.5870460210814366
+  },
+  "sensitivity_std": {
+   "Zn": 0.027807870860554584
+  },
+  "at_bound": [],
+  "rmse_us_cm": 0.1805900602422392,
+  "rmse_fluid_only_us_cm": 0.2659832265104998,
+  "n_points": 382,
+  "interpretation": "Surface conductance follows kappa_Zn = -0.587 per unit site fraction. RMSE 0.181 uS/cm against 0.266 for the fluid alone.",
+  "limitations": [
+   "kappa is an empirical link between exchange-site occupancy and surface conductance; it does not identify the mechanism (Stern-layer mobility, specific adsorption, a surface precipitate).",
+   "Standard errors assume independent residuals; consecutive SIP sweeps are correlated, so they are too small.",
+   "tau and c are held at the reference; a change in pore geometry is not represented."
+  ]
+ },
+ "b": {
+  "top": 0.2542850821958215,
+  "mid": 0.22521076741116178
+ },
+ "pairs": {
+  "top": {
+   "calibration": {
+    "mean_pore_radius_m": 2.0200225970161927e-05,
+    "pore_radius_std_fraction": 0.3,
+    "surface_diffusivity_m2_s": 1.3e-09,
+    "surface_conductance_ref_s": 9.585568506608467e-09,
+    "reference_fluid_conductivity_s_m": 0.08080000000000001,
+    "reference_ionic_strength_mol_l": 0.019314887828353448,
+    "reference_tau_s": 0.1220063516862313,
+    "reference_c": 0.645478964446706,
+    "reference_chargeability": 0.01879108695547826,
+    "formation_factor": 2.3250263804363454,
+    "porosity": 0.604
+   },
+   "rmse_uS_cm": {
+    "agent_coupled": 0.1361635565160395,
+    "agent_fluid_only": 0.3311083986881852,
+    "paper": 0.1458798285999273
+   },
+   "agent_vs_paper_rms_uS_cm": 0.13065480456660145,
+   "after65h_mean_uS_cm": {
+    "observed": -0.33856332425263985,
+    "agent_coupled": -0.25952736053630915,
+    "paper": -0.40415523788491853
+   },
+   "max_zn_site_fraction": 0.2402623179052403
+  },
+  "mid": {
+   "calibration": {
+    "mean_pore_radius_m": 2.074699532717137e-05,
+    "pore_radius_std_fraction": 0.3,
+    "surface_diffusivity_m2_s": 1.3e-09,
+    "surface_conductance_ref_s": 8.840862399283303e-09,
+    "reference_fluid_conductivity_s_m": 0.08080000000000001,
+    "reference_ionic_strength_mol_l": 0.019314887828353448,
+    "reference_tau_s": 0.1286569425212121,
+    "reference_c": 0.6565708553878474,
+    "reference_chargeability": 0.016909561759431913,
+    "formation_factor": 2.327457281813388,
+    "porosity": 0.604
+   },
+   "rmse_uS_cm": {
+    "agent_coupled": 0.21686013443644345,
+    "agent_fluid_only": 0.1805715591100601,
+    "paper": 0.07841461474757834
+   },
+   "agent_vs_paper_rms_uS_cm": 0.2162811596211074,
+   "after65h_mean_uS_cm": {
+    "observed": -0.1996783065834071,
+    "agent_coupled": -0.19118134437655343,
+    "paper": -0.253806016164579
+   },
+   "max_zn_site_fraction": 0.1899187667153174
+  }
+ }
+}

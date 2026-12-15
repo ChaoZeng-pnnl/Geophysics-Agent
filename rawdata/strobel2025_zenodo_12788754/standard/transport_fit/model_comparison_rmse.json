@@ -1,0 +1,53 @@
+{
+ "NaBr": {
+  "Br": {
+   "agent": 0.43,
+   "paper": 0.7,
+   "agent_vs_paper_max_abs": 1.52
+  },
+  "Na": {
+   "agent": 0.23,
+   "paper": 0.33,
+   "agent_vs_paper_max_abs": 0.78
+  },
+  "Me": {
+   "agent": 0.19,
+   "paper": 0.23,
+   "agent_vs_paper_max_abs": 0.46
+  }
+ },
+ "CaBr2": {
+  "Br": {
+   "agent": 0.54,
+   "paper": 0.77,
+   "agent_vs_paper_max_abs": 2.54
+  },
+  "Ca": {
+   "agent": 0.13,
+   "paper": 0.28,
+   "agent_vs_paper_max_abs": 0.74
+  },
+  "Mg": {
+   "agent": 0.09,
+   "paper": 0.3,
+   "agent_vs_paper_max_abs": 0.67
+  }
+ },
+ "ZnBr2": {
+  "Br": {
+   "agent": 0.8,
+   "paper": 1.15,
+   "agent_vs_paper_max_abs": 1.5
+  },
+  "Zn": {
+   "agent": 0.0,
+   "paper": 0.0,
+   "agent_vs_paper_max_abs": 0.0
+  },
+  "Me": {
+   "agent": 0.24,
+   "paper": 0.62,
+   "agent_vs_paper_max_abs": 1.23
+  }
+ }
+}

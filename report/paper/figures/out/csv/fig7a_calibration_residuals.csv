@@ -1,0 +1,13 @@
+column,condition,parameter,residual_sigma
+col32_1mMNaCl,generic defaults,tau_s,168.1653
+col32_1mMNaCl,radius only,tau_s,-1.0355
+col32_1mMNaCl,full calibration,tau_s,-0.4612
+col32_1mMNaCl,generic defaults,chargeability,-16.9447
+col32_1mMNaCl,radius only,chargeability,-11.9347
+col32_1mMNaCl,full calibration,chargeability,-0.343
+col11_10mMNaCl,generic defaults,tau_s,-1.4426
+col11_10mMNaCl,radius only,tau_s,-0.1421
+col11_10mMNaCl,full calibration,tau_s,-0.0379
+col11_10mMNaCl,generic defaults,chargeability,-1.4072
+col11_10mMNaCl,radius only,chargeability,-1.4421
+col11_10mMNaCl,full calibration,chargeability,0.3311

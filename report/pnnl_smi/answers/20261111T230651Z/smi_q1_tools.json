@@ -1,0 +1,55 @@
+[
+ {
+  "name": "characterization__list_datasets",
+  "input": {}
+ },
+ {
+  "name": "characterization__list_datasets",
+  "input": {
+   "series": "smi_layered_column"
+  }
+ },
+ {
+  "name": "characterization__list_datasets",
+  "input": {
+   "series": "smi_layered_effluent"
+  }
+ },
+ {
+  "name": "characterization__list_runs",
+  "input": {
+   "series": "smi100_digitizedFig348"
+  }
+ },
+ {
+  "name": "characterization__list_runs",
+  "input": {
+   "series": "smi100_effluentFig352"
+  }
+ },
+ {
+  "name": "characterization__fit_sigma_imag_series",
+  "input": {
+   "series": "smi100_digitizedFig348",
+   "run_id": "20261110T000000_5966dd94"
+  }
+ },
+ {
+  "name": "characterization__get_digitized_series",
+  "input": {
+   "series": "smi100_effluentFig352",
+   "run_id": "20261110T000000_fd6f39ed"
+  }
+ },
+ {
+  "name": "load_tool_result_into_sandbox",
+  "input": {
+   "tool_name": "characterization__fit_sigma_imag_series",
+   "sandbox": "visualization"
+  }
+ },
+ {
+  "name": "visualization_engine",
+  "input": null
+ }
+]

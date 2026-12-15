@@ -1,0 +1,240 @@
+{
+ "reference_fluid_uS_cm": [
+  808.0,
+  9.0
+ ],
+ "b_used": {
+  "top": 0.2542850821958215,
+  "mid": 0.22521076741116178
+ },
+ "pairs": {
+  "top": {
+   "bulk_fluid": {
+    "surface_0": {
+     "formation_factor": 2.325026380436345,
+     "formation_factor_std": 0.025897571069216713,
+     "checks": [
+      {
+       "label": "t=23.25h",
+       "ratio": 1.129,
+       "residual_sigma": 2.508
+      },
+      {
+       "label": "t=27.75h",
+       "ratio": 1.242,
+       "residual_sigma": 4.669
+      },
+      {
+       "label": "t=31.25h",
+       "ratio": 1.179,
+       "residual_sigma": 3.458
+      },
+      {
+       "label": "t=71.25h",
+       "ratio": 0.948,
+       "residual_sigma": -1.01
+      },
+      {
+       "label": "t=74.75h",
+       "ratio": 0.97,
+       "residual_sigma": -0.58
+      },
+      {
+       "label": "t=79.25h",
+       "ratio": 0.968,
+       "residual_sigma": -0.625
+      }
+     ],
+     "n_checks": 6,
+     "n_consistent": 3
+    },
+    "surface_10pct": {
+     "formation_factor": 2.5833626449292724,
+     "formation_factor_std": 0.028775078965796348,
+     "checks": [
+      {
+       "label": "t=23.25h",
+       "ratio": 1.202,
+       "residual_sigma": 3.899
+      },
+      {
+       "label": "t=27.75h",
+       "ratio": 1.322,
+       "residual_sigma": 6.174
+      },
+      {
+       "label": "t=31.25h",
+       "ratio": 1.254,
+       "residual_sigma": 4.892
+      },
+      {
+       "label": "t=71.25h",
+       "ratio": 0.932,
+       "residual_sigma": -1.333
+      },
+      {
+       "label": "t=74.75h",
+       "ratio": 0.955,
+       "residual_sigma": -0.884
+      },
+      {
+       "label": "t=79.25h",
+       "ratio": 0.953,
+       "residual_sigma": -0.914
+      }
+     ],
+     "n_checks": 6,
+     "n_consistent": 3
+    }
+   },
+   "fluid_comparison": {
+    "front1_bulk_h": 2.75,
+    "front1_transport_h": 2.75,
+    "front2_bulk_h": 51.25,
+    "front2_transport_h": 50.25,
+    "plateau_mean_bulk_uS_cm": 1901.0450585590088,
+    "plateau_mean_transport_uS_cm": 1792.286283729387,
+    "after65h_mean_bulk_uS_cm": 693.5791817004684,
+    "after65h_mean_transport_uS_cm": 802.3631819935764,
+    "rms_difference_uS_cm": 116.57990126417869
+   },
+   "electrical_model": {
+    "calibration": {
+     "tau_ref_s": 0.1220063516862313,
+     "c_ref": 0.645478964446706,
+     "m_ref": 0.01879108695547826,
+     "pore_radius_from_tau_m": 2.0230873375161296e-05,
+     "surface_conductance_ref_S": 9.600111439910866e-09,
+     "b": 0.2542850821958215,
+     "formation_factor": 2.325026380436345
+    },
+    "rmse_vs_data_uS_cm": {
+     "agent_transport_fluid": 0.33113161555018217,
+     "agent_bulk_fluid": 0.2972328742414991,
+     "paper": 0.1458798285999273
+    },
+    "max_abs_observed_uS_cm": 0.6330751604030898,
+    "after65h_mean_uS_cm": {
+     "observed": -0.33856332425263985,
+     "agent_transport_fluid": -0.005155538951015474,
+     "agent_bulk_fluid": -0.07199501038435428,
+     "paper": -0.40415523788491853
+    }
+   }
+  },
+  "mid": {
+   "bulk_fluid": {
+    "surface_0": {
+     "formation_factor": 2.3274572818133876,
+     "formation_factor_std": 0.025924647940990704,
+     "checks": [
+      {
+       "label": "t=23.25h",
+       "ratio": 1.193,
+       "residual_sigma": 3.738
+      },
+      {
+       "label": "t=27.75h",
+       "ratio": 1.322,
+       "residual_sigma": 6.18
+      },
+      {
+       "label": "t=31.25h",
+       "ratio": 1.26,
+       "residual_sigma": 5.002
+      },
+      {
+       "label": "t=71.25h",
+       "ratio": 0.935,
+       "residual_sigma": -1.281
+      },
+      {
+       "label": "t=74.75h",
+       "ratio": 0.956,
+       "residual_sigma": -0.852
+      },
+      {
+       "label": "t=79.25h",
+       "ratio": 0.955,
+       "residual_sigma": -0.88
+      }
+     ],
+     "n_checks": 6,
+     "n_consistent": 3
+    },
+    "surface_10pct": {
+     "formation_factor": 2.5860636464593196,
+     "formation_factor_std": 0.028805164378878558,
+     "checks": [
+      {
+       "label": "t=23.25h",
+       "ratio": 1.273,
+       "residual_sigma": 5.254
+      },
+      {
+       "label": "t=27.75h",
+       "ratio": 1.411,
+       "residual_sigma": 7.833
+      },
+      {
+       "label": "t=31.25h",
+       "ratio": 1.344,
+       "residual_sigma": 6.59
+      },
+      {
+       "label": "t=71.25h",
+       "ratio": 0.917,
+       "residual_sigma": -1.634
+      },
+      {
+       "label": "t=74.75h",
+       "ratio": 0.939,
+       "residual_sigma": -1.187
+      },
+      {
+       "label": "t=79.25h",
+       "ratio": 0.939,
+       "residual_sigma": -1.198
+      }
+     ],
+     "n_checks": 6,
+     "n_consistent": 3
+    }
+   },
+   "fluid_comparison": {
+    "front1_bulk_h": 4.25,
+    "front1_transport_h": 4.25,
+    "front2_bulk_h": 52.75,
+    "front2_transport_h": 52.25,
+    "plateau_mean_bulk_uS_cm": 2012.3882632694172,
+    "plateau_mean_transport_uS_cm": 1779.5186723783936,
+    "after65h_mean_bulk_uS_cm": 686.2617220197382,
+    "after65h_mean_transport_uS_cm": 799.7592000584775,
+    "rms_difference_uS_cm": 179.43863683238308
+   },
+   "electrical_model": {
+    "calibration": {
+     "tau_ref_s": 0.1286569425212121,
+     "c_ref": 0.6565708553878474,
+     "m_ref": 0.016909561759431913,
+     "pore_radius_from_tau_m": 2.0775050047863694e-05,
+     "surface_conductance_ref_S": 8.85281742826493e-09,
+     "b": 0.22521076741116178,
+     "formation_factor": 2.3274572818133876
+    },
+    "rmse_vs_data_uS_cm": {
+     "agent_transport_fluid": 0.18056992026488514,
+     "agent_bulk_fluid": 0.14655482129648256,
+     "paper": 0.07841461474757834
+    },
+    "max_abs_observed_uS_cm": 0.637664042082849,
+    "after65h_mean_uS_cm": {
+     "observed": -0.1996783065834071,
+     "agent_transport_fluid": -0.006166057515825744,
+     "agent_bulk_fluid": -0.06274408611836689,
+     "paper": -0.253806016164579
+    }
+   }
+  }
+ }
+}

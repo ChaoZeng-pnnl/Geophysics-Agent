@@ -1,0 +1,99 @@
+{
+ "col81": {
+  "scenario": "A_fluid_only",
+  "changed_stages": [],
+  "fluid_true_us_cm": [
+   300,
+   2400,
+   1800,
+   900,
+   600,
+   450,
+   400
+  ],
+  "surface_factor": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "col82": {
+  "scenario": "B_surface_only",
+  "changed_stages": [
+   "day20",
+   "day30",
+   "day45",
+   "day60"
+  ],
+  "fluid_true_us_cm": [
+   300,
+   300,
+   300,
+   300,
+   300,
+   300,
+   300
+  ],
+  "surface_factor": [
+   1,
+   1,
+   1,
+   1.15,
+   1.3,
+   1.45,
+   1.6
+  ]
+ },
+ "col83": {
+  "scenario": "C_both",
+  "changed_stages": [
+   "day30",
+   "day45",
+   "day60"
+  ],
+  "fluid_true_us_cm": [
+   300,
+   2400,
+   1800,
+   900,
+   600,
+   450,
+   400
+  ],
+  "surface_factor": [
+   1,
+   1,
+   1,
+   1,
+   1.2,
+   1.4,
+   1.6
+  ]
+ },
+ "col84": {
+  "scenario": "D_null_noisy",
+  "changed_stages": [],
+  "fluid_true_us_cm": [
+   300,
+   300,
+   300,
+   300,
+   300,
+   300,
+   300
+  ],
+  "surface_factor": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ }
+}

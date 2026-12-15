@@ -1,0 +1,74 @@
+{
+ "free": [
+  "porosity",
+  "smax",
+  "K_Me",
+  "K_Zn",
+  "kd_Me",
+  "kd_Zn",
+  "kprecip_Zn",
+  "kappa_Zn",
+  "b_top",
+  "b_mid"
+ ],
+ "params": {
+  "porosity": 0.5857512170813608,
+  "smax": 0.1451723361233856,
+  "K_Me": 0.02037364634650345,
+  "K_Zn": 0.0004275097996714538,
+  "kd_Me": 1.5551228658969123e-05,
+  "kd_Zn": 0.04957778248307128,
+  "kprecip_Zn": 3.031786160797561e-05,
+  "kappa_Zn": -0.23841065384233093,
+  "b_top": 0.2549656690274998,
+  "b_mid": 0.3256391703713152
+ },
+ "weighting": "each block (Me, Br, Zn, SIP top, SIP mid) divided by sqrt(n)",
+ "fixed_from_independent_outflow_fit": {
+  "dispersivity": 0.011761115759801103,
+  "cin_Br_Zn": 21.02273482165296
+ },
+ "at_bound": [
+  "kd_Zn"
+ ],
+ "cost_start": 8.25577642629851,
+ "cost": 2.5244146305154382,
+ "nfev": 25,
+ "sim_failures": 0,
+ "minutes": 27.7,
+ "sip_sd_uS_cm": 0.05,
+ "sip_stride": 2,
+ "rmse_outflow_mmol_l": {
+  "Me": 0.42905577376583526,
+  "Zn": 1.749774344652819e-45,
+  "Br": 0.8244196888204921
+ },
+ "pairs": {
+  "top": {
+   "rmse_uS_cm": {
+    "agent_joint": 0.07199356106199373,
+    "paper": 0.1458798285999273
+   },
+   "agent_vs_paper_rms_uS_cm": 0.1065174457605289,
+   "after65h_mean_uS_cm": {
+    "observed": -0.33856332425263985,
+    "agent_joint": -0.3687829478647381,
+    "paper": -0.40415523788491853
+   },
+   "max_zn_site_fraction": 0.8381798260509778
+  },
+  "mid": {
+   "rmse_uS_cm": {
+    "agent_joint": 0.06517563327771515,
+    "paper": 0.07841461474757834
+   },
+   "agent_vs_paper_rms_uS_cm": 0.040839589977821666,
+   "after65h_mean_uS_cm": {
+    "observed": -0.1996783065834071,
+    "agent_joint": -0.19410943753641155,
+    "paper": -0.253806016164579
+   },
+   "max_zn_site_fraction": 0.5048842668637139
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+  "geophysics-corpus": {
+    "mappings": {
+      "dynamic": "strict",
+      "properties": {
+        "authors": {
+          "type": "text",
+          "fields": {
+            "raw": {
+              "type": "keyword"
+            }
+          }
+        },
+        "chunk_id": {
+          "type": "keyword"
+        },
+        "chunk_index": {
+          "type": "integer"
+        },
+        "chunk_type": {
+          "type": "keyword"
+        },
+        "content": {
+          "type": "text",
+          "analyzer": "standard"
+        },
+        "doc_id": {
+          "type": "keyword"
+        },
+        "doi": {
+          "type": "keyword"
+        },
+        "embedding": {
+          "type": "knn_vector",
+          "dimension": 1024,
+          "method": {
+            "engine": "faiss",
+            "space_type": "cosinesimil",
+            "name": "hnsw",
+            "parameters": {
+              "ef_construction": 256,
+              "m": 16
+            }
+          },
+          "mode": "on_disk",
+          "compression_level": "32x"
+        },
+        "figure_caption": {
+          "type": "text"
+        },
+        "figure_id": {
+          "type": "keyword"
+        },
+        "figure_image_url": {
+          "type": "keyword"
+        },
+        "journal": {
+          "type": "keyword"
+        },
+        "keywords": {
+          "type": "keyword"
+        },
+        "page_no": {
+          "type": "integer"
+        },
+        "table_caption": {
+          "type": "text"
+        },
+        "table_file_url": {
+          "type": "keyword"
+        },
+        "title": {
+          "type": "text",
+          "fields": {
+            "raw": {
+              "type": "keyword"
+            }
+          }
+        },
+        "year": {
+          "type": "integer"
+        }
+      }
+    },
+    "settings": {
+      "index": {
+        "knn.remote_index_build": {
+          "enabled": "true"
+        },
+        "number_of_shards": "2",
+        "provided_name": "geophysics-corpus",
+        "default_pipeline": "titan-embedding-pipeline",
+        "knn": "true",
+        "custom_doc_id_enabled": "true",
+        "number_of_replicas": "0",
+        "uuid": "t2H1hZ8BFqkKH0Y8Ay3L",
+        "version": {
+          "created": "137247827"
+        }
+      }
+    }
+  }
+}

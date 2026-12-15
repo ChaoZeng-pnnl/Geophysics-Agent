@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="937" viewBox="0 0 1250 937" font-family="Helvetica,Arial,sans-serif">
+<rect width="1250" height="937" fill="#FFFFFF"/>
+<defs><marker id="dn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#37474F"/></marker></defs>
+<text x="90" y="22" font-size="13" font-weight="700" letter-spacing="0.6" fill="#546E7A">ASKS</text>
+<text x="334" y="22" font-size="13" font-weight="700" letter-spacing="0.6" fill="#546E7A">TOOLS</text>
+<text x="648" y="22" font-size="13" font-weight="700" letter-spacing="0.6" fill="#546E7A">PRODUCES</text>
+<text x="952" y="22" font-size="13" font-weight="700" letter-spacing="0.6" fill="#546E7A">STOPS OR REFUSES WHEN</text>
+<rect x="80" y="28.0" width="1156" height="144.3" rx="8" fill="#FAFAFA" stroke="#E0E4E7" stroke-width="1"/>
+<rect x="14" y="34.0" width="58" height="58" rx="6" fill="#01A88D"/><g transform="translate(26.8,46.8) scale(1.3533)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3.5 v17 h16.5"/><polyline points="6.5,16.5 10.5,10.5 14,13.5 19.5,6" fill="none"/></g>
+<path d="M 43.0 96.0 V 192.3" stroke="#37474F" stroke-width="1.5" fill="none" marker-end="url(#dn)"/>
+<text x="90" y="50.0" font-size="15" font-weight="700" fill="#232F3E">Q1  Trust</text>
+<text x="90" y="70.0" font-size="13" font-style="italic" fill="#37474F">Which observables can I use?</text>
+<text x="334" y="48.0" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">run_kk_check</text>
+<text x="334" y="65.0" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">qc_series</text>
+<text x="334" y="82.0" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_sigma_imag_series</text>
+<text x="334" y="99.0" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_series</text>
+<text x="334" y="116.0" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">series_reproducibility</text>
+<text x="334" y="133.0" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">extract_sip_features</text>
+<circle cx="651" cy="44.0" r="2.6" fill="#01A88D"/>
+<text x="660" y="48.0" font-size="13" fill="#37474F">τ, c and Seigel m per stage, each with ±1σ</text>
+<circle cx="651" cy="66.1" r="2.6" fill="#01A88D"/>
+<text x="660" y="70.1" font-size="13" fill="#37474F">a resolved / not-resolved flag on every τ</text>
+<circle cx="651" cy="88.2" r="2.6" fill="#01A88D"/>
+<text x="660" y="92.2" font-size="13" fill="#37474F">between-run scatter, where replicates exist</text>
+<circle cx="955" cy="44.0" r="2.6" fill="#90A4AE"/>
+<text x="964" y="48.0" font-size="13" fill="#37474F">τ is not quoted when the peak lies outside</text>
+<text x="964" y="65.0" font-size="13" fill="#37474F">the band or its error exceeds half its</text>
+<text x="964" y="82.0" font-size="13" fill="#37474F">value</text>
+<circle cx="955" cy="100.1" r="2.6" fill="#90A4AE"/>
+<text x="964" y="104.1" font-size="13" fill="#37474F">frequency trims are recorded as exclusions,</text>
+<text x="964" y="121.1" font-size="13" fill="#37474F">never applied silently</text>
+<circle cx="955" cy="139.2" r="2.6" fill="#90A4AE"/>
+<text x="964" y="143.2" font-size="13" fill="#37474F">without replicates, errors are labelled</text>
+<text x="964" y="160.2" font-size="13" fill="#37474F">single-fit</text>
+<rect x="80" y="190.3" width="1156" height="127.3" rx="8" fill="#FFFFFF" stroke="#E0E4E7" stroke-width="1"/>
+<rect x="14" y="196.3" width="58" height="58" rx="6" fill="#C925D1"/><g transform="translate(26.8,209.1) scale(1.3533)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 c3.5 4.6 6 8 6 11 a6 6 0 0 1 -12 0 c0 -3 2.5 -6.4 6 -11 Z"/></g>
+<path d="M 43.0 258.3 V 337.6" stroke="#37474F" stroke-width="1.5" fill="none" marker-end="url(#dn)"/>
+<text x="90" y="212.3" font-size="15" font-weight="700" fill="#232F3E">Q3  Pore fluid</text>
+<text x="90" y="232.3" font-size="13" font-style="italic" fill="#37474F">Which water did each stage</text>
+<text x="90" y="249.3" font-size="13" font-style="italic" fill="#37474F">see?</text>
+<text x="334" y="210.3" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">get_digitized_series</text>
+<text x="334" y="227.3" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">get_monitoring_series</text>
+<text x="334" y="244.3" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fluid_from_bulk_conductivity</text>
+<text x="334" y="261.3" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fluid_state_from_conductivity</text>
+<text x="334" y="278.3" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">build_observation_timeline</text>
+<text x="334" y="295.3" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">reconcile_time_axis</text>
+<circle cx="651" cy="206.3" r="2.6" fill="#C925D1"/>
+<text x="660" y="210.3" font-size="13" fill="#37474F">σw and ionic strength per stage (PHREEQC)</text>
+<circle cx="651" cy="228.4" r="2.6" fill="#C925D1"/>
+<text x="660" y="232.4" font-size="13" fill="#37474F">the source of each: protocol, effluent window</text>
+<text x="660" y="249.4" font-size="13" fill="#37474F">or bulk σ′</text>
+<circle cx="651" cy="267.5" r="2.6" fill="#C925D1"/>
+<text x="660" y="271.5" font-size="13" fill="#37474F">bulk-derived fluid checked against effluent;</text>
+<text x="660" y="288.5" font-size="13" fill="#37474F">F against the lab value</text>
+<circle cx="955" cy="206.3" r="2.6" fill="#90A4AE"/>
+<text x="964" y="210.3" font-size="13" fill="#37474F">no flow-rate time axis is inferred across a</text>
+<text x="964" y="227.3" font-size="13" fill="#37474F">static period</text>
+<circle cx="955" cy="245.4" r="2.6" fill="#90A4AE"/>
+<text x="964" y="249.4" font-size="13" fill="#37474F">an inferred axis is always labelled as not</text>
+<text x="964" y="266.4" font-size="13" fill="#37474F">a measurement</text>
+<circle cx="955" cy="284.5" r="2.6" fill="#90A4AE"/>
+<text x="964" y="288.5" font-size="13" fill="#37474F">a lab formation factor is a comparison, not</text>
+<text x="964" y="305.5" font-size="13" fill="#37474F">a substitute</text>
+<rect x="80" y="335.6" width="1156" height="127.3" rx="8" fill="#FAFAFA" stroke="#E0E4E7" stroke-width="1"/>
+<rect x="14" y="341.6" width="58" height="58" rx="6" fill="#C925D1"/><g transform="translate(26.8,354.4) scale(1.3533)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 v16 M7 20 h10 M4.5 7 h15"/><path d="M4.5 7 l-2.5 6 h5 Z M19.5 7 l-2.5 6 h5 Z"/></g>
+<path d="M 43.0 403.6 V 482.9" stroke="#37474F" stroke-width="1.5" fill="none" marker-end="url(#dn)"/>
+<text x="90" y="357.6" font-size="15" font-weight="700" fill="#232F3E">Q3  Fluid or surface</text>
+<text x="90" y="377.6" font-size="13" font-style="italic" fill="#37474F">Did the solid change, or only</text>
+<text x="90" y="394.6" font-size="13" font-style="italic" fill="#37474F">the water?</text>
+<text x="334" y="355.6" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">confounder_budget</text>
+<text x="334" y="372.6" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_surface_salinity_exponent</text>
+<text x="334" y="389.6" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">pool_surface_salinity_exponent</text>
+<text x="334" y="406.6" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fluid_only_chargeability</text>
+<circle cx="651" cy="351.6" r="2.6" fill="#C925D1"/>
+<text x="660" y="355.6" font-size="13" fill="#37474F">m·σw per stage: flat if only the water</text>
+<text x="660" y="372.6" font-size="13" fill="#37474F">changed</text>
+<circle cx="651" cy="390.7" r="2.6" fill="#C925D1"/>
+<text x="660" y="394.7" font-size="13" fill="#37474F">b in Σs ∝ Iᵇ, fitted across an injection step</text>
+<circle cx="651" cy="412.8" r="2.6" fill="#C925D1"/>
+<text x="660" y="416.8" font-size="13" fill="#37474F">each stage's distance from the fluid-alone</text>
+<text x="660" y="433.8" font-size="13" fill="#37474F">prediction, in σ</text>
+<circle cx="955" cy="351.6" r="2.6" fill="#90A4AE"/>
+<text x="964" y="355.6" font-size="13" fill="#37474F">an m within 2σ of zero is left out of the</text>
+<text x="964" y="372.6" font-size="13" fill="#37474F">fold-change</text>
+<circle cx="955" cy="390.7" r="2.6" fill="#90A4AE"/>
+<text x="964" y="394.7" font-size="13" fill="#37474F">fewer than two determined stages:</text>
+<text x="964" y="411.7" font-size="13" fill="#37474F">'undetermined'</text>
+<circle cx="955" cy="429.8" r="2.6" fill="#90A4AE"/>
+<text x="964" y="433.8" font-size="13" fill="#37474F">b = 0 and b = 0.5 disagree, b unmeasured:</text>
+<text x="964" y="450.8" font-size="13" fill="#37474F">'depends on surface scaling'</text>
+<rect x="80" y="480.9" width="1156" height="127.3" rx="8" fill="#FFFFFF" stroke="#E0E4E7" stroke-width="1"/>
+<rect x="14" y="486.9" width="58" height="58" rx="6" fill="#8C4FFF"/><g transform="translate(26.8,499.7) scale(1.3533)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 l7.5 3 v5.5 c0 4.6 -3.2 8.2 -7.5 9.5 c-4.3 -1.3 -7.5 -4.9 -7.5 -9.5 V6 Z"/><path d="M8.6 12.2 l2.4 2.4 l4.6 -4.8"/></g>
+<path d="M 43.0 548.9 V 628.2" stroke="#37474F" stroke-width="1.5" fill="none" marker-end="url(#dn)"/>
+<text x="90" y="502.9" font-size="15" font-weight="700" fill="#232F3E">Q4  Robustness</text>
+<text x="90" y="522.9" font-size="13" font-style="italic" fill="#37474F">Does the verdict survive what</text>
+<text x="90" y="539.9" font-size="13" font-style="italic" fill="#37474F">I did not measure?</text>
+<text x="334" y="500.9" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">stage_fluid_robustness</text>
+<text x="334" y="517.9" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">timeline_sensitivity</text>
+<text x="334" y="534.9" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">chargeability_error_tolerance</text>
+<circle cx="651" cy="496.9" r="2.6" fill="#8C4FFF"/>
+<text x="660" y="500.9" font-size="13" fill="#37474F">verdict fractions over fluid ±1σ × b ×</text>
+<text x="660" y="517.9" font-size="13" fill="#37474F">reference stage</text>
+<circle cx="651" cy="536.0" r="2.6" fill="#8C4FFF"/>
+<text x="660" y="540.0" font-size="13" fill="#37474F">the error multiple at which each verdict</text>
+<text x="660" y="557.0" font-size="13" fill="#37474F">flips</text>
+<circle cx="651" cy="575.1" r="2.6" fill="#8C4FFF"/>
+<text x="660" y="579.1" font-size="13" fill="#37474F">the m repeatability the verdict needs,</text>
+<text x="660" y="596.1" font-size="13" fill="#37474F">against near-repeat stages</text>
+<circle cx="955" cy="496.9" r="2.6" fill="#90A4AE"/>
+<text x="964" y="500.9" font-size="13" fill="#37474F">a verdict holding in fewer than 90% of runs</text>
+<text x="964" y="517.9" font-size="13" fill="#37474F">is reported as unsettled</text>
+<circle cx="955" cy="536.0" r="2.6" fill="#90A4AE"/>
+<text x="964" y="540.0" font-size="13" fill="#37474F">a residual in σ is never quoted without its</text>
+<text x="964" y="557.0" font-size="13" fill="#37474F">repeatability condition</text>
+<rect x="80" y="626.2" width="1156" height="127.3" rx="8" fill="#FAFAFA" stroke="#E0E4E7" stroke-width="1"/>
+<rect x="14" y="632.2" width="58" height="58" rx="6" fill="#01A88D"/><g transform="translate(26.8,645.0) scale(1.3533)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="6.5" r="2"/><circle cx="18.5" cy="5.5" r="2"/><circle cx="12" cy="12" r="2.2"/><circle cx="5.5" cy="18" r="2"/><circle cx="18.5" cy="17.5" r="2"/><path d="M7.2 7.6 L10 10.6 M16.6 6.5 L13.9 10.5 M7.2 16.8 L10.2 13.6 M16.7 16.4 L13.9 13.4"/></g>
+<path d="M 43.0 694.2 V 773.5" stroke="#37474F" stroke-width="1.5" fill="none" marker-end="url(#dn)"/>
+<text x="90" y="648.2" font-size="15" font-weight="700" fill="#232F3E">Q2, Q5  Model</text>
+<text x="90" y="668.2" font-size="13" font-style="italic" fill="#37474F">What do the data determine,</text>
+<text x="90" y="685.2" font-size="13" font-style="italic" fill="#37474F">and what next?</text>
+<text x="334" y="646.2" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">column_calibration</text>
+<text x="334" y="663.2" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">estimate_sip_parameters</text>
+<text x="334" y="680.2" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">compare_sip_prediction_to_observation</text>
+<text x="334" y="697.2" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_forward_to_stages</text>
+<text x="334" y="714.2" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">pore_size_constraint</text>
+<text x="334" y="731.2" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">rank_next_measurements</text>
+<circle cx="651" cy="642.2" r="2.6" fill="#01A88D"/>
+<text x="660" y="646.2" font-size="13" fill="#37474F">predicted against observed τ and m, misfit in</text>
+<text x="660" y="663.2" font-size="13" fill="#37474F">σ</text>
+<circle cx="651" cy="681.3" r="2.6" fill="#01A88D"/>
+<text x="660" y="685.3" font-size="13" fill="#37474F">pore radius, D_eff and Σs, each identifiable</text>
+<text x="660" y="702.3" font-size="13" fill="#37474F">or not</text>
+<circle cx="651" cy="720.4" r="2.6" fill="#01A88D"/>
+<text x="660" y="724.4" font-size="13" fill="#37474F">the next measurement ranked by information</text>
+<text x="660" y="741.4" font-size="13" fill="#37474F">gained</text>
+<circle cx="955" cy="642.2" r="2.6" fill="#90A4AE"/>
+<text x="964" y="646.2" font-size="13" fill="#37474F">r²/D_eff and Σs/r degeneracies are</text>
+<text x="964" y="663.2" font-size="13" fill="#37474F">reported, not hidden</text>
+<circle cx="955" cy="681.3" r="2.6" fill="#90A4AE"/>
+<text x="964" y="685.3" font-size="13" fill="#37474F">a held parameter is never reported as</text>
+<text x="964" y="702.3" font-size="13" fill="#37474F">recovered</text>
+<circle cx="955" cy="720.4" r="2.6" fill="#90A4AE"/>
+<text x="964" y="724.4" font-size="13" fill="#37474F">spectra outside the model's width range are</text>
+<text x="964" y="741.4" font-size="13" fill="#37474F">not fitted</text>
+<rect x="80" y="771.5" width="1156" height="127.3" rx="8" fill="#FFFFFF" stroke="#E0E4E7" stroke-width="1"/>
+<rect x="14" y="777.5" width="58" height="58" rx="6" fill="#E7157B"/><g transform="translate(26.8,790.3) scale(1.3533)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.8 h8.5 l4 4 v14.4 h-12.5 Z M14.5 2.8 v4 h4"/><path d="M8.8 11.5 h6.5 M8.8 14.8 h6.5 M8.8 18 h4"/></g>
+<text x="90" y="793.5" font-size="15" font-weight="700" fill="#232F3E">Answer</text>
+<text x="90" y="813.5" font-size="13" font-style="italic" fill="#37474F">What can I say, and on what</text>
+<text x="90" y="830.5" font-size="13" font-style="italic" fill="#37474F">condition?</text>
+<text x="334" y="791.5" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">search_hybrid</text>
+<text x="334" y="808.5" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">search_keyword</text>
+<text x="334" y="825.5" font-size="12.5" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">search_neural</text>
+<circle cx="651" cy="787.5" r="2.6" fill="#E7157B"/>
+<text x="660" y="791.5" font-size="13" fill="#37474F">observations, model results and</text>
+<text x="660" y="808.5" font-size="13" fill="#37474F">interpretation kept apart</text>
+<circle cx="651" cy="826.6" r="2.6" fill="#E7157B"/>
+<text x="660" y="830.6" font-size="13" fill="#37474F">every number traced to the tool that produced</text>
+<text x="660" y="847.6" font-size="13" fill="#37474F">it</text>
+<circle cx="651" cy="865.7" r="2.6" fill="#E7157B"/>
+<text x="660" y="869.7" font-size="13" fill="#37474F">citations to the retrieved chunks; conditions</text>
+<text x="660" y="886.7" font-size="13" fill="#37474F">and limits</text>
+<circle cx="955" cy="787.5" r="2.6" fill="#90A4AE"/>
+<text x="964" y="791.5" font-size="13" fill="#37474F">no number from the language model or the</text>
+<text x="964" y="808.5" font-size="13" fill="#37474F">literature</text>
+<circle cx="955" cy="826.6" r="2.6" fill="#90A4AE"/>
+<text x="964" y="830.6" font-size="13" fill="#37474F">no mineral identity from SIP alone; a</text>
+<text x="964" y="847.6" font-size="13" fill="#37474F">saturation index is not proof of</text>
+<text x="964" y="864.6" font-size="13" fill="#37474F">precipitation</text>
+<text x="14" y="923" font-size="12" fill="#607D8B">Tool names as registered in the three services; the build fails if any is renamed or removed. Steps run top to bottom: the forward fit (Q2, Q5) needs the per-stage fluid from Q3.</text>
+</svg>

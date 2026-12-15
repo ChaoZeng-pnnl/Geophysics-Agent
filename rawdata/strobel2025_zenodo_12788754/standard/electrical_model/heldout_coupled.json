@@ -1,0 +1,113 @@
+{
+ "bottom_pair": {
+  "calibration": {
+   "mean_pore_radius_m": 2.0480771729140424e-05,
+   "pore_radius_std_fraction": 0.3,
+   "surface_diffusivity_m2_s": 1.3e-09,
+   "surface_conductance_ref_s": 7.690535672693461e-09,
+   "reference_fluid_conductivity_s_m": 0.08080000000000001,
+   "reference_ionic_strength_mol_l": 0.019314887828353448,
+   "reference_tau_s": 0.1253316471037217,
+   "reference_c": 0.6510249099172767,
+   "reference_chargeability": 0.01493309221871915,
+   "formation_factor": 1.9017084385398715,
+   "porosity": 0.604
+  },
+  "m_ref_from_sigma_imag": 0.01493309221871915,
+  "rmse_uS_cm": {
+   "paper": 0.10278868822903542,
+   "outflow_only": 0.21487347633937626,
+   "joint_v1": 0.1534722166183444,
+   "joint_v2": 0.11994733114375283,
+   "v3_point": 0.10982034809577006,
+   "v3_segment": 0.11025232541178424,
+   "v4_relax": 0.10630944517880908
+  },
+  "after65h_mean_uS_cm": {
+   "observed": -0.04883186831743826,
+   "paper": -0.025650393063969983,
+   "outflow_only": -0.10703582710521774,
+   "joint_v1": -0.0030901342212114897,
+   "joint_v2": -0.008955423673886445,
+   "v3_point": -0.00922392561990643,
+   "v3_segment": -0.005782254432491607,
+   "v4_relax": -0.007283242764758054
+  }
+ },
+ "outflow": {
+  "NaBr": {
+   "own_fit_in_sample": {
+    "Na": 0.227,
+    "Me": 0.189,
+    "Br": 0.426
+   },
+   "outflow_only": {
+    "Na": 0.834,
+    "Me": 0.297,
+    "Br": 0.722
+   },
+   "joint_v1": {
+    "Na": 0.37,
+    "Me": 0.371,
+    "Br": 0.722
+   },
+   "joint_v2": {
+    "Na": 1.049,
+    "Me": 0.669,
+    "Br": 0.664
+   },
+   "v3_point": {
+    "Na": 1.438,
+    "Me": 0.85,
+    "Br": 0.667
+   },
+   "v3_segment": {
+    "Na": 2.348,
+    "Me": 1.26,
+    "Br": 0.652
+   },
+   "v4_relax": {
+    "Na": 0.873,
+    "Me": 0.589,
+    "Br": 0.667
+   }
+  },
+  "CaBr2": {
+   "own_fit_in_sample": {
+    "Ca": 0.131,
+    "Mg": 0.089,
+    "Br": 0.545
+   },
+   "outflow_only": {
+    "Ca": 0.427,
+    "Mg": 0.238,
+    "Br": 1.188
+   },
+   "joint_v1": {
+    "Ca": 0.427,
+    "Mg": 0.238,
+    "Br": 1.188
+   },
+   "joint_v2": {
+    "Ca": 0.635,
+    "Mg": 0.488,
+    "Br": 1.075
+   },
+   "v3_point": {
+    "Ca": 0.648,
+    "Mg": 0.498,
+    "Br": 1.08
+   },
+   "v3_segment": {
+    "Ca": 0.705,
+    "Mg": 0.54,
+    "Br": 1.049
+   },
+   "v4_relax": {
+    "Ca": 0.652,
+    "Mg": 0.501,
+    "Br": 1.081
+   }
+  }
+ }
+}

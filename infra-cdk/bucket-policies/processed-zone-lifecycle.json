@@ -1,0 +1,16 @@
+{
+  "Rules": [
+    {
+      "ID": "expire-athena-query-results",
+      "Status": "Enabled",
+      "Filter": { "Prefix": "_athena-results/" },
+      "Expiration": { "Days": 7 }
+    },
+    {
+      "ID": "abort-incomplete-multipart-uploads",
+      "Status": "Enabled",
+      "Filter": { "Prefix": "" },
+      "AbortIncompleteMultipartUpload": { "DaysAfterInitiation": 7 }
+    }
+  ]
+}

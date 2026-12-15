@@ -1,0 +1,174 @@
+{
+ "sigma_real_scale": 5.0,
+ "layer": "sed_after_100SMI",
+ "days": {
+  "day3": {
+   "phase": {
+    "n": 57,
+    "rejected_frequencies_hz": [
+     0.001215994
+    ],
+    "degree": 7,
+    "rms_mrad": 0.0829
+   },
+   "sigma_real": {
+    "n": 29,
+    "rejected_frequencies_hz": [
+     0.002636651
+    ],
+    "degree": 4,
+    "rms_uScm": 1.116
+   },
+   "grid_hz": [
+    0.001274275,
+    716.5774921569317
+   ],
+   "n_grid": 47,
+   "sigma_real_level_uScm": 197.541411371162
+  },
+  "day15": {
+   "phase": {
+    "n": 50,
+    "rejected_frequencies_hz": [
+     4.18558018,
+     10.71764801,
+     285.627699,
+     369.2692728
+    ],
+    "degree": 8,
+    "rms_mrad": 0.0969
+   },
+   "sigma_real": {
+    "n": 29,
+    "rejected_frequencies_hz": [
+     248.1628923,
+     288.7528742,
+     325.9551857,
+     454.8777947,
+     513.4832907
+    ],
+    "degree": 4,
+    "rms_uScm": 1.0634
+   },
+   "grid_hz": [
+    0.001062468,
+    796.7386008010355
+   ],
+   "n_grid": 48,
+   "sigma_real_level_uScm": 61.06321263152758
+  },
+  "day26": {
+   "phase": {
+    "n": 41,
+    "rejected_frequencies_hz": [],
+    "degree": 8,
+    "rms_mrad": 0.1166
+   },
+   "sigma_real": {
+    "n": 23,
+    "rejected_frequencies_hz": [],
+    "degree": 3,
+    "rms_uScm": 0.5287
+   },
+   "grid_hz": [
+    0.001062468,
+    796.7386008010355
+   ],
+   "n_grid": 48,
+   "sigma_real_level_uScm": 62.03583634828429
+  },
+  "day27": {
+   "phase": {
+    "n": 42,
+    "rejected_frequencies_hz": [
+     0.001435589,
+     0.021195133,
+     786.930815
+    ],
+    "degree": 8,
+    "rms_mrad": 0.0499
+   },
+   "sigma_real": {
+    "n": 21,
+    "rejected_frequencies_hz": [
+     1.528306733,
+     415.3565396
+    ],
+    "degree": 4,
+    "rms_uScm": 0.3589
+   },
+   "grid_hz": [
+    0.001062468,
+    796.7386008010355
+   ],
+   "n_grid": 48,
+   "sigma_real_level_uScm": 61.00365705896773
+  },
+  "day33": {
+   "phase": {
+    "n": 37,
+    "rejected_frequencies_hz": [],
+    "degree": 8,
+    "rms_mrad": 0.057
+   },
+   "sigma_real": {
+    "n": 21,
+    "rejected_frequencies_hz": [
+     1.528306733,
+     415.3565396
+    ],
+    "degree": 4,
+    "rms_uScm": 0.3589
+   },
+   "grid_hz": [
+    0.001062468,
+    796.7386008010355
+   ],
+   "n_grid": 48,
+   "sigma_real_level_uScm": 61.00365705896773
+  },
+  "day46": {
+   "phase": {
+    "n": 42,
+    "rejected_frequencies_hz": [
+     690.6357807,
+     1034.940999
+    ],
+    "degree": 6,
+    "rms_mrad": 0.1393
+   },
+   "sigma_real": {
+    "n": 23,
+    "rejected_frequencies_hz": [],
+    "degree": 4,
+    "rms_uScm": 0.5867
+   },
+   "grid_hz": [
+    0.001,
+    749.8942093324558
+   ],
+   "n_grid": 48,
+   "sigma_real_level_uScm": 53.40108219624763
+  },
+  "day55": {
+   "phase": {
+    "n": 34,
+    "rejected_frequencies_hz": [],
+    "degree": 6,
+    "rms_mrad": 0.1478
+   },
+   "sigma_real": {
+    "n": 32,
+    "rejected_frequencies_hz": [],
+    "degree": 4,
+    "rms_uScm": 0.6102
+   },
+   "grid_hz": [
+    0.00109515,
+    821.2466433504387
+   ],
+   "n_grid": 48,
+   "sigma_real_level_uScm": 53.486332608437294
+  }
+ }
+}

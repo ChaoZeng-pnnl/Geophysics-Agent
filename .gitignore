@@ -1,0 +1,25 @@
+# Local secrets — these currently hold live AWS session credentials.
+.env
+*/.env
+
+# Virtualenvs / build output
+.venv/
+__pycache__/
+*.pyc
+cdk.out/
+*.log
+*.bak.*
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+cdk.out/
+*.log
+.pytest_cache/
+rawdata/strobel2025_zenodo_12788754/DataPublication/
+rawdata/strobel2025_zenodo_12788754/DataPublication.zip
+*.aux
+*.blg
+*.out

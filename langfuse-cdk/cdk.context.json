@@ -1,0 +1,76 @@
+{
+  "vpc-provider:account=096429910977:filter.vpc-id=vpc-0c9fbc806f6406ae4:region=us-west-2:returnAsymmetricSubnets=true": {
+    "vpcId": "vpc-0c9fbc806f6406ae4",
+    "vpcCidrBlock": "10.15.228.0/24",
+    "ownerAccountId": "096429910977",
+    "availabilityZones": [],
+    "subnetGroups": [
+      {
+        "name": "Public",
+        "type": "Public",
+        "subnets": [
+          {
+            "subnetId": "subnet-0e6f8dc1eaefeef48",
+            "cidr": "10.15.228.128/27",
+            "availabilityZone": "us-west-2a",
+            "routeTableId": "rtb-07b738a80d50f6556"
+          },
+          {
+            "subnetId": "subnet-083de5231d0922288",
+            "cidr": "10.15.228.160/27",
+            "availabilityZone": "us-west-2b",
+            "routeTableId": "rtb-077671b10061ab4f3"
+          }
+        ]
+      },
+      {
+        "name": "Private",
+        "type": "Private",
+        "subnets": [
+          {
+            "subnetId": "subnet-07ce354bd04ec59cd",
+            "cidr": "10.15.228.0/26",
+            "availabilityZone": "us-west-2a",
+            "routeTableId": "rtb-0f2ee2fae519e425b"
+          },
+          {
+            "subnetId": "subnet-0889800129015d693",
+            "cidr": "10.15.228.64/26",
+            "availabilityZone": "us-west-2b",
+            "routeTableId": "rtb-0ac1130c7623173a9"
+          }
+        ]
+      },
+      {
+        "name": "Isolated",
+        "type": "Isolated",
+        "subnets": [
+          {
+            "subnetId": "subnet-09ecaa10db4780b13",
+            "cidr": "10.15.228.192/28",
+            "availabilityZone": "us-west-2a",
+            "routeTableId": "rtb-03ba0e36f272f1601"
+          },
+          {
+            "subnetId": "subnet-0c02c45cb627e4e67",
+            "cidr": "10.15.228.224/28",
+            "availabilityZone": "us-west-2a",
+            "routeTableId": "rtb-064c7fce6f36f911a"
+          },
+          {
+            "subnetId": "subnet-05c82bbcd8ba13e03",
+            "cidr": "10.15.228.240/28",
+            "availabilityZone": "us-west-2b",
+            "routeTableId": "rtb-0d812a1f34b486269"
+          },
+          {
+            "subnetId": "subnet-0ea7b414d7a4831c3",
+            "cidr": "10.15.228.208/28",
+            "availabilityZone": "us-west-2b",
+            "routeTableId": "rtb-048dcf23f9420c694"
+          }
+        ]
+      }
+    ]
+  }
+}

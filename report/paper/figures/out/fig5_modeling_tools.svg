@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1008" viewBox="0 0 1200 1008" font-family="Helvetica,Arial,sans-serif">
+<rect width="1200" height="1008" fill="#FFFFFF"/>
+<text x="14" y="28" font-size="19" font-weight="700" fill="#1A2327">Modeling service <tspan font-weight="400" fill="#546E7A">— 33 tools</tspan></text>
+<rect x="14.0" y="46.0" width="381.3" height="258.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="22.0" y="53.0" width="28" height="28" rx="5" fill="#C925D1"/><g transform="translate(27.0,58.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3 v6.2 L4.6 19.2 a1.4 1.4 0 0 0 1.2 2 h12.4 a1.4 1.4 0 0 0 1.2 -2 L14.5 9.2 V3"/><path d="M8 3 h8"/></g>
+<text x="58.0" y="73.0" font-size="15.5" font-weight="700" fill="#232F3E">Aqueous geochemistry (PHREEQC) <tspan font-weight="400" fill="#78909C">· 3</tspan></text>
+<text x="58.0" y="100.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">run_phreeqc_speciation</text>
+<text x="58.0" y="117.0" font-size="13" fill="#546E7A">Run PHREEQC solution speciation and return</text>
+<text x="58.0" y="134.0" font-size="13" fill="#546E7A">saturation indices</text>
+<text x="58.0" y="156.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">simulate_equilibrium_precipitation</text>
+<text x="58.0" y="173.0" font-size="13" fill="#546E7A">Equilibrate solution against minerals; report</text>
+<text x="58.0" y="190.0" font-size="13" fill="#546E7A">amounts precipitated</text>
+<text x="58.0" y="212.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fluid_state_from_conductivity</text>
+<text x="58.0" y="229.0" font-size="13" fill="#546E7A">Measured conductivity → pore-fluid σ and ionic</text>
+<text x="58.0" y="246.0" font-size="13" fill="#546E7A">strength</text>
+<rect x="58.0" y="257.0" width="3" height="32" fill="#C925D1"/>
+<text x="67.0" y="269.0" font-size="12.5" font-style="italic" fill="#37474F">A saturation index is a model result, never evidence</text>
+<text x="67.0" y="286.0" font-size="12.5" font-style="italic" fill="#37474F">of precipitation.</text>
+<rect x="14.0" y="318.0" width="381.3" height="370.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="22.0" y="325.0" width="28" height="28" rx="5" fill="#01A88D"/><g transform="translate(27.0,330.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="6.5" r="2"/><circle cx="18.5" cy="5.5" r="2"/><circle cx="12" cy="12" r="2.2"/><circle cx="5.5" cy="18" r="2"/><circle cx="18.5" cy="17.5" r="2"/><path d="M7.2 7.6 L10 10.6 M16.6 6.5 L13.9 10.5 M7.2 16.8 L10.2 13.6 M16.7 16.4 L13.9 13.4"/></g>
+<text x="58.0" y="345.0" font-size="15.5" font-weight="700" fill="#232F3E">Pore-scale forward model <tspan font-weight="400" fill="#78909C">· 5</tspan></text>
+<text x="58.0" y="372.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">build_pore_network</text>
+<text x="58.0" y="389.0" font-size="13" fill="#546E7A">Build cubic pore network and compute SIP-relevant</text>
+<text x="58.0" y="406.0" font-size="13" fill="#546E7A">geometry (OpenPNM)</text>
+<text x="58.0" y="428.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">estimate_sip_parameters</text>
+<text x="58.0" y="445.0" font-size="13" fill="#546E7A">Estimate Cole-Cole τ and chargeability from pore</text>
+<text x="58.0" y="462.0" font-size="13" fill="#546E7A">size + EDL physics</text>
+<text x="58.0" y="484.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">simulate_mineral_precipitation_effect</text>
+<text x="58.0" y="501.0" font-size="13" fill="#546E7A">Estimate how pore-wall coating by a mineral</text>
+<text x="58.0" y="518.0" font-size="13" fill="#546E7A">changes SIP response</text>
+<text x="58.0" y="540.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">couple_phreeqc_to_sip</text>
+<text x="58.0" y="557.0" font-size="13" fill="#546E7A">Forward model: precipitation amount (mol/L) →</text>
+<text x="58.0" y="574.0" font-size="13" fill="#546E7A">predicted SIP τ and m shift</text>
+<text x="58.0" y="596.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">interpret_sip_mechanism</text>
+<text x="58.0" y="613.0" font-size="13" fill="#546E7A">Mechanistic attribution: couple pore geometry +</text>
+<text x="58.0" y="630.0" font-size="13" fill="#546E7A">PHREEQC to explain SIP</text>
+<rect x="58.0" y="641.0" width="3" height="32" fill="#01A88D"/>
+<text x="67.0" y="653.0" font-size="12.5" font-style="italic" fill="#37474F">τ = r²/2D_eff, m = Σs/(σw r/3 + Σs); τ and c read off</text>
+<text x="67.0" y="670.0" font-size="12.5" font-style="italic" fill="#37474F">the model's own spectrum.</text>
+<rect x="14.0" y="702.0" width="381.3" height="258.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="22.0" y="709.0" width="28" height="28" rx="5" fill="#8C4FFF"/><g transform="translate(27.0,714.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 l7.5 3 v5.5 c0 4.6 -3.2 8.2 -7.5 9.5 c-4.3 -1.3 -7.5 -4.9 -7.5 -9.5 V6 Z"/><path d="M8.6 12.2 l2.4 2.4 l4.6 -4.8"/></g>
+<text x="58.0" y="729.0" font-size="15.5" font-weight="700" fill="#232F3E">Robustness <tspan font-weight="400" fill="#78909C">· 3</tspan></text>
+<text x="58.0" y="756.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">timeline_sensitivity</text>
+<text x="58.0" y="773.0" font-size="13" fill="#546E7A">How fluid-versus-surface verdicts depend on the</text>
+<text x="58.0" y="790.0" font-size="13" fill="#546E7A">inferred time axis</text>
+<text x="58.0" y="812.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">stage_fluid_robustness</text>
+<text x="58.0" y="829.0" font-size="13" fill="#546E7A">Do the verdicts survive the stage fluids' error, b</text>
+<text x="58.0" y="846.0" font-size="13" fill="#546E7A">and the reference stage</text>
+<text x="58.0" y="868.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">chargeability_error_tolerance</text>
+<text x="58.0" y="885.0" font-size="13" fill="#546E7A">How much larger the chargeability errors can be</text>
+<text x="58.0" y="902.0" font-size="13" fill="#546E7A">before the verdict turns</text>
+<rect x="58.0" y="913.0" width="3" height="32" fill="#8C4FFF"/>
+<text x="67.0" y="925.0" font-size="12.5" font-style="italic" fill="#37474F">A verdict is robust at ≥ 90% of variations, and</text>
+<text x="67.0" y="942.0" font-size="12.5" font-style="italic" fill="#37474F">carries the m repeatability it needs.</text>
+<rect x="409.3" y="46.0" width="381.3" height="258.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="417.3" y="53.0" width="28" height="28" rx="5" fill="#01A88D"/><g transform="translate(422.3,58.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3.5 v17 h16.5"/><polyline points="6.5,16.5 10.5,10.5 14,13.5 19.5,6" fill="none"/></g>
+<text x="453.3" y="73.0" font-size="15.5" font-weight="700" fill="#232F3E">Calibration and misfit <tspan font-weight="400" fill="#78909C">· 3</tspan></text>
+<text x="453.3" y="100.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">column_calibration</text>
+<text x="453.3" y="117.0" font-size="13" fill="#546E7A">Measured forward-model calibration for a named</text>
+<text x="453.3" y="134.0" font-size="13" fill="#546E7A">column</text>
+<text x="453.3" y="156.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">compare_sip_prediction_to_observation</text>
+<text x="453.3" y="173.0" font-size="13" fill="#546E7A">Misfit: predicted vs fitted τ and m, as residuals</text>
+<text x="453.3" y="190.0" font-size="13" fill="#546E7A">in σ</text>
+<text x="453.3" y="212.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">pore_size_constraint</text>
+<text x="453.3" y="229.0" font-size="13" fill="#546E7A">Measured pore-size distribution as a fit</text>
+<text x="453.3" y="246.0" font-size="13" fill="#546E7A">constraint</text>
+<rect x="453.3" y="257.0" width="3" height="32" fill="#01A88D"/>
+<text x="462.3" y="269.0" font-size="12.5" font-style="italic" fill="#37474F">Misfit in σ, weighted by between-run scatter where it</text>
+<text x="462.3" y="286.0" font-size="12.5" font-style="italic" fill="#37474F">exists.</text>
+<rect x="409.3" y="318.0" width="381.3" height="258.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="417.3" y="325.0" width="28" height="28" rx="5" fill="#C925D1"/><g transform="translate(422.3,330.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 c3.5 4.6 6 8 6 11 a6 6 0 0 1 -12 0 c0 -3 2.5 -6.4 6 -11 Z"/></g>
+<text x="453.3" y="345.0" font-size="15.5" font-weight="700" fill="#232F3E">Pore fluid and time axis <tspan font-weight="400" fill="#78909C">· 3</tspan></text>
+<text x="453.3" y="372.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fluid_from_bulk_conductivity</text>
+<text x="453.3" y="389.0" font-size="13" fill="#546E7A">Pore-fluid conductivity from bulk sigma', anchored</text>
+<text x="453.3" y="406.0" font-size="13" fill="#546E7A">on a known stage</text>
+<text x="453.3" y="428.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">build_observation_timeline</text>
+<text x="453.3" y="445.0" font-size="13" fill="#546E7A">Put SIP observations and effluent chemistry on one</text>
+<text x="453.3" y="462.0" font-size="13" fill="#546E7A">time axis</text>
+<text x="453.3" y="484.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">reconcile_time_axis</text>
+<text x="453.3" y="501.0" font-size="13" fill="#546E7A">Recover pore-volumes-per-day by matching two decay</text>
+<text x="453.3" y="518.0" font-size="13" fill="#546E7A">curves</text>
+<rect x="453.3" y="529.0" width="3" height="32" fill="#C925D1"/>
+<text x="462.3" y="541.0" font-size="12.5" font-style="italic" fill="#37474F">A per-stage fluid from the protocol is preferred; an</text>
+<text x="462.3" y="558.0" font-size="12.5" font-style="italic" fill="#37474F">inferred axis is never a measurement.</text>
+<rect x="409.3" y="590.0" width="381.3" height="258.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="417.3" y="597.0" width="28" height="28" rx="5" fill="#ED7100"/><g transform="translate(422.3,602.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15 L20.5 20.5"/></g>
+<text x="453.3" y="617.0" font-size="15.5" font-weight="700" fill="#232F3E">Inversion and design <tspan font-weight="400" fill="#78909C">· 3</tspan></text>
+<text x="453.3" y="644.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_forward_to_stages</text>
+<text x="453.3" y="661.0" font-size="13" fill="#546E7A">Build the timeline and fit the forward model in</text>
+<text x="453.3" y="678.0" font-size="13" fill="#546E7A">one call</text>
+<text x="453.3" y="700.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">estimate_forward_parameters</text>
+<text x="453.3" y="717.0" font-size="13" fill="#546E7A">Fit forward-model parameters to a timeline; report</text>
+<text x="453.3" y="734.0" font-size="13" fill="#546E7A">what is identifiable</text>
+<text x="453.3" y="756.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">rank_next_measurements</text>
+<text x="453.3" y="773.0" font-size="13" fill="#546E7A">Which next measurement most reduces the parameter</text>
+<text x="453.3" y="790.0" font-size="13" fill="#546E7A">errors</text>
+<rect x="453.3" y="801.0" width="3" height="32" fill="#ED7100"/>
+<text x="462.3" y="813.0" font-size="12.5" font-style="italic" fill="#37474F">Degeneracies are reported; a held parameter is never</text>
+<text x="462.3" y="830.0" font-size="12.5" font-style="italic" fill="#37474F">reported as recovered.</text>
+<rect x="804.7" y="46.0" width="381.3" height="297.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="812.7" y="53.0" width="28" height="28" rx="5" fill="#C925D1"/><g transform="translate(817.7,58.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 v16 M7 20 h10 M4.5 7 h15"/><path d="M4.5 7 l-2.5 6 h5 Z M19.5 7 l-2.5 6 h5 Z"/></g>
+<text x="848.7" y="73.0" font-size="15.5" font-weight="700" fill="#232F3E">Fluid or surface <tspan font-weight="400" fill="#78909C">· 4</tspan></text>
+<text x="848.7" y="100.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">confounder_budget</text>
+<text x="848.7" y="117.0" font-size="13" fill="#546E7A">Split a chargeability change into pore fluid and</text>
+<text x="848.7" y="134.0" font-size="13" fill="#546E7A">surface</text>
+<text x="848.7" y="156.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fluid_only_chargeability</text>
+<text x="848.7" y="173.0" font-size="13" fill="#546E7A">Chargeability the pore fluid alone predicts, stage</text>
+<text x="848.7" y="190.0" font-size="13" fill="#546E7A">by stage</text>
+<text x="848.7" y="212.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_surface_salinity_exponent</text>
+<text x="848.7" y="229.0" font-size="13" fill="#546E7A">Fit how surface conductance scales with salinity</text>
+<text x="848.7" y="251.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">pool_surface_salinity_exponent</text>
+<text x="848.7" y="268.0" font-size="13" fill="#546E7A">Pool exponent fits that share a sediment into one</text>
+<text x="848.7" y="285.0" font-size="13" fill="#546E7A">b</text>
+<rect x="848.7" y="296.0" width="3" height="32" fill="#C925D1"/>
+<text x="857.7" y="308.0" font-size="12.5" font-style="italic" fill="#37474F">Stages with m within 2σ of zero are listed but left</text>
+<text x="857.7" y="325.0" font-size="12.5" font-style="italic" fill="#37474F">out of the fold-change.</text>
+<rect x="804.7" y="357.0" width="381.3" height="611.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="812.7" y="364.0" width="28" height="28" rx="5" fill="#ED7100"/><g transform="translate(817.7,369.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="9" width="5.5" height="6" rx="1"/><rect x="16" y="9" width="5.5" height="6" rx="1"/><path d="M8 12 h2.2 M13.8 12 h2.2"/><circle cx="12" cy="12" r="1.9"/></g>
+<text x="848.7" y="384.0" font-size="15.5" font-weight="700" fill="#232F3E">Column transport and SIP coupling <tspan font-weight="400" fill="#78909C">· 9</tspan></text>
+<text x="848.7" y="411.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">simulate_cation_exchange</text>
+<text x="848.7" y="428.0" font-size="13" fill="#546E7A">1-D column transport with competitive cation</text>
+<text x="848.7" y="445.0" font-size="13" fill="#546E7A">exchange; outflow and electrode profiles</text>
+<text x="848.7" y="467.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">calibrate_sip_reference</text>
+<text x="848.7" y="484.0" font-size="13" fill="#546E7A">Pin the pore-scale SIP model to a measured</text>
+<text x="848.7" y="501.0" font-size="13" fill="#546E7A">reference state (tau, m, sigma_0)</text>
+<text x="848.7" y="523.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">calibrate_sip_reference_spectrum</text>
+<text x="848.7" y="540.0" font-size="13" fill="#546E7A">Pin a relaxation-time distribution to a measured</text>
+<text x="848.7" y="557.0" font-size="13" fill="#546E7A">reference sigma'' spectrum</text>
+<text x="848.7" y="579.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">predict_sip_from_column_state</text>
+<text x="848.7" y="596.0" font-size="13" fill="#546E7A">sigma'' over time from pore fluid and exchange-</text>
+<text x="848.7" y="613.0" font-size="13" fill="#546E7A">site occupancy at an electrode</text>
+<text x="848.7" y="635.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">predict_sip_spectrum_from_column_state</text>
+<text x="848.7" y="652.0" font-size="13" fill="#546E7A">sigma''(f, t) from pore fluid and exchange sites,</text>
+<text x="848.7" y="669.0" font-size="13" fill="#546E7A">with a relaxation-time distribution</text>
+<text x="848.7" y="691.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">electrode_segment_positions</text>
+<text x="848.7" y="708.0" font-size="13" fill="#546E7A">Positions over the column segment an electrode</text>
+<text x="848.7" y="725.0" font-size="13" fill="#546E7A">pair measures (L = A / k)</text>
+<text x="848.7" y="747.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">predict_sip_over_electrode_segment</text>
+<text x="848.7" y="764.0" font-size="13" fill="#546E7A">sigma'' an electrode pair measures, with the</text>
+<text x="848.7" y="781.0" font-size="13" fill="#546E7A">column state varying along its segment</text>
+<text x="848.7" y="803.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_tau_salinity_exponent</text>
+<text x="848.7" y="820.0" font-size="13" fill="#546E7A">Fit how the relaxation time tau scales with pore-</text>
+<text x="848.7" y="837.0" font-size="13" fill="#546E7A">water conductivity</text>
+<text x="848.7" y="859.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_sorbed_surface_sensitivity</text>
+<text x="848.7" y="876.0" font-size="13" fill="#546E7A">Fit how exchange-site occupancy changes surface</text>
+<text x="848.7" y="893.0" font-size="13" fill="#546E7A">conductance; fluid-only misfit alongside</text>
+<rect x="848.7" y="904.0" width="3" height="49" fill="#ED7100"/>
+<text x="857.7" y="916.0" font-size="12.5" font-style="italic" fill="#37474F">σ″ follows the simulated pore water and exchange</text>
+<text x="857.7" y="933.0" font-size="12.5" font-style="italic" fill="#37474F">sites; QC-excluded frequencies are listed, not</text>
+<text x="857.7" y="950.0" font-size="12.5" font-style="italic" fill="#37474F">dropped.</text>
+<text x="14" y="992" font-size="12" fill="#607D8B">Names and descriptions as registered (Modeling-tool/mcp_server.py), plus three read-only reference resources. No modeling tool reads the data store.</text>
+</svg>

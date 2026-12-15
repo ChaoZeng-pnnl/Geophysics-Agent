@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="587" viewBox="0 0 1200 587" font-family="Helvetica,Arial,sans-serif">
+<rect width="1200" height="587" fill="#FFFFFF"/>
+<text x="14" y="28" font-size="19" font-weight="700" fill="#1A2327">Characterization service <tspan font-weight="400" fill="#546E7A">— 18 tools</tspan></text>
+<rect x="14.0" y="46.0" width="381.3" height="358.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="22.0" y="53.0" width="28" height="28" rx="5" fill="#7AA116"/><g transform="translate(27.0,58.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8 h6.5 l2 2 h12.5 v10.5 h-21 Z"/></g>
+<text x="58.0" y="73.0" font-size="15.5" font-weight="700" fill="#232F3E">Find and read data <tspan font-weight="400" fill="#78909C">· 6</tspan></text>
+<text x="58.0" y="100.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">list_datasets</text>
+<text x="58.0" y="117.0" font-size="13" fill="#546E7A">List ingested SIP series</text>
+<text x="58.0" y="139.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">list_runs</text>
+<text x="58.0" y="156.0" font-size="13" fill="#546E7A">List the measurements in a series</text>
+<text x="58.0" y="178.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">get_run_metadata</text>
+<text x="58.0" y="195.0" font-size="13" fill="#546E7A">Get one measurement's metadata and acquisition</text>
+<text x="58.0" y="212.0" font-size="13" fill="#546E7A">conditions</text>
+<text x="58.0" y="234.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">get_monitoring_series</text>
+<text x="58.0" y="251.0" font-size="13" fill="#546E7A">Get a geochemical monitoring time series</text>
+<text x="58.0" y="273.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">get_digitized_series</text>
+<text x="58.0" y="290.0" font-size="13" fill="#546E7A">Get the curves of a series digitized from a figure</text>
+<text x="58.0" y="312.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">export_sip_spectrum</text>
+<text x="58.0" y="329.0" font-size="13" fill="#546E7A">Export raw SIP spectrum arrays to JSON for</text>
+<text x="58.0" y="346.0" font-size="13" fill="#546E7A">plotting</text>
+<rect x="58.0" y="357.0" width="3" height="32" fill="#7AA116"/>
+<text x="67.0" y="369.0" font-size="12.5" font-style="italic" fill="#37474F">From the curated store only; the cell constant comes</text>
+<text x="67.0" y="386.0" font-size="12.5" font-style="italic" fill="#37474F">from the upload's metadata.</text>
+<rect x="14.0" y="418.0" width="381.3" height="129.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="22.0" y="425.0" width="28" height="28" rx="5" fill="#8C4FFF"/><g transform="translate(27.0,430.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15 L20.5 20.5"/></g>
+<text x="58.0" y="445.0" font-size="15.5" font-weight="700" fill="#232F3E">Model-free features <tspan font-weight="400" fill="#78909C">· 1</tspan></text>
+<text x="58.0" y="472.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">extract_sip_features</text>
+<text x="58.0" y="489.0" font-size="13" fill="#546E7A">Extract scalar SIP spectral features</text>
+<rect x="58.0" y="500.0" width="3" height="32" fill="#8C4FFF"/>
+<text x="67.0" y="512.0" font-size="12.5" font-style="italic" fill="#37474F">σ″ peak and its frequency, phase peak, normalized</text>
+<text x="67.0" y="529.0" font-size="12.5" font-style="italic" fill="#37474F">chargeability.</text>
+<rect x="409.3" y="46.0" width="381.3" height="129.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="417.3" y="53.0" width="28" height="28" rx="5" fill="#8C4FFF"/><g transform="translate(422.3,58.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 l7.5 3 v5.5 c0 4.6 -3.2 8.2 -7.5 9.5 c-4.3 -1.3 -7.5 -4.9 -7.5 -9.5 V6 Z"/><path d="M8.6 12.2 l2.4 2.4 l4.6 -4.8"/></g>
+<text x="453.3" y="73.0" font-size="15.5" font-weight="700" fill="#232F3E">Quality control <tspan font-weight="400" fill="#78909C">· 1</tspan></text>
+<text x="453.3" y="100.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">run_kk_check</text>
+<text x="453.3" y="117.0" font-size="13" fill="#546E7A">Run Kramers-Kronig consistency check</text>
+<rect x="453.3" y="128.0" width="3" height="32" fill="#8C4FFF"/>
+<text x="462.3" y="140.0" font-size="12.5" font-style="italic" fill="#37474F">A frequency trim is returned as a recorded exclusion,</text>
+<text x="462.3" y="157.0" font-size="12.5" font-style="italic" fill="#37474F">never applied silently.</text>
+<rect x="409.3" y="189.0" width="381.3" height="280.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="417.3" y="196.0" width="28" height="28" rx="5" fill="#01A88D"/><g transform="translate(422.3,201.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3.5 v17 h16.5"/><polyline points="6.5,16.5 10.5,10.5 14,13.5 19.5,6" fill="none"/></g>
+<text x="453.3" y="216.0" font-size="15.5" font-weight="700" fill="#232F3E">Fit the complex spectrum <tspan font-weight="400" fill="#78909C">· 4</tspan></text>
+<text x="453.3" y="243.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_cole_cole_model</text>
+<text x="453.3" y="260.0" font-size="13" fill="#546E7A">Fit fixed-order Cole-Cole model</text>
+<text x="453.3" y="282.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">auto_select_cole_cole_model</text>
+<text x="453.3" y="299.0" font-size="13" fill="#546E7A">Auto-select Cole-Cole model order via BIC</text>
+<text x="453.3" y="321.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_pelton_cole_cole_model</text>
+<text x="453.3" y="338.0" font-size="13" fill="#546E7A">Fit Pelton Cole-Cole model (geophysical</text>
+<text x="453.3" y="355.0" font-size="13" fill="#546E7A">parameterization)</text>
+<text x="453.3" y="377.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_havriliak_negami_model</text>
+<text x="453.3" y="394.0" font-size="13" fill="#546E7A">Fit Havriliak-Negami model (two-exponent</text>
+<text x="453.3" y="411.0" font-size="13" fill="#546E7A">generalization)</text>
+<rect x="453.3" y="422.0" width="3" height="32" fill="#01A88D"/>
+<text x="462.3" y="434.0" font-size="12.5" font-style="italic" fill="#37474F">Parameters with ±1σ; a value resting on a bound is</text>
+<text x="462.3" y="451.0" font-size="12.5" font-style="italic" fill="#37474F">flagged.</text>
+<rect x="804.7" y="46.0" width="381.3" height="224.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="812.7" y="53.0" width="28" height="28" rx="5" fill="#01A88D"/><g transform="translate(817.7,58.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3.5 v17 h16.5"/><polyline points="6.5,16.5 10.5,10.5 14,13.5 19.5,6" fill="none"/></g>
+<text x="848.7" y="73.0" font-size="15.5" font-weight="700" fill="#232F3E">Fit σ″ and judge repeatability <tspan font-weight="400" fill="#78909C">· 3</tspan></text>
+<text x="848.7" y="100.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_sigma_imag_spectrum</text>
+<text x="848.7" y="117.0" font-size="13" fill="#546E7A">Fit a Cole-Cole relaxation to a supplied sigma''</text>
+<text x="848.7" y="134.0" font-size="13" fill="#546E7A">spectrum</text>
+<text x="848.7" y="156.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_sigma_imag_series</text>
+<text x="848.7" y="173.0" font-size="13" fill="#546E7A">Fit every stage of a digitized sigma'' series</text>
+<text x="848.7" y="195.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">series_reproducibility</text>
+<text x="848.7" y="212.0" font-size="13" fill="#546E7A">Run-to-run scatter of fitted tau and m</text>
+<rect x="848.7" y="223.0" width="3" height="32" fill="#01A88D"/>
+<text x="857.7" y="235.0" font-size="12.5" font-style="italic" fill="#37474F">τ only when the peak is in band and resolved; Seigel</text>
+<text x="857.7" y="252.0" font-size="12.5" font-style="italic" fill="#37474F">m; between-run scatter.</text>
+<rect x="804.7" y="284.0" width="381.3" height="224.0" rx="7" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="1.2"/>
+<rect x="812.7" y="291.0" width="28" height="28" rx="5" fill="#ED7100"/><g transform="translate(817.7,296.0) scale(0.7500)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="9" width="5.5" height="6" rx="1"/><rect x="16" y="9" width="5.5" height="6" rx="1"/><path d="M8 12 h2.2 M13.8 12 h2.2"/><circle cx="12" cy="12" r="1.9"/></g>
+<text x="848.7" y="311.0" font-size="15.5" font-weight="700" fill="#232F3E">Whole series in one call <tspan font-weight="400" fill="#78909C">· 3</tspan></text>
+<text x="848.7" y="338.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">qc_series</text>
+<text x="848.7" y="355.0" font-size="13" fill="#546E7A">Kramers-Kronig check every run of a series</text>
+<text x="848.7" y="377.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_series</text>
+<text x="848.7" y="394.0" font-size="13" fill="#546E7A">Fit a Pelton Cole-Cole model to every run of a</text>
+<text x="848.7" y="411.0" font-size="13" fill="#546E7A">series</text>
+<text x="848.7" y="433.0" font-size="14" font-weight="600" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">features_series</text>
+<text x="848.7" y="450.0" font-size="13" fill="#546E7A">Extract spectral features for every run of a</text>
+<text x="848.7" y="467.0" font-size="13" fill="#546E7A">series</text>
+<rect x="848.7" y="478.0" width="3" height="15" fill="#ED7100"/>
+<text x="857.7" y="490.0" font-size="12.5" font-style="italic" fill="#37474F">Run concurrently; failed runs are named, not dropped.</text>
+<text x="14" y="571" font-size="12" fill="#607D8B">Names and descriptions as registered (Characterization-tool/mcp_server.py). Results are schema-validated; inputs are store ids, or a supplied spectrum.</text>
+</svg>

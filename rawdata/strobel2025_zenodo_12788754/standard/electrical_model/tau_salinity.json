@@ -1,0 +1,56 @@
+{
+ "top": {
+  "primary": {
+   "exponent_q": 1.175105369105303,
+   "exponent_q_std": 0.046637568300215475,
+   "n_sweeps": 171,
+   "rms_log_residual": 0.10644545851546035,
+   "lag1_autocorrelation": 0.8126716748636725,
+   "limitations": [
+    "Assumes tau responds to the pore fluid only; a change of the surface (e.g. a new counterion) that moves tau is absorbed into q.",
+    "The error is widened for lag-1 autocorrelation only."
+   ]
+  },
+  "all": {
+   "exponent_q": 1.0948066448404292,
+   "exponent_q_std": 0.11722816027804302,
+   "n_sweeps": 215,
+   "rms_log_residual": 0.28409566806134307,
+   "lag1_autocorrelation": 0.8193900776365214,
+   "limitations": [
+    "Assumes tau responds to the pore fluid only; a change of the surface (e.g. a new counterion) that moves tau is absorbed into q.",
+    "The error is widened for lag-1 autocorrelation only."
+   ]
+  },
+  "tau_ref_s": 0.1220063516862313,
+  "after65h_tau_over_ref": 0.9520332735308912
+ },
+ "mid": {
+  "primary": {
+   "exponent_q": 1.1391847711081773,
+   "exponent_q_std": 0.09344308591395695,
+   "n_sweeps": 171,
+   "rms_log_residual": 0.1839497054874563,
+   "lag1_autocorrelation": 0.8565774094270927,
+   "limitations": [
+    "Assumes tau responds to the pore fluid only; a change of the surface (e.g. a new counterion) that moves tau is absorbed into q.",
+    "The error is widened for lag-1 autocorrelation only."
+   ]
+  },
+  "all": {
+   "exponent_q": 1.05211913362726,
+   "exponent_q_std": 0.0889325180686034,
+   "n_sweeps": 215,
+   "rms_log_residual": 0.36498132156173735,
+   "lag1_autocorrelation": 0.5523235547933567,
+   "limitations": [
+    "Assumes tau responds to the pore fluid only; a change of the surface (e.g. a new counterion) that moves tau is absorbed into q.",
+    "The error is widened for lag-1 autocorrelation only."
+   ]
+  },
+  "tau_ref_s": 0.1286569425212121,
+  "after65h_tau_over_ref": 0.894066845147767
+ },
+ "pooled_primary": 1.1571884686653426,
+ "pooled_all": 1.0736007766288744
+}

@@ -1,0 +1,666 @@
+{
+ "commit": "4139918",
+ "numbers": {
+  "apatite.tau_resolved": {
+   "value": "12 of 15",
+   "tool": "characterization__fit_sigma_imag_series",
+   "note": ""
+  },
+  "apatite.seigel_over_peak_ratio_range": {
+   "value": [
+    4.9,
+    11.1
+   ],
+   "tool": "characterization__fit_sigma_imag_series",
+   "note": ""
+  },
+  "controls.inflation_range": {
+   "value": [
+    2.0,
+    24.2
+   ],
+   "tool": "characterization__series_reproducibility",
+   "note": ""
+  },
+  "model.tau_mean_over_peak_at_spread_0.3": {
+   "value": 1.259,
+   "tool": "modeling_estimate_sip_parameters",
+   "note": ""
+  },
+  "time_axis.formation_factor": {
+   "value": 8.4305,
+   "tool": "modeling_reconcile_time_axis",
+   "note": ""
+  },
+  "time_axis.relative_scatter_pct": {
+   "value": 21.8,
+   "tool": "modeling_reconcile_time_axis",
+   "note": ""
+  },
+  "time_axis.pv_per_day_p5_p95": {
+   "value": [
+    0.0297,
+    0.0654
+   ],
+   "tool": "modeling_reconcile_time_axis (bootstrap, seed 0)",
+   "note": ""
+  },
+  "col32_1mMNaCl.calibrated_radius_m": {
+   "value": 2.774e-06,
+   "tool": "modeling_column_calibration",
+   "note": ""
+  },
+  "col32_1mMNaCl.reduced_chi2": {
+   "value": 0.98,
+   "tool": "modeling_column_calibration",
+   "note": ""
+  },
+  "col32_1mMNaCl.measured_c": {
+   "value": 0.563,
+   "tool": "characterization__series_reproducibility",
+   "note": ""
+  },
+  "col32_1mMNaCl.predicted_c_calibrated": {
+   "value": 0.918,
+   "tool": "modeling_estimate_sip_parameters",
+   "note": ""
+  },
+  "col32_1mMNaCl.residual_sigma.generic defaults.tau_s": {
+   "value": 168.1653,
+   "tool": "modeling_compare_sip_prediction_to_observation",
+   "note": ""
+  },
+  "col32_1mMNaCl.residual_sigma.generic defaults.chargeability": {
+   "value": -16.9447,
+   "tool": "modeling_compare_sip_prediction_to_observation",
+   "note": ""
+  },
+  "col32_1mMNaCl.residual_sigma.radius only.tau_s": {
+   "value": -1.0355,
+   "tool": "modeling_compare_sip_prediction_to_observation",
+   "note": ""
+  },
+  "col32_1mMNaCl.residual_sigma.radius only.chargeability": {
+   "value": -11.9347,
+   "tool": "modeling_compare_sip_prediction_to_observation",
+   "note": ""
+  },
+  "col32_1mMNaCl.residual_sigma.full calibration.tau_s": {
+   "value": -0.4612,
+   "tool": "modeling_compare_sip_prediction_to_observation",
+   "note": ""
+  },
+  "col32_1mMNaCl.residual_sigma.full calibration.chargeability": {
+   "value": -0.343,
+   "tool": "modeling_compare_sip_prediction_to_observation",
+   "note": ""
+  },
+  "col11_10mMNaCl.calibrated_radius_m": {
+   "value": 1.374e-05,
+   "tool": "modeling_column_calibration",
+   "note": ""
+  },
+  "col11_10mMNaCl.reduced_chi2": {
+   "value": 0.63,
+   "tool": "modeling_column_calibration",
+   "note": ""
+  },
+  "col11_10mMNaCl.measured_c": {
+   "value": 0.393,
+   "tool": "characterization__series_reproducibility",
+   "note": ""
+  },
+  "col11_10mMNaCl.predicted_c_calibrated": {
+   "value": 0.918,
+   "tool": "modeling_estimate_sip_parameters",
+   "note": ""
+  },
+  "col11_10mMNaCl.residual_sigma.generic defaults.tau_s": {
+   "value": -1.4426,
+   "tool": "modeling_compare_sip_prediction_to_observation",
+   "note": ""
+  },
+  "col11_10mMNaCl.residual_sigma.generic defaults.chargeability": {
+   "value": -1.4072,
+   "tool": "modeling_compare_sip_prediction_to_observation",
+   "note": ""
+  },
+  "col11_10mMNaCl.residual_sigma.radius only.tau_s": {
+   "value": -0.1421,
+   "tool": "modeling_compare_sip_prediction_to_observation",
+   "note": ""
+  },
+  "col11_10mMNaCl.residual_sigma.radius only.chargeability": {
+   "value": -1.4421,
+   "tool": "modeling_compare_sip_prediction_to_observation",
+   "note": ""
+  },
+  "col11_10mMNaCl.residual_sigma.full calibration.tau_s": {
+   "value": -0.0379,
+   "tool": "modeling_compare_sip_prediction_to_observation",
+   "note": ""
+  },
+  "col11_10mMNaCl.residual_sigma.full calibration.chargeability": {
+   "value": 0.3311,
+   "tool": "modeling_compare_sip_prediction_to_observation",
+   "note": ""
+  },
+  "time_axis.pv_per_day_p5_p50_p95_with_effluent_error": {
+   "value": [
+    0.0198,
+    0.043,
+    0.0699
+   ],
+   "tool": "modeling_timeline_sensitivity (40 samples, 5% effluent error, seed 0)",
+   "note": ""
+  },
+  "time_axis.formation_factor_p5_p50_p95_with_effluent_error": {
+   "value": [
+    4.382,
+    8.9792,
+    9.603
+   ],
+   "tool": "modeling_timeline_sensitivity",
+   "note": ""
+  },
+  "pair1.budget_verdict": {
+   "value": "mostly_fluid",
+   "tool": "modeling_confounder_budget",
+   "note": ""
+  },
+  "pair1.chargeability_fold": {
+   "value": 7.91,
+   "tool": "modeling_confounder_budget",
+   "note": ""
+  },
+  "pair1.fluid_only_verdict": {
+   "value": "surface_change_indicated",
+   "tool": "modeling_fluid_only_chargeability",
+   "note": ""
+  },
+  "pair1.fluid_only_residual_sigma_const_sqrtI": {
+   "value": [
+    3.265,
+    5.054
+   ],
+   "tool": "modeling_fluid_only_chargeability",
+   "note": ""
+  },
+  "pair1.robust": {
+   "value": false,
+   "tool": "modeling_timeline_sensitivity",
+   "note": ""
+  },
+  "pair2.budget_verdict": {
+   "value": "mostly_fluid",
+   "tool": "modeling_confounder_budget",
+   "note": ""
+  },
+  "pair2.chargeability_fold": {
+   "value": 3.612,
+   "tool": "modeling_confounder_budget",
+   "note": ""
+  },
+  "pair2.fluid_only_verdict": {
+   "value": "fluid_explains",
+   "tool": "modeling_fluid_only_chargeability",
+   "note": ""
+  },
+  "pair2.fluid_only_residual_sigma_const_sqrtI": {
+   "value": [
+    -0.665,
+    1.638
+   ],
+   "tool": "modeling_fluid_only_chargeability",
+   "note": ""
+  },
+  "pair2.robust": {
+   "value": false,
+   "tool": "modeling_timeline_sensitivity",
+   "note": ""
+  },
+  "pair3.budget_verdict": {
+   "value": "mostly_fluid",
+   "tool": "modeling_confounder_budget",
+   "note": ""
+  },
+  "pair3.chargeability_fold": {
+   "value": 8.144,
+   "tool": "modeling_confounder_budget",
+   "note": ""
+  },
+  "pair3.fluid_only_verdict": {
+   "value": "surface_change_indicated",
+   "tool": "modeling_fluid_only_chargeability",
+   "note": ""
+  },
+  "pair3.fluid_only_residual_sigma_const_sqrtI": {
+   "value": [
+    2.434,
+    3.737
+   ],
+   "tool": "modeling_fluid_only_chargeability",
+   "note": ""
+  },
+  "pair3.robust": {
+   "value": false,
+   "tool": "modeling_timeline_sensitivity",
+   "note": ""
+  },
+  "pair1.best_next_measurement": {
+   "value": {
+    "name": "independent_pore_radius",
+    "relative_std_after": {
+     "pore_radius_m": 0.2,
+     "surface_diffusivity_m2_s": 0.4242,
+     "surface_conductance_s": 0.2146
+    }
+   },
+   "tool": "modeling_rank_next_measurements",
+   "note": ""
+  },
+  "pair2.best_next_measurement": {
+   "value": {
+    "name": "independent_pore_radius",
+    "relative_std_after": {
+     "pore_radius_m": 0.2,
+     "surface_diffusivity_m2_s": 0.4131,
+     "surface_conductance_s": 0.2014
+    }
+   },
+   "tool": "modeling_rank_next_measurements",
+   "note": ""
+  },
+  "protocol.pooled_salinity_exponent": {
+   "value": [
+    0.14,
+    0.129
+   ],
+   "tool": "modeling_fit_surface_salinity_exponent per pair, pooled by modeling_pool_surface_salinity_exponent (pairs 2, 3; pair 1 left out)",
+   "note": ""
+  },
+  "protocol.static_end_window_us_cm": {
+   "value": [
+    2557.0,
+    833.0
+   ],
+   "tool": "effluent, first flush pore volume (PNNL-30440 Fig 3.8)",
+   "note": ""
+  },
+  "protocol.post_flush_window_us_cm": {
+   "value": [
+    390.0,
+    50.0
+   ],
+   "tool": "effluent, end of record",
+   "note": ""
+  },
+  "pair1.apparent_F": {
+   "value": [
+    10.71,
+    3.57
+   ],
+   "tool": "modeling_fluid_from_bulk_conductivity",
+   "note": ""
+  },
+  "pair1.bulk_over_effluent_ratios": {
+   "value": [
+    1.51,
+    1.92
+   ],
+   "tool": "modeling_fluid_from_bulk_conductivity",
+   "note": ""
+  },
+  "pair1.salinity_exponent_own": {
+   "value": [
+    0.126,
+    0.21734322673752043
+   ],
+   "tool": "modeling_fit_surface_salinity_exponent",
+   "note": ""
+  },
+  "pair1.protocol_robustness_27": {
+   "value": {
+    "budget": {
+     "mostly_fluid": 27
+    },
+    "fluid_only_pooled_b": {
+     "fluid_explains": 27
+    }
+   },
+   "tool": "evaluate.py, AGW +/-100 x each effluent window +/-1 sigma",
+   "note": ""
+  },
+  "pair1.protocol.residual_sigma_pooled_b": {
+   "value": {
+    "day7": -0.054,
+    "day12": 1.007,
+    "day30": -0.85,
+    "day70": -0.204
+   },
+   "tool": "modeling_fluid_only_chargeability (pooled b)",
+   "note": ""
+  },
+  "pair1.bulk.residual_sigma_pooled_b": {
+   "value": {
+    "day7": 0.173,
+    "day12": 1.475,
+    "day30": -0.369,
+    "day70": 1.343
+   },
+   "tool": "modeling_fluid_only_chargeability (pooled b)",
+   "note": ""
+  },
+  "pair2.apparent_F": {
+   "value": [
+    9.09,
+    3.03
+   ],
+   "tool": "modeling_fluid_from_bulk_conductivity",
+   "note": ""
+  },
+  "pair2.bulk_over_effluent_ratios": {
+   "value": [
+    1.76,
+    2.56
+   ],
+   "tool": "modeling_fluid_from_bulk_conductivity",
+   "note": ""
+  },
+  "pair2.salinity_exponent_own": {
+   "value": [
+    0.576,
+    1.8052887028163038
+   ],
+   "tool": "modeling_fit_surface_salinity_exponent",
+   "note": ""
+  },
+  "pair2.protocol_robustness_27": {
+   "value": {
+    "budget": {
+     "surface_change_survives": 9,
+     "mostly_fluid": 18
+    },
+    "fluid_only_pooled_b": {
+     "fluid_explains": 18,
+     "surface_change_indicated": 9
+    }
+   },
+   "tool": "evaluate.py, AGW +/-100 x each effluent window +/-1 sigma",
+   "note": ""
+  },
+  "pair2.protocol.residual_sigma_pooled_b": {
+   "value": {
+    "day7": 0.134,
+    "day12": 0.528,
+    "day40": -0.544,
+    "day70": -1.571
+   },
+   "tool": "modeling_fluid_only_chargeability (pooled b)",
+   "note": ""
+  },
+  "pair2.bulk.residual_sigma_pooled_b": {
+   "value": {
+    "day7": 0.137,
+    "day12": 0.655,
+    "day40": 0.234,
+    "day70": 0.363
+   },
+   "tool": "modeling_fluid_only_chargeability (pooled b)",
+   "note": ""
+  },
+  "pair3.apparent_F": {
+   "value": [
+    8.57,
+    2.86
+   ],
+   "tool": "modeling_fluid_from_bulk_conductivity",
+   "note": ""
+  },
+  "pair3.bulk_over_effluent_ratios": {
+   "value": [
+    1.86,
+    1.87
+   ],
+   "tool": "modeling_fluid_from_bulk_conductivity",
+   "note": ""
+  },
+  "pair3.salinity_exponent_own": {
+   "value": [
+    0.14,
+    0.12873376028893965
+   ],
+   "tool": "modeling_fit_surface_salinity_exponent",
+   "note": ""
+  },
+  "pair3.protocol_robustness_27": {
+   "value": {
+    "budget": {
+     "mostly_fluid": 27
+    },
+    "fluid_only_pooled_b": {
+     "fluid_explains": 27
+    }
+   },
+   "tool": "evaluate.py, AGW +/-100 x each effluent window +/-1 sigma",
+   "note": ""
+  },
+  "pair3.protocol.residual_sigma_pooled_b": {
+   "value": {
+    "day7": 0.0,
+    "day12": -0.112,
+    "day30": -0.681,
+    "day70": 0.173
+   },
+   "tool": "modeling_fluid_only_chargeability (pooled b)",
+   "note": ""
+  },
+  "pair3.bulk.residual_sigma_pooled_b": {
+   "value": {
+    "day7": 0.047,
+    "day12": -0.007,
+    "day30": 0.095,
+    "day70": 1.597
+   },
+   "tool": "modeling_fluid_only_chargeability (pooled b)",
+   "note": ""
+  },
+  "smi.agw_window_us_cm": {
+   "value": [
+    292.5,
+    35.6,
+    4
+   ],
+   "tool": "effluent days 40-58.5 (PNNL-30440 Fig 3.52), median, sd, n",
+   "note": ""
+  },
+  "smi.first_sample_us_cm": {
+   "value": 1149.0,
+   "tool": "effluent, day 37",
+   "note": ""
+  },
+  "smi.apparent_F": {
+   "value": [
+    5.48,
+    0.67
+   ],
+   "tool": "modeling_fluid_from_bulk_conductivity (F anchored day 46)",
+   "note": ""
+  },
+  "smi.bulk_derived_fluid_us_cm": {
+   "value": {
+    "day3": 1082.0,
+    "day26": 340.0,
+    "day27": 334.0,
+    "day33": 334.0,
+    "day46": 292.0,
+    "day55": 293.0
+   },
+   "tool": "modeling_fluid_from_bulk_conductivity",
+   "note": ""
+  },
+  "smi.seigel_m": {
+   "value": {
+    "day3": [
+     0.0384,
+     0.2621
+    ],
+    "day26": [
+     0.0615,
+     0.0046
+    ],
+    "day27": [
+     0.07,
+     0.0063
+    ],
+    "day33": [
+     0.08,
+     0.0075
+    ],
+    "day46": [
+     0.1134,
+     0.0067
+    ],
+    "day55": [
+     0.1113,
+     0.0106
+    ]
+   },
+   "tool": "characterization__fit_sigma_imag_series",
+   "note": ""
+  },
+  "smi.tau_resolved": {
+   "value": [
+    "day26",
+    "day27",
+    "day33",
+    "day46",
+    "day55"
+   ],
+   "tool": "characterization__fit_sigma_imag_series",
+   "note": ""
+  },
+  "smi.agw.budget": {
+   "value": [
+    "surface_change_survives",
+    1.844,
+    []
+   ],
+   "tool": "modeling_confounder_budget",
+   "note": ""
+  },
+  "smi.agw.residual_sigma_pooled_b": {
+   "value": {
+    "day27": 0.736,
+    "day33": 1.506,
+    "day46": 4.388,
+    "day55": 3.465
+   },
+   "tool": "modeling_fluid_only_chargeability (pooled b)",
+   "note": ""
+  },
+  "smi.agw.robustness": {
+   "value": {
+    "runs": 18,
+    "fluid_only": {
+     "surface_change_indicated": 1.0
+    },
+    "budget": {
+     "surface_change_survives": 1.0
+    }
+   },
+   "tool": "modeling_stage_fluid_robustness",
+   "note": ""
+  },
+  "smi.agw.verdict_flip_factor": {
+   "value": 3.0,
+   "tool": "modeling_chargeability_error_tolerance",
+   "note": ""
+  },
+  "smi.agw.repeatability_threshold": {
+   "value": 0.1783,
+   "tool": "modeling_chargeability_error_tolerance",
+   "note": ""
+  },
+  "smi.agw.stage_flip_factors": {
+   "value": {
+    "day46": 3.0,
+    "day55": 2.03
+   },
+   "tool": "modeling_chargeability_error_tolerance",
+   "note": ""
+  },
+  "smi.bulk.budget": {
+   "value": [
+    "surface_change_survives",
+    1.587,
+    [
+     "day3"
+    ]
+   ],
+   "tool": "modeling_confounder_budget",
+   "note": ""
+  },
+  "smi.bulk.residual_sigma_pooled_b": {
+   "value": {
+    "day3": 0.055,
+    "day27": 0.658,
+    "day33": 1.427,
+    "day46": 3.435,
+    "day55": 2.768
+   },
+   "tool": "modeling_fluid_only_chargeability (pooled b)",
+   "note": ""
+  },
+  "smi.bulk.robustness": {
+   "value": {
+    "runs": 18,
+    "fluid_only": {
+     "surface_change_indicated": 1.0
+    },
+    "budget": {
+     "surface_change_survives": 1.0
+    }
+   },
+   "tool": "modeling_stage_fluid_robustness",
+   "note": ""
+  },
+  "smi.bulk.verdict_flip_factor": {
+   "value": 2.34,
+   "tool": "modeling_chargeability_error_tolerance",
+   "note": ""
+  },
+  "smi.bulk.repeatability_threshold": {
+   "value": 0.1391,
+   "tool": "modeling_chargeability_error_tolerance",
+   "note": ""
+  },
+  "smi.bulk.stage_flip_factors": {
+   "value": {
+    "day46": 2.34,
+    "day55": 1.6
+   },
+   "tool": "modeling_chargeability_error_tolerance",
+   "note": ""
+  },
+  "smi.empirical_factor": {
+   "value": [
+    1.0,
+    {
+     "day26/day27": 1.094,
+     "day46/day55": 0.169
+    }
+   ],
+   "tool": "modeling_chargeability_error_tolerance (near-repeat days 26/27, 46/55)",
+   "note": ""
+  },
+  "controls.m_between_run_fraction": {
+   "value": {
+    "col32_1mMNaCl": 0.052,
+    "col11_10mMNaCl": 0.651
+   },
+   "tool": "characterization__series_reproducibility",
+   "note": ""
+  }
+ }
+}

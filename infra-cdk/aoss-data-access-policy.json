@@ -1,0 +1,80 @@
+[
+  {
+    "Rules": [
+      {
+        "Resource": [
+          "collection/geophysics-corpus"
+        ],
+        "Permission": [
+          "aoss:CreateCollectionItems",
+          "aoss:DescribeCollectionItems",
+          "aoss:DeleteCollectionItems",
+          "aoss:UpdateCollectionItems"
+        ],
+        "ResourceType": "collection"
+      },
+      {
+        "Resource": [
+          "index/geophysics-corpus/*"
+        ],
+        "Permission": [
+          "aoss:CreateIndex",
+          "aoss:DeleteIndex",
+          "aoss:UpdateIndex",
+          "aoss:DescribeIndex",
+          "aoss:ReadDocument",
+          "aoss:WriteDocument"
+        ],
+        "ResourceType": "index"
+      },
+      {
+        "Resource": [
+          "model/geophysics-corpus/*"
+        ],
+        "Permission": [
+          "aoss:*"
+        ],
+        "ResourceType": "model"
+      }
+    ],
+    "Principal": [
+      "arn:aws:iam::096429910977:role/aws-reserved/sso.amazonaws.com/us-west-2/AWSReservedSSO_PowerUserAccess_6aaef27bd17900ac",
+      "arn:aws:iam::096429910977:role/aws-reserved/sso.amazonaws.com/us-west-2/AWSReservedSSO_AdministratorAccess_532bd01adff7ab54"
+    ]
+  },
+  {
+    "Rules": [
+      {
+        "Resource": [
+          "collection/geophysics-corpus"
+        ],
+        "Permission": [
+          "aoss:DescribeCollectionItems"
+        ],
+        "ResourceType": "collection"
+      },
+      {
+        "Resource": [
+          "index/geophysics-corpus/*"
+        ],
+        "Permission": [
+          "aoss:DescribeIndex",
+          "aoss:ReadDocument"
+        ],
+        "ResourceType": "index"
+      },
+      {
+        "Resource": [
+          "model/geophysics-corpus/*"
+        ],
+        "Permission": [
+          "aoss:*"
+        ],
+        "ResourceType": "model"
+      }
+    ],
+    "Principal": [
+      "arn:aws:iam::096429910977:role/sip-rag-tool-task-role-dev"
+    ]
+  }
+]

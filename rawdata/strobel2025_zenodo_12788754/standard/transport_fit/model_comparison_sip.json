@@ -1,0 +1,82 @@
+{
+ "mapping": "dsigma'' = a*c_Br + p_e*(s_inj - s_inj(0)); a shared, p per experiment; linear least squares",
+ "coefficients": {
+  "a_uS_L_per_cm_mmol": 0.0307346637046136,
+  "p_NaBr_uS_g_per_cm_mmol": 226.35861799993833,
+  "p_CaBr2_uS_g_per_cm_mmol": -29.543391492250883,
+  "p_ZnBr2_uS_g_per_cm_mmol": -7.594052684928926
+ },
+ "std_errors": {
+  "a_uS_L_per_cm_mmol": 0.0003627589869091879,
+  "p_NaBr_uS_g_per_cm_mmol": 2.5662693138960084,
+  "p_CaBr2_uS_g_per_cm_mmol": 0.9334509074061708,
+  "p_ZnBr2_uS_g_per_cm_mmol": 0.22195170727554575
+ },
+ "correlation": {
+  "a_uS_L_per_cm_mmol|p_NaBr_uS_g_per_cm_mmol": -0.276,
+  "a_uS_L_per_cm_mmol|p_CaBr2_uS_g_per_cm_mmol": -0.378,
+  "a_uS_L_per_cm_mmol|p_ZnBr2_uS_g_per_cm_mmol": -0.379,
+  "p_NaBr_uS_g_per_cm_mmol|p_CaBr2_uS_g_per_cm_mmol": 0.104,
+  "p_NaBr_uS_g_per_cm_mmol|p_ZnBr2_uS_g_per_cm_mmol": 0.105,
+  "p_CaBr2_uS_g_per_cm_mmol|p_ZnBr2_uS_g_per_cm_mmol": 0.144
+ },
+ "residual_sd_uS_cm": 0.13649295263047126,
+ "n_points": 1560,
+ "fluid_only": {
+  "a": 0.030009211880838965,
+  "rmse_uS_cm": 0.38647402737882824
+ },
+ "rmse_all_points_uS_cm": 0.13631784934782162,
+ "rmse_by_panel_uS_cm": {
+  "NaBr": {
+   "top": {
+    "agent": 0.119,
+    "paper": 0.104
+   },
+   "mid": {
+    "agent": 0.158,
+    "paper": 0.148
+   },
+   "bottom": {
+    "agent": 0.159,
+    "paper": 0.098
+   }
+  },
+  "CaBr2": {
+   "top": {
+    "agent": 0.096,
+    "paper": 0.078
+   },
+   "mid": {
+    "agent": 0.113,
+    "paper": 0.08
+   },
+   "bottom": {
+    "agent": 0.141,
+    "paper": 0.135
+   }
+  },
+  "ZnBr2": {
+   "top": {
+    "agent": 0.189,
+    "paper": 0.146
+   },
+   "mid": {
+    "agent": 0.104,
+    "paper": 0.079
+   },
+   "bottom": {
+    "agent": 0.141,
+    "paper": 0.104
+   }
+  }
+ },
+ "paper_posterior_median": {
+  "a": 0.029509780686058577,
+  "p": [
+   249.3273559464964,
+   -15.565100966415631,
+   -7.131374525543665
+  ]
+ }
+}

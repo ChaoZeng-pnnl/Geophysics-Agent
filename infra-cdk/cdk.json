@@ -1,0 +1,13 @@
+{
+    "app": "python app.py",
+    "watch": {
+        "include": ["**"],
+        "exclude": [
+            "README.md",
+            "cdk*.json",
+            "requirements*.txt",
+            "**/__init__.py",
+            "**/__pycache__"
+        ]
+    }
+}

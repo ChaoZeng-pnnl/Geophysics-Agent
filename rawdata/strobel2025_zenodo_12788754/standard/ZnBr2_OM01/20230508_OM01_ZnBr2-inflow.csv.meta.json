@@ -1,0 +1,26 @@
+{
+  "measured_at": "2023-05-08 08:10:00",
+  "instrument": "",
+  "column_id": "OM01",
+  "condition": "ZnBr2-inflow",
+  "replicate": 1,
+  "series": "OM01_ZnBr2-inflow",
+  "kind": "monitoring",
+  "time_column": "timestamp",
+  "units": {
+    "flow_mL_h": "mL/h",
+    "EC_uS_cm": "\u00b5S/cm",
+    "F_mmol_L": "mmol/L",
+    "Cl_mmol_L": "mmol/L",
+    "Br_mmol_L": "mmol/L",
+    "NO3_mmol_L": "mmol/L",
+    "PO4_mmol_L": "mmol/L",
+    "SO4_mmol_L": "mmol/L",
+    "Ca_mmol_L": "mmol/L",
+    "Mg_mmol_L": "mmol/L",
+    "Zn_mmol_L": "mmol/L",
+    "K_mmol_L": "mmol/L",
+    "Na_mmol_L": "mmol/L"
+  },
+  "user_comment": "ZnBr2 inflow sheet of Geochem_data.xlsx (ZnBr2_IN_OM01); timestamps as recorded (CEST)"
+}

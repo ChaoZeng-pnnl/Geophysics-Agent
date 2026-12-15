@@ -1,0 +1,41 @@
+f01.jpg	hold	2.5	Welcome
+f02.jpg	hold	2.0	Upload · open the upload panel
+f03.jpg	hold	1.5	Upload · spectra file chosen
+f04.jpg	hold	1.5	Upload · column id and condition
+f05.jpg	hold	2.0	Upload · provenance note
+f06.jpg	hold	1.5	Upload · queued for the ETL pipeline
+f07.jpg	hold	2.0	Upload · effluent record, x = days
+f08.jpg	hold	2.5	Both datasets ingested
+f09.jpg	type	1.2	Q1 · What did I upload, and which stages are usable?
+f10.jpg	type	1.8	Q1 · What did I upload, and which stages are usable?
+f11.jpg	wait	0.7	Q1 · agent working
+f12.jpg	wait	0.9	Q1 · agent working
+f13.jpg	read	3.5	Q1 · what is in the two datasets
+f14.jpg	read	4.5	Q1 · τ and m per stage: five usable, two not
+f15.jpg	read	4.5	Q1 · a second relaxation in every stage
+f16.jpg	read	3.5	Q1 · fluid not yet ruled out; it asks for each stage's water
+f17.jpg	type	1.2	Q2 · Which pore water did each stage see?
+f18.jpg	type	1.8	Q2 · Which pore water did each stage see?
+f19.jpg	wait	0.7	Q2 · agent working
+f20.jpg	wait	0.9	Q2 · agent working
+f21.jpg	read	3.5	Q2 · bulk and effluent agree on days 46–55; disagree at day 37 and day 3
+f22.jpg	read	3.5	Q2 · pore water derived for every stage, with its error
+f23.jpg	read	3.5	Q2 · where they disagree, and the reasons it cannot tell apart
+f24.jpg	read	3.5	Q2 · what would improve this · 6 tool calls
+f25.jpg	type	1.2	Q3 · Did the surface change, or only the pore fluid?
+f26.jpg	type	1.8	Q3 · Did the surface change, or only the pore fluid?
+f27.jpg	wait	0.7	Q3 · agent working
+f28.jpg	wait	0.9	Q3 · agent working
+f29.jpg	read	4.0	Q3 · no Hanford exponent in the record — it brackets b = 0–0.5 instead of inventing one
+f30.jpg	read	4.0	Q3 · fluid-only prediction vs observed m, residuals in σ
+f31.jpg	read	3.5	Q3 · day 55 cannot be tested; how firm the verdict is
+f32.jpg	read	3.5	Q3 · observation, model result and interpretation kept apart · 9 tool calls
+f33.jpg	type	1.2	Q4 · What could cause this, and what would make it firm?
+f34.jpg	type	1.8	Q4 · What could cause this, and what would make it firm?
+f35.jpg	wait	0.7	Q4 · agent working
+f36.jpg	wait	0.9	Q4 · agent working
+f37.jpg	read	4.0	Q4 · cites the source report for this very column, quoting its hedge
+f38.jpg	read	3.5	Q4 · candidate mechanisms — none distinguishable from SIP alone
+f39.jpg	read	4.0	Q4 · the one measurement: pore-water conductivity at this layer
+f40.jpg	read	3.5	Q4 · a tool refused (no fluid state per stage), so the ranking is flagged as judgement
+f41.jpg	read	3.0	Q4 · retrieved figures from the cited reports

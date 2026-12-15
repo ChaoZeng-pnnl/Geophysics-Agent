@@ -1,0 +1,139 @@
+{
+ "ec_relation_uS_cm": {
+  "e0": 544.119990928695,
+  "e_Br_per_mmolL": 25.064126225881417,
+  "e_divalent_per_mmolL": 53.30262999071963
+ },
+ "ec_relation_residual_rmse_uS_cm": 86.81417700457978,
+ "fluid_error_uS_cm (EC relation on transport outflow vs measured EC)": 91.80493323785724,
+ "fluid_error_relative_to_EC_range": [
+  0.047715661766038066,
+  0.12610567752452917
+ ],
+ "porosity": 0.604,
+ "pore_radius_m": 0.0001,
+ "pairs": {
+  "top": {
+   "m_noise_per_sweep": 0.00040293760933782767,
+   "n_pre_sweeps": 25,
+   "n_stages": 191,
+   "calibrations": {
+    "first_front_0_13h": {
+     "exponent_b": 0.2542850821958215,
+     "exponent_std": 0.03756467965509016,
+     "physically_plausible": true,
+     "n_calibration_stages": 27,
+     "verdict": "surface_change_indicated",
+     "verdict_fitted_exponent": "surface_change_indicated",
+     "tests_front1_after_cal": null,
+     "tests_plateau_13_48h": {
+      "n": 70,
+      "beyond_2sigma": 3,
+      "median_abs_sigma": 1.475
+     },
+     "tests_front2_48_61h": {
+      "n": 26,
+      "beyond_2sigma": 6,
+      "median_abs_sigma": 0.639
+     },
+     "tests_after_61h": {
+      "n": 68,
+      "beyond_2sigma": 0,
+      "median_abs_sigma": 0.752
+     },
+     "median_residual_after_61h_sigma": -0.752,
+     "median_rel_misfit_after_61h": -0.08972551732644249,
+     "interpretation": "Sigma_s ~ I^0.25 +/- 0.04 over pre-injection mean, t=0.25h, t=0.75h, t=1.25h, t=1.75h, t=2.25h, t=2.75h, t=3.25h, t=3.75h, t=4.25h, t=4.75h, t=5.25h, t=5.75h, t=6.25h, t=6.75h, t=7.25h, t=7.75h, t=8.25h, t=8.75h, t=9.25h, t=9.75h, t=10.25h, t=10.75h, t=11.25h, t=11.75h, t=12.25h, t=12.75h. That is +6.8 sigma from a salinity-independent surface (b = 0) and -6.5 sigma from sqrt(I) (b = 0.5). Both fixed readings are rejected; pass b to modeling_fluid_only_chargeability."
+    },
+    "injection_0_48h": {
+     "exponent_b": 0.19949115022619465,
+     "exponent_std": 0.02362633859185181,
+     "physically_plausible": true,
+     "n_calibration_stages": 97,
+     "verdict": "surface_change_indicated",
+     "verdict_fitted_exponent": "surface_change_indicated",
+     "tests_front1_after_cal": null,
+     "tests_plateau_13_48h": {
+      "n": 0,
+      "beyond_2sigma": 0,
+      "median_abs_sigma": null
+     },
+     "tests_front2_48_61h": {
+      "n": 26,
+      "beyond_2sigma": 5,
+      "median_abs_sigma": 0.7195
+     },
+     "tests_after_61h": {
+      "n": 68,
+      "beyond_2sigma": 0,
+      "median_abs_sigma": 0.7064999999999999
+     },
+     "median_residual_after_61h_sigma": -0.7064999999999999,
+     "median_rel_misfit_after_61h": -0.09028441012741645,
+     "interpretation": "Sigma_s ~ I^0.20 +/- 0.02 over pre-injection mean, t=0.25h, t=0.75h, t=1.25h, t=1.75h, t=2.25h, t=2.75h, t=3.25h, t=3.75h, t=4.25h, t=4.75h, t=5.25h, t=5.75h, t=6.25h, t=6.75h, t=7.25h, t=7.75h, t=8.25h, t=8.75h, t=9.25h, t=9.75h, t=10.25h, t=10.75h, t=11.25h, t=11.75h, t=12.25h, t=12.75h, t=13.25h, t=13.75h, t=14.25h, t=14.75h, t=15.25h, t=15.75h, t=16.25h, t=16.75h, t=17.25h, t=17.75h, t=18.25h, t=18.75h, t=19.25h, t=19.75h, t=20.25h, t=20.75h, t=21.25h, t=21.75h, t=22.25h, t=22.75h, t=23.25h, t=23.75h, t=24.25h, t=24.75h, t=25.25h, t=25.75h, t=26.25h, t=26.75h, t=27.25h, t=27.75h, t=28.25h, t=28.75h, t=29.25h, t=29.75h, t=30.25h, t=30.75h, t=31.25h, t=31.75h, t=32.25h, t=32.75h, t=33.25h, t=33.75h, t=34.25h, t=34.75h, t=35.25h, t=35.75h, t=36.25h, t=36.75h, t=37.25h, t=37.75h, t=38.25h, t=38.75h, t=39.25h, t=39.75h, t=40.25h, t=40.75h, t=41.25h, t=41.75h, t=42.25h, t=42.75h, t=43.25h, t=43.75h, t=44.25h, t=44.75h, t=45.25h, t=45.75h, t=46.25h, t=46.75h, t=47.25h, t=47.75h. That is +8.4 sigma from a salinity-independent surface (b = 0) and -12.7 sigma from sqrt(I) (b = 0.5). Both fixed readings are rejected; pass b to modeling_fluid_only_chargeability."
+    }
+   }
+  },
+  "mid": {
+   "m_noise_per_sweep": 0.0004017810765045804,
+   "n_pre_sweeps": 25,
+   "n_stages": 191,
+   "calibrations": {
+    "first_front_0_13h": {
+     "exponent_b": 0.22521076741116178,
+     "exponent_std": 0.03642754448928976,
+     "physically_plausible": true,
+     "n_calibration_stages": 27,
+     "verdict": "surface_change_indicated",
+     "verdict_fitted_exponent": "surface_change_indicated",
+     "tests_front1_after_cal": null,
+     "tests_plateau_13_48h": {
+      "n": 70,
+      "beyond_2sigma": 4,
+      "median_abs_sigma": 1.3319999999999999
+     },
+     "tests_front2_48_61h": {
+      "n": 26,
+      "beyond_2sigma": 16,
+      "median_abs_sigma": 2.676
+     },
+     "tests_after_61h": {
+      "n": 68,
+      "beyond_2sigma": 2,
+      "median_abs_sigma": 0.709
+     },
+     "median_residual_after_61h_sigma": 0.709,
+     "median_rel_misfit_after_61h": 0.08836821982582213,
+     "interpretation": "Sigma_s ~ I^0.23 +/- 0.04 over pre-injection mean, t=0.25h, t=0.75h, t=1.25h, t=1.75h, t=2.25h, t=2.75h, t=3.25h, t=3.75h, t=4.25h, t=4.75h, t=5.25h, t=5.75h, t=6.25h, t=6.75h, t=7.25h, t=7.75h, t=8.25h, t=8.75h, t=9.25h, t=9.75h, t=10.25h, t=10.75h, t=11.25h, t=11.75h, t=12.25h, t=12.75h. That is +6.2 sigma from a salinity-independent surface (b = 0) and -7.5 sigma from sqrt(I) (b = 0.5). Both fixed readings are rejected; pass b to modeling_fluid_only_chargeability."
+    },
+    "injection_0_48h": {
+     "exponent_b": 0.3516265088537318,
+     "exponent_std": 0.01594100636352808,
+     "physically_plausible": true,
+     "n_calibration_stages": 97,
+     "verdict": "surface_change_indicated",
+     "verdict_fitted_exponent": "surface_change_indicated",
+     "tests_front1_after_cal": null,
+     "tests_plateau_13_48h": {
+      "n": 0,
+      "beyond_2sigma": 0,
+      "median_abs_sigma": null
+     },
+     "tests_front2_48_61h": {
+      "n": 26,
+      "beyond_2sigma": 16,
+      "median_abs_sigma": 2.8609999999999998
+     },
+     "tests_after_61h": {
+      "n": 68,
+      "beyond_2sigma": 6,
+      "median_abs_sigma": 0.8614999999999999
+     },
+     "median_residual_after_61h_sigma": 0.8614999999999999,
+     "median_rel_misfit_after_61h": 0.09058038629626713,
+     "interpretation": "Sigma_s ~ I^0.35 +/- 0.02 over pre-injection mean, t=0.25h, t=0.75h, t=1.25h, t=1.75h, t=2.25h, t=2.75h, t=3.25h, t=3.75h, t=4.25h, t=4.75h, t=5.25h, t=5.75h, t=6.25h, t=6.75h, t=7.25h, t=7.75h, t=8.25h, t=8.75h, t=9.25h, t=9.75h, t=10.25h, t=10.75h, t=11.25h, t=11.75h, t=12.25h, t=12.75h, t=13.25h, t=13.75h, t=14.25h, t=14.75h, t=15.25h, t=15.75h, t=16.25h, t=16.75h, t=17.25h, t=17.75h, t=18.25h, t=18.75h, t=19.25h, t=19.75h, t=20.25h, t=20.75h, t=21.25h, t=21.75h, t=22.25h, t=22.75h, t=23.25h, t=23.75h, t=24.25h, t=24.75h, t=25.25h, t=25.75h, t=26.25h, t=26.75h, t=27.25h, t=27.75h, t=28.25h, t=28.75h, t=29.25h, t=29.75h, t=30.25h, t=30.75h, t=31.25h, t=31.75h, t=32.25h, t=32.75h, t=33.25h, t=33.75h, t=34.25h, t=34.75h, t=35.25h, t=35.75h, t=36.25h, t=36.75h, t=37.25h, t=37.75h, t=38.25h, t=38.75h, t=39.25h, t=39.75h, t=40.25h, t=40.75h, t=41.25h, t=41.75h, t=42.25h, t=42.75h, t=43.25h, t=43.75h, t=44.25h, t=44.75h, t=45.25h, t=45.75h, t=46.25h, t=46.75h, t=47.25h, t=47.75h. That is +22.1 sigma from a salinity-independent surface (b = 0) and -9.3 sigma from sqrt(I) (b = 0.5). Both fixed readings are rejected; pass b to modeling_fluid_only_chargeability."
+    }
+   }
+  }
+ }
+}

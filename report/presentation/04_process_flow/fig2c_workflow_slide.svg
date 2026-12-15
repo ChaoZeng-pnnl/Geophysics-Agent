@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Helvetica,Arial,sans-serif">
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#37474F"/></marker></defs>
+<text x="36" y="72" font-size="40" font-weight="700" fill="#1A2327">How a column is interpreted</text>
+<text x="36" y="116" font-size="23" fill="#546E7A">Every number comes from a tool; any step can stop with "undetermined"</text>
+<rect x="99.3" y="168" width="128" height="128" rx="12" fill="#01A88D"/><g transform="translate(127.5,196.2) scale(2.9867)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3.5 v17 h16.5"/><polyline points="6.5,16.5 10.5,10.5 14,13.5 19.5,6" fill="none"/></g>
+<path d="M 235.3 232.0 H 344.0" stroke="#37474F" stroke-width="2.8" marker-end="url(#ar)"/>
+<text x="163.3" y="350" font-size="27" font-weight="700" fill="#232F3E" text-anchor="middle">Q1  Trust</text>
+<text x="163.3" y="390" font-size="21" font-style="italic" fill="#37474F" text-anchor="middle">Which numbers can I</text>
+<text x="163.3" y="417" font-size="21" font-style="italic" fill="#37474F" text-anchor="middle">use?</text>
+<line x1="52.0" y1="458" x2="274.7" y2="458" stroke="#E0E4E7" stroke-width="1.8"/>
+<text x="163.3" y="492" font-size="15.5" font-weight="600" text-anchor="middle" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_sigma_imag_series</text>
+<text x="163.3" y="520" font-size="15.5" font-weight="600" text-anchor="middle" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">series_reproducibility</text>
+<text x="56.0" y="578" font-size="23" font-weight="700" fill="#01A88D">→</text>
+<text x="84.0" y="578" font-size="20.5" fill="#37474F">τ, c, m ± 1σ; is τ</text>
+<text x="84.0" y="605" font-size="20.5" fill="#37474F">resolved?</text>
+<text x="56.0" y="690" font-size="23" font-weight="700" fill="#90A4AE">✕</text>
+<text x="84.0" y="690" font-size="20.5" fill="#37474F">τ outside the band is</text>
+<text x="84.0" y="717" font-size="20.5" fill="#37474F">not quoted</text>
+<rect x="354.0" y="168" width="128" height="128" rx="12" fill="#C925D1"/><g transform="translate(382.2,196.2) scale(2.9867)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 c3.5 4.6 6 8 6 11 a6 6 0 0 1 -12 0 c0 -3 2.5 -6.4 6 -11 Z"/></g>
+<path d="M 490.0 232.0 H 598.7" stroke="#37474F" stroke-width="2.8" marker-end="url(#ar)"/>
+<text x="418.0" y="350" font-size="27" font-weight="700" fill="#232F3E" text-anchor="middle">Q3  Pore fluid</text>
+<text x="418.0" y="390" font-size="21" font-style="italic" fill="#37474F" text-anchor="middle">Which water did each</text>
+<text x="418.0" y="417" font-size="21" font-style="italic" fill="#37474F" text-anchor="middle">stage see?</text>
+<line x1="306.7" y1="458" x2="529.3" y2="458" stroke="#E0E4E7" stroke-width="1.8"/>
+<text x="418.0" y="492" font-size="14" font-weight="600" text-anchor="middle" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fluid_from_bulk_conductivity</text>
+<text x="418.0" y="520" font-size="14" font-weight="600" text-anchor="middle" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fluid_state_from_conductivity</text>
+<text x="310.7" y="578" font-size="23" font-weight="700" fill="#C925D1">→</text>
+<text x="338.7" y="578" font-size="20.5" fill="#37474F">σw and ionic strength</text>
+<text x="338.7" y="605" font-size="20.5" fill="#37474F">per stage</text>
+<text x="310.7" y="690" font-size="23" font-weight="700" fill="#90A4AE">✕</text>
+<text x="338.7" y="690" font-size="20.5" fill="#37474F">no time axis across a</text>
+<text x="338.7" y="717" font-size="20.5" fill="#37474F">static period</text>
+<rect x="608.7" y="168" width="128" height="128" rx="12" fill="#C925D1"/><g transform="translate(636.8,196.2) scale(2.9867)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 v16 M7 20 h10 M4.5 7 h15"/><path d="M4.5 7 l-2.5 6 h5 Z M19.5 7 l-2.5 6 h5 Z"/></g>
+<path d="M 744.7 232.0 H 853.3" stroke="#37474F" stroke-width="2.8" marker-end="url(#ar)"/>
+<text x="672.7" y="350" font-size="27" font-weight="700" fill="#232F3E" text-anchor="middle">Q3  Fluid or surface</text>
+<text x="672.7" y="390" font-size="21" font-style="italic" fill="#37474F" text-anchor="middle">Did the solid change,</text>
+<text x="672.7" y="417" font-size="21" font-style="italic" fill="#37474F" text-anchor="middle">or only the water?</text>
+<line x1="561.3" y1="458" x2="784.0" y2="458" stroke="#E0E4E7" stroke-width="1.8"/>
+<text x="672.7" y="492" font-size="15.5" font-weight="600" text-anchor="middle" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">confounder_budget</text>
+<text x="672.7" y="520" font-size="15.5" font-weight="600" text-anchor="middle" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fluid_only_chargeability</text>
+<text x="565.3" y="578" font-size="23" font-weight="700" fill="#C925D1">→</text>
+<text x="593.3" y="578" font-size="20.5" fill="#37474F">each stage against</text>
+<text x="593.3" y="605" font-size="20.5" fill="#37474F">the fluid alone, in σ</text>
+<text x="565.3" y="690" font-size="23" font-weight="700" fill="#90A4AE">✕</text>
+<text x="593.3" y="690" font-size="20.5" fill="#37474F">an m within 2σ of</text>
+<text x="593.3" y="717" font-size="20.5" fill="#37474F">zero is left out</text>
+<rect x="863.3" y="168" width="128" height="128" rx="12" fill="#8C4FFF"/><g transform="translate(891.5,196.2) scale(2.9867)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 l7.5 3 v5.5 c0 4.6 -3.2 8.2 -7.5 9.5 c-4.3 -1.3 -7.5 -4.9 -7.5 -9.5 V6 Z"/><path d="M8.6 12.2 l2.4 2.4 l4.6 -4.8"/></g>
+<path d="M 999.3 232.0 H 1108.0" stroke="#37474F" stroke-width="2.8" marker-end="url(#ar)"/>
+<text x="927.3" y="350" font-size="27" font-weight="700" fill="#232F3E" text-anchor="middle">Q4  Robustness</text>
+<text x="927.3" y="390" font-size="21" font-style="italic" fill="#37474F" text-anchor="middle">Does it survive what</text>
+<text x="927.3" y="417" font-size="21" font-style="italic" fill="#37474F" text-anchor="middle">I did not measure?</text>
+<line x1="816.0" y1="458" x2="1038.7" y2="458" stroke="#E0E4E7" stroke-width="1.8"/>
+<text x="927.3" y="492" font-size="15.5" font-weight="600" text-anchor="middle" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">stage_fluid_robustness</text>
+<text x="927.3" y="520" font-size="14" font-weight="600" text-anchor="middle" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">chargeability_error_tolerance</text>
+<text x="820.0" y="578" font-size="23" font-weight="700" fill="#8C4FFF">→</text>
+<text x="848.0" y="578" font-size="20.5" fill="#37474F">verdict fractions; m</text>
+<text x="848.0" y="605" font-size="20.5" fill="#37474F">repeatability needed</text>
+<text x="820.0" y="690" font-size="23" font-weight="700" fill="#90A4AE">✕</text>
+<text x="848.0" y="690" font-size="20.5" fill="#37474F">below 90% of runs:</text>
+<text x="848.0" y="717" font-size="20.5" fill="#37474F">unsettled</text>
+<rect x="1118.0" y="168" width="128" height="128" rx="12" fill="#01A88D"/><g transform="translate(1146.2,196.2) scale(2.9867)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="6.5" r="2"/><circle cx="18.5" cy="5.5" r="2"/><circle cx="12" cy="12" r="2.2"/><circle cx="5.5" cy="18" r="2"/><circle cx="18.5" cy="17.5" r="2"/><path d="M7.2 7.6 L10 10.6 M16.6 6.5 L13.9 10.5 M7.2 16.8 L10.2 13.6 M16.7 16.4 L13.9 13.4"/></g>
+<path d="M 1254.0 232.0 H 1362.7" stroke="#37474F" stroke-width="2.8" marker-end="url(#ar)"/>
+<text x="1182.0" y="350" font-size="27" font-weight="700" fill="#232F3E" text-anchor="middle">Q2, Q5  Model</text>
+<text x="1182.0" y="390" font-size="21" font-style="italic" fill="#37474F" text-anchor="middle">What is determined,</text>
+<text x="1182.0" y="417" font-size="21" font-style="italic" fill="#37474F" text-anchor="middle">and what next?</text>
+<line x1="1070.7" y1="458" x2="1293.3" y2="458" stroke="#E0E4E7" stroke-width="1.8"/>
+<text x="1182.0" y="492" font-size="15.5" font-weight="600" text-anchor="middle" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">fit_forward_to_stages</text>
+<text x="1182.0" y="520" font-size="15.5" font-weight="600" text-anchor="middle" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">rank_next_measurements</text>
+<text x="1074.7" y="578" font-size="23" font-weight="700" fill="#01A88D">→</text>
+<text x="1102.7" y="578" font-size="20.5" fill="#37474F">identifiable</text>
+<text x="1102.7" y="605" font-size="20.5" fill="#37474F">parameters; next</text>
+<text x="1102.7" y="632" font-size="20.5" fill="#37474F">measurement</text>
+<text x="1074.7" y="690" font-size="23" font-weight="700" fill="#90A4AE">✕</text>
+<text x="1102.7" y="690" font-size="20.5" fill="#37474F">degeneracies</text>
+<text x="1102.7" y="717" font-size="20.5" fill="#37474F">reported, not hidden</text>
+<rect x="1372.7" y="168" width="128" height="128" rx="12" fill="#E7157B"/><g transform="translate(1400.8,196.2) scale(2.9867)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.8 h8.5 l4 4 v14.4 h-12.5 Z M14.5 2.8 v4 h4"/><path d="M8.8 11.5 h6.5 M8.8 14.8 h6.5 M8.8 18 h4"/></g>
+<text x="1436.7" y="350" font-size="27" font-weight="700" fill="#232F3E" text-anchor="middle">Answer</text>
+<text x="1436.7" y="390" font-size="21" font-style="italic" fill="#37474F" text-anchor="middle">What can I say, on</text>
+<text x="1436.7" y="417" font-size="21" font-style="italic" fill="#37474F" text-anchor="middle">what condition?</text>
+<line x1="1325.3" y1="458" x2="1548.0" y2="458" stroke="#E0E4E7" stroke-width="1.8"/>
+<text x="1436.7" y="492" font-size="15.5" font-weight="600" text-anchor="middle" font-family="DejaVu Sans Mono,Menlo,monospace" fill="#263238">search_hybrid</text>
+<text x="1329.3" y="578" font-size="23" font-weight="700" fill="#E7157B">→</text>
+<text x="1357.3" y="578" font-size="20.5" fill="#37474F">observations · model</text>
+<text x="1357.3" y="605" font-size="20.5" fill="#37474F">results ·</text>
+<text x="1357.3" y="632" font-size="20.5" fill="#37474F">interpretation</text>
+<text x="1329.3" y="690" font-size="23" font-weight="700" fill="#90A4AE">✕</text>
+<text x="1357.3" y="690" font-size="20.5" fill="#37474F">no number from the</text>
+<text x="1357.3" y="717" font-size="20.5" fill="#37474F">language model</text>
+<text x="56" y="866" font-size="20" fill="#607D8B"><tspan font-weight="700">→</tspan>  produces<tspan dx="40" font-weight="700">✕</tspan>  stops or refuses when</text>
+</svg>

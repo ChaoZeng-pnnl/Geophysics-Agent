@@ -1,0 +1,26 @@
+series,item,day,fluid_us_cm,std
+anchor,AGW (pre-injection water),-6.0,300.0,100.0
+anchor,injectate (first effluent),0.0,6800.097124423324,0.0
+anchor,first flush pore volume,40.0,2556.718061674009,833.0255336986849
+anchor,end of effluent record,70.0,390.4094749765288,49.74551048154519
+pair1,bulk-derived pre,-7.6,300.0,100.0
+pair1,bulk-derived day7,5.4,7714.285714285714,2571.428571428571
+pair1,bulk-derived day12,10.4,7392.857142857142,2464.2857142857138
+pair1,bulk-derived day30,28.4,3857.142857142857,1285.7142857142856
+pair1,bulk-derived day70,68.4,750.0,250.0
+pair1,inferred mapping day30,28.4,3161.0376899999997,
+pair1,inferred mapping day70,68.4,753.480176,
+pair2,bulk-derived pre,-6.0,300.0,100.0
+pair2,bulk-derived day7,7.0,6590.909090909092,2196.969696969697
+pair2,bulk-derived day12,12.0,6363.636363636364,2121.212121212121
+pair2,bulk-derived day40,40.0,4500.0,1500.0
+pair2,bulk-derived day70,70.0,1000.0000000000001,333.33333333333337
+pair2,inferred mapping day40,40.0,3278.857938,
+pair2,inferred mapping day70,70.0,753.480176,
+pair3,bulk-derived pre,-4.4,300.0,100.0
+pair3,bulk-derived day7,8.6,6300.0,2100.0
+pair3,bulk-derived day12,13.6,5957.142857142857,1985.7142857142856
+pair3,bulk-derived day30,31.6,4757.142857142857,1585.7142857142856
+pair3,bulk-derived day70,71.6,728.5714285714286,242.85714285714283
+pair3,inferred mapping day30,31.6,3161.0376899999997,
+pair3,inferred mapping day70,71.6,753.480176,

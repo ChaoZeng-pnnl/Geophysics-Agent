@@ -1,0 +1,180 @@
+\begin{thebibliography}{22}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Kemna et~al.(2012)Kemna, Binley, Cassiani, Niederleithinger, Revil,
+  Slater, Williams, Orozco, Haegel, Hoerdt, Kruschwitz, Leroux, Titov, and
+  Zimmermann]{kemna2012}
+Andreas Kemna, Andrew Binley, Giorgio Cassiani, Ernst Niederleithinger,
+  Andr{\'e} Revil, Lee Slater, Kenneth~H. Williams, Adri{\'a}n~Flores Orozco,
+  Franz-Hubert Haegel, Andreas Hoerdt, Sabine Kruschwitz, Virginie Leroux,
+  Konstantin Titov, and Egon Zimmermann.
+\newblock An overview of the spectral induced polarization method for
+  near-surface applications.
+\newblock \emph{Near Surface Geophysics}, 10\penalty0 (6):\penalty0 453--468,
+  2012.
+\newblock \doi{10.3997/1873-0604.2012027}.
+
+\bibitem[Boukamp(1995)]{boukamp1995}
+Bernard~A. Boukamp.
+\newblock A linear {K}ronig-{K}ramers transform test for immittance data
+  validation.
+\newblock \emph{Journal of The Electrochemical Society}, 142\penalty0
+  (6):\penalty0 1885--1894, 1995.
+\newblock \doi{10.1149/1.2044210}.
+
+\bibitem[Cole and Cole(1941)]{colecole1941}
+Kenneth~S. Cole and Robert~H. Cole.
+\newblock Dispersion and absorption in dielectrics {I}. {A}lternating current
+  characteristics.
+\newblock \emph{The Journal of Chemical Physics}, 9\penalty0 (4):\penalty0
+  341--351, 1941.
+\newblock \doi{10.1063/1.1750906}.
+
+\bibitem[Pelton et~al.(1978)Pelton, Ward, Hallof, Sill, and Nelson]{pelton1978}
+W.~H. Pelton, S.~H. Ward, P.~G. Hallof, W.~R. Sill, and P.~H. Nelson.
+\newblock Mineral discrimination and removal of inductive coupling with
+  multifrequency {IP}.
+\newblock \emph{Geophysics}, 43\penalty0 (3):\penalty0 588--609, 1978.
+\newblock \doi{10.1190/1.1440839}.
+
+\bibitem[Weller et~al.(2013)Weller, Slater, and Nordsiek]{weller2013}
+Andreas Weller, Lee Slater, and Sven Nordsiek.
+\newblock On the relationship between induced polarization and surface
+  conductivity: Implications for petrophysical interpretation of electrical
+  measurements.
+\newblock \emph{Geophysics}, 78\penalty0 (5):\penalty0 D315--D325, 2013.
+\newblock \doi{10.1190/geo2013-0076.1}.
+
+\bibitem[Parkhurst and Appelo(2013)]{parkhurst2013}
+David~L. Parkhurst and C.~A.~J. Appelo.
+\newblock Description of input and examples for {PHREEQC} version 3---{A}
+  computer program for speciation, batch-reaction, one-dimensional transport,
+  and inverse geochemical calculations.
+\newblock Techniques and Methods 6-A43, U.S. Geological Survey, 2013.
+
+\bibitem[Schwarz(1962)]{schwarz1962}
+Gerhard Schwarz.
+\newblock A theory of the low-frequency dielectric dispersion of colloidal
+  particles in electrolyte solution.
+\newblock \emph{The Journal of Physical Chemistry}, 66\penalty0 (12):\penalty0
+  2636--2642, 1962.
+\newblock \doi{10.1021/j100818a067}.
+
+\bibitem[Revil and Florsch(2010)]{revil2010}
+A.~Revil and N.~Florsch.
+\newblock Determination of permeability from spectral induced polarization in
+  granular media.
+\newblock \emph{Geophysical Journal International}, 181\penalty0 (3):\penalty0
+  1480--1498, 2010.
+\newblock \doi{10.1111/j.1365-246X.2010.04573.x}.
+
+\bibitem[Yao et~al.(2023)Yao, Zhao, Yu, Du, Shafran, Narasimhan, and
+  Cao]{yao2023react}
+Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan,
+  and Yuan Cao.
+\newblock {ReAct}: Synergizing reasoning and acting in language models.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2023.
+
+\bibitem[Schick et~al.(2023)Schick, Dwivedi-Yu, Dess{\`\i}, Raileanu, Lomeli,
+  Hambro, Zettlemoyer, Cancedda, and Scialom]{schick2023toolformer}
+Timo Schick, Jane Dwivedi-Yu, Roberto Dess{\`\i}, Roberta Raileanu, Maria
+  Lomeli, Eric Hambro, Luke Zettlemoyer, Nicola Cancedda, and Thomas Scialom.
+\newblock Toolformer: Language models can teach themselves to use tools.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~36, 2023.
+
+\bibitem[Bran et~al.(2024)Bran, Cox, Schilter, Baldassari, White, and
+  Schwaller]{bran2024chemcrow}
+Andres~M. Bran, Sam Cox, Oliver Schilter, Carlo Baldassari, Andrew~D. White,
+  and Philippe Schwaller.
+\newblock Augmenting large language models with chemistry tools.
+\newblock \emph{Nature Machine Intelligence}, 6:\penalty0 525--535, 2024.
+\newblock \doi{10.1038/s42256-024-00832-8}.
+
+\bibitem[Boiko et~al.(2023)Boiko, MacKnight, Kline, and
+  Gomes]{boiko2023coscientist}
+Daniil~A. Boiko, Robert MacKnight, Ben Kline, and Gabe Gomes.
+\newblock Autonomous chemical research with large language models.
+\newblock \emph{Nature}, 624:\penalty0 570--578, 2023.
+\newblock \doi{10.1038/s41586-023-06792-0}.
+
+\bibitem[Wang et~al.(2023)Wang, Fu, Du, et~al.]{wang2023discovery}
+Hanchen Wang, Tianfan Fu, Yuanqi Du, et~al.
+\newblock Scientific discovery in the age of artificial intelligence.
+\newblock \emph{Nature}, 620:\penalty0 47--60, 2023.
+\newblock \doi{10.1038/s41586-023-06221-2}.
+
+\bibitem[Ji et~al.(2023)Ji, Lee, Frieske, Yu, Su, Xu, Ishii, Bang, Madotto, and
+  Fung]{ji2023hallucination}
+Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko Ishii,
+  Ye~Jin Bang, Andrea Madotto, and Pascale Fung.
+\newblock Survey of hallucination in natural language generation.
+\newblock \emph{ACM Computing Surveys}, 55\penalty0 (12):\penalty0 1--38, 2023.
+\newblock \doi{10.1145/3571730}.
+
+\bibitem[Strobel et~al.(2025)Strobel, St{\"o}riko, Cirpka, and
+  Mellage]{strobel2025}
+Carolin Strobel, Anna St{\"o}riko, Olaf~A. Cirpka, and Adrian Mellage.
+\newblock Are we there yet? {A} critical experimental assessment of the
+  application of induced polarization for monitoring geochemical processes.
+\newblock \emph{Water Resources Research}, 61:\penalty0 e2024WR038567, 2025.
+\newblock \doi{10.1029/2024WR038567}.
+
+\bibitem[Strobel et~al.(2024)Strobel, St{\"o}riko, Cirpka, and
+  Mellage]{strobel2024data}
+Carolin Strobel, Anna St{\"o}riko, Olaf~A. Cirpka, and Adrian Mellage.
+\newblock Electronic appendix: Are we there yet? {A} critical experimental
+  assessment of the application of induced polarization for monitoring
+  geochemical processes.
+\newblock Zenodo, MIT license, 2024.
+
+\bibitem[{Anthropic}(2024)]{mcp2024}
+{Anthropic}.
+\newblock Model {C}ontext {P}rotocol specification.
+\newblock \url{https://modelcontextprotocol.io}, 2024.
+
+\bibitem[Archie(1942)]{archie1942}
+G.~E. Archie.
+\newblock The electrical resistivity log as an aid in determining some
+  reservoir characteristics.
+\newblock \emph{Transactions of the AIME}, 146\penalty0 (1):\penalty0 54--62,
+  1942.
+\newblock \doi{10.2118/942054-G}.
+
+\bibitem[Ben~Moshe et~al.(2021)Ben~Moshe, Kessouri, Erlich, and
+  Furman]{benmoshe2021}
+Shany Ben~Moshe, Pauline Kessouri, Dana Erlich, and Alex Furman.
+\newblock Geophysically based analysis of breakthrough curves and ion exchange
+  processes in soil.
+\newblock \emph{Hydrology and Earth System Sciences}, 25, 2021.
+\newblock \doi{10.5194/hess-25-3041-2021}.
+
+\bibitem[Wilkinson et~al.(2016)Wilkinson, Dumontier, Aalbersberg,
+  et~al.]{wilkinson2016fair}
+Mark~D. Wilkinson, Michel Dumontier, IJsbrand~Jan Aalbersberg, et~al.
+\newblock The {FAIR} guiding principles for scientific data management and
+  stewardship.
+\newblock \emph{Scientific Data}, 3:\penalty0 160018, 2016.
+\newblock \doi{10.1038/sdata.2016.18}.
+
+\bibitem[{LangChain}(2024)]{langgraph}
+{LangChain}.
+\newblock {LangGraph}: building stateful, multi-actor applications with {LLMs}.
+\newblock \url{https://github.com/langchain-ai/langgraph}, 2024.
+
+\bibitem[Gostick et~al.(2016)Gostick, Aghighi, Hinebaugh, Tranter, Hoeh, Day,
+  Spellacy, Sharqawy, Bazylak, Burns, Lehnert, and Putz]{gostick2016}
+Jeff Gostick, Mahmoudreza Aghighi, James Hinebaugh, Tom Tranter, Michael~A.
+  Hoeh, Harold Day, Brennan Spellacy, Mostafa~H. Sharqawy, Aimy Bazylak, Alan
+  Burns, Werner Lehnert, and Andreas Putz.
+\newblock {OpenPNM}: A pore network modeling package.
+\newblock \emph{Computing in Science \& Engineering}, 18\penalty0 (4):\penalty0
+  60--74, 2016.
+\newblock \doi{10.1109/MCSE.2016.49}.
+
+\end{thebibliography}

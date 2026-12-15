@@ -1,0 +1,3674 @@
+{
+ "protocol": {
+  "agw_us_cm": [
+   300.0,
+   100.0
+  ],
+  "lab_F": [
+   3.75,
+   0.14
+  ],
+  "injectate_us_cm": 6800.097124423324,
+  "static_end_window": [
+   2556.718061674009,
+   833.0255336986849,
+   7
+  ],
+  "post_flush_window": [
+   390.4094749765288,
+   49.74551048154519,
+   5
+  ],
+  "inferred_F": 8.4305
+ },
+ "pairs": {
+  "1": {
+   "inferred": {
+    "budget_verdict": "mostly_fluid",
+    "surface_fold": 1.885,
+    "fluid_only_verdict": "surface_change_indicated",
+    "n_stages_with_fluid": 2
+   },
+   "protocol": {
+    "fluid_us_cm": {
+     "pre": 300.0,
+     "day7": 6057.505788442194,
+     "day12": 5527.08340559853,
+     "day30": 2556.718061674009,
+     "day70": 390.4094749765288
+    },
+    "fluid_std_us_cm": {
+     "pre": 100.0,
+     "day30": 833.0255336986849,
+     "day40": 833.0255336986849,
+     "day70": 49.74551048154519,
+     "day7": 145.77946839726985,
+     "day12": 249.90766010960547
+    },
+    "n_stages_with_fluid": 5,
+    "budget": {
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "chargeability": 0.08747013566407422,
+       "surface_term": 0.0026241040699222264,
+       "surface_term_std": 3.331072456114717e-05,
+       "determined": true
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.6057505788,
+       "chargeability": 0.007030461199727295,
+       "surface_term": 0.004258705940965751,
+       "surface_term_std": 0.0028614229911527356,
+       "determined": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.5527083406,
+       "chargeability": 0.011913335877518959,
+       "surface_term": 0.006584600103873948,
+       "surface_term_std": 0.0003955622624644826,
+       "determined": true
+      },
+      {
+       "label": "day30",
+       "fluid_conductivity_s_m": 0.2556718062,
+       "chargeability": 0.008453973346841927,
+       "surface_term": 0.0021614426351537347,
+       "surface_term_std": 0.000558481066677678,
+       "determined": true
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.0390409475,
+       "chargeability": 0.06686761403263658,
+       "surface_term": 0.002610575008898428,
+       "surface_term_std": 0.00018985066971355746,
+       "determined": true
+      }
+     ],
+     "chargeability_fold_change": 10.347,
+     "surface_term_fold_change": 3.046,
+     "surface_term_spread_pct": 50.6,
+     "excluded_from_fold_change": [
+      "day7"
+     ],
+     "explained_by_fluid": true,
+     "verdict": "mostly_fluid",
+     "interpretation": "Chargeability varies 10.3x across these points while the surface term varies only 3.0x, so most of the apparent change is the pore fluid getting fresher or saltier. Nothing about the surface need have changed, and a precipitation explanation is not required by this data.",
+     "limitations": [
+      "Left out of the fold-changes because their chargeability is not distinguishable from zero at 2 sigma: day7. They are still listed in the points.",
+      "The surface term uses the surface-conduction limit m ~ Sigma_s/(sigma_w r/3). Where the Dukhin number approaches 1 the relation saturates and m stops scaling as 1/sigma_w, so the correction under-removes the fluid.",
+      "A surviving trend identifies no mineral. Surface area, pore radius and surface chemistry all move this term, and solid-phase work is required to attribute it.",
+      "Only points carrying a measured fluid conductivity can appear here. A pre-amendment baseline usually has none, so the comparison typically starts after the amendment arrived."
+     ]
+    },
+    "fluid_only": {
+     "reference_label": "pre",
+     "surface_conductance_at_reference_s": 1.774132671985756e-08,
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "ionic_strength_mol_l": 0.00278268,
+       "observed_chargeability": 0.08747013566407422,
+       "observed_chargeability_std": 0.0011103574853715723,
+       "predicted_constant_surface": 0.087470136,
+       "predicted_scaled_surface": 0.087470136,
+       "prediction_std": 0.001110357499999999,
+       "residual_sigma_constant": null,
+       "residual_sigma_scaled": null,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.6057505788,
+       "ionic_strength_mol_l": 0.06280653,
+       "observed_chargeability": 0.007030461199727295,
+       "observed_chargeability_std": 0.0047237643533436695,
+       "predicted_constant_surface": 0.0047583766,
+       "predicted_scaled_surface": 0.022177173,
+       "prediction_std": 0.0036845141764207537,
+       "residual_sigma_constant": 0.379,
+       "residual_sigma_scaled": -2.528,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.5527083406,
+       "ionic_strength_mol_l": 0.05698274,
+       "observed_chargeability": 0.011913335877518959,
+       "observed_chargeability_std": 0.0007156799226787037,
+       "predicted_constant_surface": 0.0052124432,
+       "predicted_scaled_surface": 0.023126806,
+       "prediction_std": 0.003862633753884712,
+       "residual_sigma_constant": 1.706,
+       "residual_sigma_scaled": -2.854,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day30",
+       "fluid_conductivity_s_m": 0.2556718062,
+       "ionic_strength_mol_l": 0.02531056,
+       "observed_chargeability": 0.008453973346841927,
+       "observed_chargeability_std": 0.002184367040614578,
+       "predicted_constant_surface": 0.011194631,
+       "predicted_scaled_surface": 0.032956958,
+       "prediction_std": 0.007732764055509486,
+       "residual_sigma_constant": -0.341,
+       "residual_sigma_scaled": -3.049,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.0390409475,
+       "ionic_strength_mol_l": 0.00364028,
+       "observed_chargeability": 0.06686761403263658,
+       "observed_chargeability_std": 0.00486286019860449,
+       "predicted_constant_surface": 0.068706367,
+       "predicted_scaled_surface": 0.077759564,
+       "prediction_std": 0.02278507478121571,
+       "residual_sigma_constant": -0.079,
+       "residual_sigma_scaled": -0.468,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      }
+     ],
+     "verdict_constant_surface": "fluid_explains",
+     "verdict_scaled_surface": "surface_change_indicated",
+     "surface_salinity_exponent": null,
+     "surface_salinity_exponent_std": null,
+     "verdict_fitted_exponent": null,
+     "verdict": "depends_on_surface_scaling",
+     "interpretation": "The answer depends on how surface conductance scales with salinity: with Sigma_s constant the verdict is fluid_explains, with Sigma_s ~ sqrt(I) it is surface_change_indicated. These data cannot choose; a stage at the same salinity before and after, or a measured Sigma_s(I), would.",
+     "limitations": [
+      "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+      "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+      "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+     ]
+    },
+    "fit": {
+     "parameters": [
+      {
+       "name": "pore_radius_m",
+       "value": 5.187069877713488e-05,
+       "std": 4.38679626219206e-06,
+       "units": "m",
+       "identifiable": true
+      },
+      {
+       "name": "surface_diffusivity_m2_s",
+       "value": 1.2999999999999988e-09,
+       "std": null,
+       "units": "m^2/s",
+       "identifiable": false
+      },
+      {
+       "name": "surface_conductance_s",
+       "value": 4.65093354763207e-08,
+       "std": 5.563298860137533e-09,
+       "units": "S",
+       "identifiable": true
+      }
+     ],
+     "chi_square": 276.265359,
+     "reduced_chi_square": 39.46648,
+     "n_residuals": 9,
+     "n_parameters": 2,
+     "converged": true,
+     "degenerate_combinations": [
+      "surface_diffusivity_m2_s was held at its supplied value and not fitted; every other recovered value is conditional on it"
+     ],
+     "data_chi_square": 276.265359,
+     "constraint_chi_square": null,
+     "constraints": [],
+     "interpretation": "Fitted to 9 residuals from 5 timepoints (4 with a usable tau, 5 with a chargeability), chi2 = 276.27. 1 parameter direction(s) are not constrained by this data: the fit reproduces the observations but the individual values are one member of a family, not a recovered answer. Reduced chi2 is 39.5, far above 1, so the model does not reproduce these observations within their stated uncertainties at any calibration -- the fitted values are the least-bad point of a model that does not fit, and should not be read as recovered properties.",
+     "limitations": [
+      "5 point(s) were weighted by a single fit's standard error because no between-run scatter was supplied. That error describes one spectrum, not how repeatable the series is, and on these columns it runs 3 to 24 times too small -- so chi2 here is inflated by roughly its square. Supply reproducibility from characterization__series_reproducibility.",
+      "These are forward-model calibration constants, not chemistry. A good fit says the petrophysical model can reproduce the observations under some calibration; it does not establish that any mineral precipitated.",
+      "Residuals use each observation's own standard error only. Error in the digitized values, in the pore-volume mapping and in the NaCl-equivalent ionic strength is not propagated, so the intervals here are optimistic.",
+      "Per-stage fluid values are only as good as the rule that assigned them; state that rule when reporting."
+     ]
+    },
+    "exponent": {
+     "pre+day7": {
+      "fit": {
+       "exponent": 0.12604207927902117,
+       "physically_plausible": true,
+       "exponent_std": 0.21734322673752043,
+       "surface_conductance_at_first_stage_s": 1.77413267385311e-08,
+       "calibration_labels": [
+        "pre",
+        "day7"
+       ],
+       "chi_square": 0.0,
+       "n_residuals": 2,
+       "sigma_from_constant": 0.58,
+       "sigma_from_sqrt": -1.72,
+       "interpretation": "Sigma_s ~ I^0.13 +/- 0.22 over pre, day7. That is +0.6 sigma from a salinity-independent surface (b = 0) and -1.7 sigma from sqrt(I) (b = 0.5). Too uncertain to choose between the fixed readings.",
+       "limitations": [
+        "Assumes the surface itself did not change across the calibration stages. If a precipitate formed between them, b absorbs it and later predictions inherit the error.",
+        "With two calibration stages the fit is exactly determined: b's error comes from the two chargeability errors alone, and nothing checks the power-law form.",
+        "Ionic strength is usually the NaCl equivalent of a measured conductance."
+       ]
+      },
+      "fluid_only": {
+       "reference_label": "pre",
+       "surface_conductance_at_reference_s": 1.774132671985756e-08,
+       "points": [
+        {
+         "label": "pre",
+         "fluid_conductivity_s_m": 0.03,
+         "ionic_strength_mol_l": 0.00278268,
+         "observed_chargeability": 0.08747013566407422,
+         "observed_chargeability_std": 0.0011103574853715723,
+         "predicted_constant_surface": 0.087470136,
+         "predicted_scaled_surface": 0.087470136,
+         "prediction_std": 0.001110357499999999,
+         "residual_sigma_constant": null,
+         "residual_sigma_scaled": null,
+         "predicted_fitted_exponent": 0.087470136,
+         "predicted_fitted_exponent_std": 0.001110357499999999,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day7",
+         "fluid_conductivity_s_m": 0.6057505788,
+         "ionic_strength_mol_l": 0.06280653,
+         "observed_chargeability": 0.007030461199727295,
+         "observed_chargeability_std": 0.0047237643533436695,
+         "predicted_constant_surface": 0.0047583766,
+         "predicted_scaled_surface": 0.022177173,
+         "prediction_std": 0.0036845141764207537,
+         "residual_sigma_constant": 0.379,
+         "residual_sigma_scaled": -2.528,
+         "predicted_fitted_exponent": 0.0070304612,
+         "predicted_fitted_exponent_std": 0.005474132195904983,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day12",
+         "fluid_conductivity_s_m": 0.5527083406,
+         "ionic_strength_mol_l": 0.05698274,
+         "observed_chargeability": 0.011913335877518959,
+         "observed_chargeability_std": 0.0007156799226787037,
+         "predicted_constant_surface": 0.0052124432,
+         "predicted_scaled_surface": 0.023126806,
+         "prediction_std": 0.003862633753884712,
+         "residual_sigma_constant": 1.706,
+         "residual_sigma_scaled": -2.854,
+         "predicted_fitted_exponent": 0.0076064363,
+         "predicted_fitted_exponent_std": 0.0057432388287523145,
+         "residual_sigma_fitted": 0.744,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day30",
+         "fluid_conductivity_s_m": 0.2556718062,
+         "ionic_strength_mol_l": 0.02531056,
+         "observed_chargeability": 0.008453973346841927,
+         "observed_chargeability_std": 0.002184367040614578,
+         "predicted_constant_surface": 0.011194631,
+         "predicted_scaled_surface": 0.032956958,
+         "prediction_std": 0.007732764055509486,
+         "residual_sigma_constant": -0.341,
+         "residual_sigma_scaled": -3.049,
+         "predicted_fitted_exponent": 0.014729082,
+         "predicted_fitted_exponent_std": 0.00951313128103882,
+         "residual_sigma_fitted": -0.643,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day70",
+         "fluid_conductivity_s_m": 0.0390409475,
+         "ionic_strength_mol_l": 0.00364028,
+         "observed_chargeability": 0.06686761403263658,
+         "observed_chargeability_std": 0.00486286019860449,
+         "predicted_constant_surface": 0.068706367,
+         "predicted_scaled_surface": 0.077759564,
+         "prediction_std": 0.02278507478121571,
+         "residual_sigma_constant": -0.079,
+         "residual_sigma_scaled": -0.468,
+         "predicted_fitted_exponent": 0.070892537,
+         "predicted_fitted_exponent_std": 0.020909061867635283,
+         "residual_sigma_fitted": -0.187,
+         "used_for_exponent_fit": false
+        }
+       ],
+       "verdict_constant_surface": "fluid_explains",
+       "verdict_scaled_surface": "surface_change_indicated",
+       "surface_salinity_exponent": 0.12604207927902117,
+       "surface_salinity_exponent_std": 0.21734322673752043,
+       "verdict_fitted_exponent": "fluid_explains",
+       "verdict": "fluid_explains",
+       "interpretation": "With Sigma_s ~ I^0.13 (+/- 0.22), fitted where the surface is assumed unchanged, the fluid alone reproduces all 3 tested stage(s) within 2 sigma. No change in the solid is required.",
+       "limitations": [
+        "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+        "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+        "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+       ]
+      }
+     },
+     "pre+day7+day12": {
+      "fit": {
+       "exponent": 0.2736472046980846,
+       "physically_plausible": true,
+       "exponent_std": 0.020500699975519072,
+       "surface_conductance_at_first_stage_s": 1.774155220097913e-08,
+       "calibration_labels": [
+        "pre",
+        "day7",
+        "day12"
+       ],
+       "chi_square": 0.753676,
+       "n_residuals": 3,
+       "sigma_from_constant": 13.35,
+       "sigma_from_sqrt": -11.04,
+       "interpretation": "Sigma_s ~ I^0.27 +/- 0.02 over pre, day7, day12. That is +13.3 sigma from a salinity-independent surface (b = 0) and -11.0 sigma from sqrt(I) (b = 0.5). Both fixed readings are rejected; pass b to modeling_fluid_only_chargeability.",
+       "limitations": [
+        "Assumes the surface itself did not change across the calibration stages. If a precipitate formed between them, b absorbs it and later predictions inherit the error.",
+        "With two calibration stages the fit is exactly determined: b's error comes from the two chargeability errors alone, and nothing checks the power-law form.",
+        "Ionic strength is usually the NaCl equivalent of a measured conductance."
+       ]
+      },
+      "fluid_only": {
+       "reference_label": "pre",
+       "surface_conductance_at_reference_s": 1.774132671985756e-08,
+       "points": [
+        {
+         "label": "pre",
+         "fluid_conductivity_s_m": 0.03,
+         "ionic_strength_mol_l": 0.00278268,
+         "observed_chargeability": 0.08747013566407422,
+         "observed_chargeability_std": 0.0011103574853715723,
+         "predicted_constant_surface": 0.087470136,
+         "predicted_scaled_surface": 0.087470136,
+         "prediction_std": 0.001110357499999999,
+         "residual_sigma_constant": null,
+         "residual_sigma_scaled": null,
+         "predicted_fitted_exponent": 0.087470136,
+         "predicted_fitted_exponent_std": 0.001110357499999999,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day7",
+         "fluid_conductivity_s_m": 0.6057505788,
+         "ionic_strength_mol_l": 0.06280653,
+         "observed_chargeability": 0.007030461199727295,
+         "observed_chargeability_std": 0.0047237643533436695,
+         "predicted_constant_surface": 0.0047583766,
+         "predicted_scaled_surface": 0.022177173,
+         "prediction_std": 0.0036845141764207537,
+         "residual_sigma_constant": 0.379,
+         "residual_sigma_scaled": -2.528,
+         "predicted_fitted_exponent": 0.011087729,
+         "predicted_fitted_exponent_std": 0.0027720582278044615,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day12",
+         "fluid_conductivity_s_m": 0.5527083406,
+         "ionic_strength_mol_l": 0.05698274,
+         "observed_chargeability": 0.011913335877518959,
+         "observed_chargeability_std": 0.0007156799226787037,
+         "predicted_constant_surface": 0.0052124432,
+         "predicted_scaled_surface": 0.023126806,
+         "prediction_std": 0.003862633753884712,
+         "residual_sigma_constant": 1.706,
+         "residual_sigma_scaled": -2.854,
+         "predicted_fitted_exponent": 0.011822928,
+         "predicted_fitted_exponent_std": 0.002965610954719888,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day30",
+         "fluid_conductivity_s_m": 0.2556718062,
+         "ionic_strength_mol_l": 0.02531056,
+         "observed_chargeability": 0.008453973346841927,
+         "observed_chargeability_std": 0.002184367040614578,
+         "predicted_constant_surface": 0.011194631,
+         "predicted_scaled_surface": 0.032956958,
+         "prediction_std": 0.007732764055509486,
+         "residual_sigma_constant": -0.341,
+         "residual_sigma_scaled": -3.049,
+         "predicted_fitted_exponent": 0.020278857,
+         "predicted_fitted_exponent_std": 0.0070979522432317406,
+         "residual_sigma_fitted": -1.592,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day70",
+         "fluid_conductivity_s_m": 0.0390409475,
+         "ionic_strength_mol_l": 0.00364028,
+         "observed_chargeability": 0.06686761403263658,
+         "observed_chargeability_std": 0.00486286019860449,
+         "predicted_constant_surface": 0.068706367,
+         "predicted_scaled_surface": 0.077759564,
+         "prediction_std": 0.02278507478121571,
+         "residual_sigma_constant": -0.079,
+         "residual_sigma_scaled": -0.468,
+         "predicted_fitted_exponent": 0.073533844,
+         "predicted_fitted_exponent_std": 0.017747805422280008,
+         "residual_sigma_fitted": -0.362,
+         "used_for_exponent_fit": false
+        }
+       ],
+       "verdict_constant_surface": "fluid_explains",
+       "verdict_scaled_surface": "surface_change_indicated",
+       "surface_salinity_exponent": 0.2736472046980846,
+       "surface_salinity_exponent_std": 0.020500699975519072,
+       "verdict_fitted_exponent": "fluid_explains",
+       "verdict": "fluid_explains",
+       "interpretation": "With Sigma_s ~ I^0.27 (+/- 0.02), fitted where the surface is assumed unchanged, the fluid alone reproduces all 2 tested stage(s) within 2 sigma. No change in the solid is required.",
+       "limitations": [
+        "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+        "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+        "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+       ]
+      }
+     }
+    },
+    "robustness_27": {
+     "budget": {
+      "mostly_fluid": 27
+     },
+     "fluid_only": {
+      "fluid_explains": 3,
+      "depends_on_surface_scaling": 24
+     },
+     "fluid_only_fitted_b": {
+      "fluid_explains": 27
+     },
+     "fitted_b_min_max": [
+      0.029,
+      0.231
+     ],
+     "fluid_only_pooled_b": {
+      "fluid_explains": 27
+     }
+    },
+    "fluid_only_pooled_b": {
+     "reference_label": "pre",
+     "surface_conductance_at_reference_s": 1.774132671985756e-08,
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "ionic_strength_mol_l": 0.00278268,
+       "observed_chargeability": 0.08747013566407422,
+       "observed_chargeability_std": 0.0011103574853715723,
+       "predicted_constant_surface": 0.087470136,
+       "predicted_scaled_surface": 0.087470136,
+       "prediction_std": 0.001110357499999999,
+       "residual_sigma_constant": null,
+       "residual_sigma_scaled": null,
+       "predicted_fitted_exponent": 0.087470136,
+       "predicted_fitted_exponent_std": 0.001110357499999999,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.6057505788,
+       "ionic_strength_mol_l": 0.06280653,
+       "observed_chargeability": 0.007030461199727295,
+       "observed_chargeability_std": 0.0047237643533436695,
+       "predicted_constant_surface": 0.0047583766,
+       "predicted_scaled_surface": 0.022177173,
+       "prediction_std": 0.0036845141764207537,
+       "residual_sigma_constant": 0.379,
+       "residual_sigma_scaled": -2.528,
+       "predicted_fitted_exponent": 0.007351644,
+       "predicted_fitted_exponent_std": 0.003665394947662316,
+       "residual_sigma_fitted": -0.054,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.5527083406,
+       "ionic_strength_mol_l": 0.05698274,
+       "observed_chargeability": 0.011913335877518959,
+       "observed_chargeability_std": 0.0007156799226787037,
+       "predicted_constant_surface": 0.0052124432,
+       "predicted_scaled_surface": 0.023126806,
+       "prediction_std": 0.003862633753884712,
+       "residual_sigma_constant": 1.706,
+       "residual_sigma_scaled": -2.854,
+       "predicted_fitted_exponent": 0.007942627,
+       "predicted_fitted_exponent_std": 0.003879603740082465,
+       "residual_sigma_fitted": 1.007,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day30",
+       "fluid_conductivity_s_m": 0.2556718062,
+       "ionic_strength_mol_l": 0.02531056,
+       "observed_chargeability": 0.008453973346841927,
+       "observed_chargeability_std": 0.002184367040614578,
+       "predicted_constant_surface": 0.011194631,
+       "predicted_scaled_surface": 0.032956958,
+       "prediction_std": 0.007732764055509486,
+       "residual_sigma_constant": -0.341,
+       "residual_sigma_scaled": -3.049,
+       "predicted_fitted_exponent": 0.01519856,
+       "predicted_fitted_exponent_std": 0.007632071001028571,
+       "residual_sigma_fitted": -0.85,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.0390409475,
+       "ionic_strength_mol_l": 0.00364028,
+       "observed_chargeability": 0.06686761403263658,
+       "observed_chargeability_std": 0.00486286019860449,
+       "predicted_constant_surface": 0.068706367,
+       "predicted_scaled_surface": 0.077759564,
+       "prediction_std": 0.02278507478121571,
+       "residual_sigma_constant": -0.079,
+       "residual_sigma_scaled": -0.468,
+       "predicted_fitted_exponent": 0.071147143,
+       "predicted_fitted_exponent_std": 0.020417874448782625,
+       "residual_sigma_fitted": -0.204,
+       "used_for_exponent_fit": false
+      }
+     ],
+     "verdict_constant_surface": "fluid_explains",
+     "verdict_scaled_surface": "surface_change_indicated",
+     "surface_salinity_exponent": 0.1404880714291725,
+     "surface_salinity_exponent_std": 0.12873376028893965,
+     "verdict_fitted_exponent": "fluid_explains",
+     "verdict": "fluid_explains",
+     "interpretation": "With Sigma_s ~ I^0.14 (+/- 0.13), fitted where the surface is assumed unchanged, the fluid alone reproduces all 4 tested stage(s) within 2 sigma. No change in the solid is required.",
+     "limitations": [
+      "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+      "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+      "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+     ]
+    }
+   },
+   "bulk": {
+    "derivation": {
+     "reference_label": "pre",
+     "apparent_formation_factor": 10.714285714285714,
+     "apparent_formation_factor_std": 3.571428571428571,
+     "surface_conductivity_us_cm": 0.0,
+     "stages": [
+      {
+       "label": "pre",
+       "sigma_bulk_us_cm": 28.0,
+       "fluid_conductivity_us_cm": 300.0,
+       "fluid_conductivity_std_us_cm": 100.0,
+       "fluid_conductivity_s_m": 0.030000000000000002,
+       "ionic_strength_mol_l": 0.00278268
+      },
+      {
+       "label": "day7",
+       "sigma_bulk_us_cm": 720.0,
+       "fluid_conductivity_us_cm": 7714.285714285714,
+       "fluid_conductivity_std_us_cm": 2571.428571428571,
+       "fluid_conductivity_s_m": 0.7714285714285715,
+       "ionic_strength_mol_l": 0.08127341
+      },
+      {
+       "label": "day12",
+       "sigma_bulk_us_cm": 690.0,
+       "fluid_conductivity_us_cm": 7392.857142857142,
+       "fluid_conductivity_std_us_cm": 2464.2857142857138,
+       "fluid_conductivity_s_m": 0.7392857142857142,
+       "ionic_strength_mol_l": 0.07765944
+      },
+      {
+       "label": "day30",
+       "sigma_bulk_us_cm": 360.0,
+       "fluid_conductivity_us_cm": 3857.142857142857,
+       "fluid_conductivity_std_us_cm": 1285.7142857142856,
+       "fluid_conductivity_s_m": 0.38571428571428573,
+       "ionic_strength_mol_l": 0.0389619
+      },
+      {
+       "label": "day70",
+       "sigma_bulk_us_cm": 70.0,
+       "fluid_conductivity_us_cm": 750.0,
+       "fluid_conductivity_std_us_cm": 250.0,
+       "fluid_conductivity_s_m": 0.075,
+       "ionic_strength_mol_l": 0.0071048
+      }
+     ],
+     "checks": [
+      {
+       "label": "day30",
+       "derived_us_cm": 3857.142857142857,
+       "derived_std_us_cm": 1285.7142857142856,
+       "independent_us_cm": 2556.718061674009,
+       "independent_std_us_cm": 833.0255336986849,
+       "ratio": 1.5086305036768097,
+       "residual_sigma": 0.849,
+       "consistent": true
+      },
+      {
+       "label": "day70",
+       "derived_us_cm": 750.0,
+       "derived_std_us_cm": 250.0,
+       "independent_us_cm": 390.4094749765288,
+       "independent_std_us_cm": 49.74551048154519,
+       "ratio": 1.921059933407327,
+       "residual_sigma": 1.411,
+       "consistent": true
+      }
+     ],
+     "lab_formation_factor": 3.75,
+     "lab_formation_factor_conflict_sigma": 1.95,
+     "interpretation": "Apparent formation factor 10.71 +/- 3.57, fixed by pre (300 uS/cm water at sigma' 28). Every independent fluid check agrees within 2 sigma: the bulk changes are explained by the pore fluid with F and the surface term unchanged.",
+     "limitations": [
+      "Assumes F and the surface term stay as at the reference stage. Precipitation that reduces porosity raises F; coatings change surface conduction. The checks test this only where an independent fluid measurement exists.",
+      "Derived sigma_w uses sigma' itself, so it is not independent of the SIP data; m x sigma_w from it is the normalized chargeability, m x sigma' scaled by F.",
+      "Ionic strength is the NaCl equivalent of the derived conductance."
+     ]
+    },
+    "n_stages_with_fluid": 5,
+    "budget": {
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "chargeability": 0.08747013566407422,
+       "surface_term": 0.0026241040699222264,
+       "surface_term_std": 3.331072456114717e-05,
+       "determined": true
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.7714285714,
+       "chargeability": 0.007030461199727295,
+       "surface_term": 0.005423498639588757,
+       "surface_term_std": 0.0036440467867301517,
+       "determined": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.7392857143,
+       "chargeability": 0.011913335877518959,
+       "surface_term": 0.008807359023907422,
+       "surface_term_std": 0.0005290919428476942,
+       "determined": true
+      },
+      {
+       "label": "day30",
+       "fluid_conductivity_s_m": 0.3857142857,
+       "chargeability": 0.008453973346841927,
+       "surface_term": 0.003260818290803972,
+       "surface_term_std": 0.0008425415727772749,
+       "determined": true
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.075,
+       "chargeability": 0.06686761403263658,
+       "surface_term": 0.0050150710524477435,
+       "surface_term_std": 0.00036471451489533674,
+       "determined": true
+      }
+     ],
+     "chargeability_fold_change": 10.347,
+     "surface_term_fold_change": 3.356,
+     "surface_term_spread_pct": 54.1,
+     "excluded_from_fold_change": [
+      "day7"
+     ],
+     "explained_by_fluid": true,
+     "verdict": "mostly_fluid",
+     "interpretation": "Chargeability varies 10.3x across these points while the surface term varies only 3.4x, so most of the apparent change is the pore fluid getting fresher or saltier. Nothing about the surface need have changed, and a precipitation explanation is not required by this data.",
+     "limitations": [
+      "Left out of the fold-changes because their chargeability is not distinguishable from zero at 2 sigma: day7. They are still listed in the points.",
+      "The surface term uses the surface-conduction limit m ~ Sigma_s/(sigma_w r/3). Where the Dukhin number approaches 1 the relation saturates and m stops scaling as 1/sigma_w, so the correction under-removes the fluid.",
+      "A surviving trend identifies no mineral. Surface area, pore radius and surface chemistry all move this term, and solid-phase work is required to attribute it.",
+      "Only points carrying a measured fluid conductivity can appear here. A pre-amendment baseline usually has none, so the comparison typically starts after the amendment arrived."
+     ]
+    },
+    "fluid_only": {
+     "reference_label": "pre",
+     "surface_conductance_at_reference_s": 1.774132671985756e-08,
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "ionic_strength_mol_l": 0.00278268,
+       "observed_chargeability": 0.08747013566407422,
+       "observed_chargeability_std": 0.0011103574853715723,
+       "predicted_constant_surface": 0.087470136,
+       "predicted_scaled_surface": 0.087470136,
+       "prediction_std": 0.001110357499999999,
+       "residual_sigma_constant": null,
+       "residual_sigma_scaled": null,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.7714285714,
+       "ionic_strength_mol_l": 0.08127341,
+       "observed_chargeability": 0.007030461199727295,
+       "observed_chargeability_std": 0.0047237643533436695,
+       "predicted_constant_surface": 0.0037405821,
+       "predicted_scaled_surface": 0.01986053,
+       "prediction_std": 0.004794719517895651,
+       "residual_sigma_constant": 0.489,
+       "residual_sigma_scaled": -1.906,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.7392857143,
+       "ionic_strength_mol_l": 0.07765944,
+       "observed_chargeability": 0.011913335877518959,
+       "observed_chargeability_std": 0.0007156799226787037,
+       "predicted_constant_surface": 0.0039025267,
+       "predicted_scaled_surface": 0.02024931,
+       "prediction_std": 0.004886416288870121,
+       "residual_sigma_constant": 1.622,
+       "residual_sigma_scaled": -1.688,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day30",
+       "fluid_conductivity_s_m": 0.3857142857,
+       "ionic_strength_mol_l": 0.0389619,
+       "observed_chargeability": 0.008453973346841927,
+       "observed_chargeability_std": 0.002184367040614578,
+       "predicted_constant_surface": 0.0074509042,
+       "predicted_scaled_surface": 0.027276576,
+       "prediction_std": 0.006529624385989348,
+       "residual_sigma_constant": 0.146,
+       "residual_sigma_scaled": -2.734,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.075,
+       "ionic_strength_mol_l": 0.0071048,
+       "observed_chargeability": 0.06686761403263658,
+       "observed_chargeability_std": 0.00486286019860449,
+       "predicted_constant_surface": 0.037079982,
+       "predicted_scaled_surface": 0.057866819,
+       "prediction_std": 0.01778105131573177,
+       "residual_sigma_constant": 1.616,
+       "residual_sigma_scaled": 0.488,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      }
+     ],
+     "verdict_constant_surface": "fluid_explains",
+     "verdict_scaled_surface": "surface_change_indicated",
+     "surface_salinity_exponent": null,
+     "surface_salinity_exponent_std": null,
+     "verdict_fitted_exponent": null,
+     "verdict": "depends_on_surface_scaling",
+     "interpretation": "The answer depends on how surface conductance scales with salinity: with Sigma_s constant the verdict is fluid_explains, with Sigma_s ~ sqrt(I) it is surface_change_indicated. These data cannot choose; a stage at the same salinity before and after, or a measured Sigma_s(I), would.",
+     "limitations": [
+      "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+      "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+      "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+     ]
+    },
+    "fit": {
+     "parameters": [
+      {
+       "name": "pore_radius_m",
+       "value": 5.1874641989739166e-05,
+       "std": 4.930058336693455e-06,
+       "units": "m",
+       "identifiable": true
+      },
+      {
+       "name": "surface_diffusivity_m2_s",
+       "value": 1.2999999999999988e-09,
+       "std": null,
+       "units": "m^2/s",
+       "identifiable": false
+      },
+      {
+       "name": "surface_conductance_s",
+       "value": 4.697927377830946e-08,
+       "std": 6.336141756703854e-09,
+       "units": "S",
+       "identifiable": true
+      }
+     ],
+     "chi_square": 348.797252,
+     "reduced_chi_square": 49.828179,
+     "n_residuals": 9,
+     "n_parameters": 2,
+     "converged": true,
+     "degenerate_combinations": [
+      "surface_diffusivity_m2_s was held at its supplied value and not fitted; every other recovered value is conditional on it"
+     ],
+     "data_chi_square": 348.797252,
+     "constraint_chi_square": null,
+     "constraints": [],
+     "interpretation": "Fitted to 9 residuals from 5 timepoints (4 with a usable tau, 5 with a chargeability), chi2 = 348.80. 1 parameter direction(s) are not constrained by this data: the fit reproduces the observations but the individual values are one member of a family, not a recovered answer. Reduced chi2 is 49.8, far above 1, so the model does not reproduce these observations within their stated uncertainties at any calibration -- the fitted values are the least-bad point of a model that does not fit, and should not be read as recovered properties.",
+     "limitations": [
+      "5 point(s) were weighted by a single fit's standard error because no between-run scatter was supplied. That error describes one spectrum, not how repeatable the series is, and on these columns it runs 3 to 24 times too small -- so chi2 here is inflated by roughly its square. Supply reproducibility from characterization__series_reproducibility.",
+      "These are forward-model calibration constants, not chemistry. A good fit says the petrophysical model can reproduce the observations under some calibration; it does not establish that any mineral precipitated.",
+      "Residuals use each observation's own standard error only. Error in the digitized values, in the pore-volume mapping and in the NaCl-equivalent ionic strength is not propagated, so the intervals here are optimistic.",
+      "Per-stage fluid values are only as good as the rule that assigned them; state that rule when reporting."
+     ]
+    },
+    "exponent": {
+     "pre+day7": {
+      "fit": {
+       "exponent": 0.18806404228464838,
+       "physically_plausible": true,
+       "exponent_std": 0.20057793365751078,
+       "surface_conductance_at_first_stage_s": 1.774132681953669e-08,
+       "calibration_labels": [
+        "pre",
+        "day7"
+       ],
+       "chi_square": 0.0,
+       "n_residuals": 2,
+       "sigma_from_constant": 0.94,
+       "sigma_from_sqrt": -1.56,
+       "interpretation": "Sigma_s ~ I^0.19 +/- 0.20 over pre, day7. That is +0.9 sigma from a salinity-independent surface (b = 0) and -1.6 sigma from sqrt(I) (b = 0.5). Too uncertain to choose between the fixed readings.",
+       "limitations": [
+        "Assumes the surface itself did not change across the calibration stages. If a precipitate formed between them, b absorbs it and later predictions inherit the error.",
+        "With two calibration stages the fit is exactly determined: b's error comes from the two chargeability errors alone, and nothing checks the power-law form.",
+        "Ionic strength is usually the NaCl equivalent of a measured conductance."
+       ]
+      },
+      "fluid_only": {
+       "reference_label": "pre",
+       "surface_conductance_at_reference_s": 1.774132671985756e-08,
+       "points": [
+        {
+         "label": "pre",
+         "fluid_conductivity_s_m": 0.03,
+         "ionic_strength_mol_l": 0.00278268,
+         "observed_chargeability": 0.08747013566407422,
+         "observed_chargeability_std": 0.0011103574853715723,
+         "predicted_constant_surface": 0.087470136,
+         "predicted_scaled_surface": 0.087470136,
+         "prediction_std": 0.001110357499999999,
+         "residual_sigma_constant": null,
+         "residual_sigma_scaled": null,
+         "predicted_fitted_exponent": 0.087470136,
+         "predicted_fitted_exponent_std": 0.001110357499999999,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day7",
+         "fluid_conductivity_s_m": 0.7714285714,
+         "ionic_strength_mol_l": 0.08127341,
+         "observed_chargeability": 0.007030461199727295,
+         "observed_chargeability_std": 0.0047237643533436695,
+         "predicted_constant_surface": 0.0037405821,
+         "predicted_scaled_surface": 0.01986053,
+         "prediction_std": 0.004794719517895651,
+         "residual_sigma_constant": 0.489,
+         "residual_sigma_scaled": -1.906,
+         "predicted_fitted_exponent": 0.0070304612,
+         "predicted_fitted_exponent_std": 0.005803608551368024,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day12",
+         "fluid_conductivity_s_m": 0.7392857143,
+         "ionic_strength_mol_l": 0.07765944,
+         "observed_chargeability": 0.011913335877518959,
+         "observed_chargeability_std": 0.0007156799226787037,
+         "predicted_constant_surface": 0.0039025267,
+         "predicted_scaled_surface": 0.02024931,
+         "prediction_std": 0.004886416288870121,
+         "residual_sigma_constant": 1.622,
+         "residual_sigma_scaled": -1.688,
+         "predicted_fitted_exponent": 0.0072717266,
+         "predicted_fitted_exponent_std": 0.00593042799531063,
+         "residual_sigma_fitted": 0.777,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day30",
+         "fluid_conductivity_s_m": 0.3857142857,
+         "ionic_strength_mol_l": 0.0389619,
+         "observed_chargeability": 0.008453973346841927,
+         "observed_chargeability_std": 0.002184367040614578,
+         "predicted_constant_surface": 0.0074509042,
+         "predicted_scaled_surface": 0.027276576,
+         "prediction_std": 0.006529624385989348,
+         "residual_sigma_constant": 0.146,
+         "residual_sigma_scaled": -2.734,
+         "predicted_fitted_exponent": 0.012176242,
+         "predicted_fitted_exponent_std": 0.008222105435374185,
+         "residual_sigma_fitted": -0.438,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day70",
+         "fluid_conductivity_s_m": 0.075,
+         "ionic_strength_mol_l": 0.0071048,
+         "observed_chargeability": 0.06686761403263658,
+         "observed_chargeability_std": 0.00486286019860449,
+         "predicted_constant_surface": 0.037079982,
+         "predicted_scaled_surface": 0.057866819,
+         "prediction_std": 0.01778105131573177,
+         "residual_sigma_constant": 1.616,
+         "residual_sigma_scaled": 0.488,
+         "predicted_fitted_exponent": 0.04388958,
+         "predicted_fitted_exponent_std": 0.01859852182808267,
+         "residual_sigma_fitted": 1.195,
+         "used_for_exponent_fit": false
+        }
+       ],
+       "verdict_constant_surface": "fluid_explains",
+       "verdict_scaled_surface": "surface_change_indicated",
+       "surface_salinity_exponent": 0.18806404228464838,
+       "surface_salinity_exponent_std": 0.20057793365751078,
+       "verdict_fitted_exponent": "fluid_explains",
+       "verdict": "fluid_explains",
+       "interpretation": "With Sigma_s ~ I^0.19 (+/- 0.20), fitted where the surface is assumed unchanged, the fluid alone reproduces all 3 tested stage(s) within 2 sigma. No change in the solid is required.",
+       "limitations": [
+        "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+        "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+        "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+       ]
+      }
+     },
+     "pre+day7+day12": {
+      "fit": {
+       "exponent": 0.33529633693901983,
+       "physically_plausible": true,
+       "exponent_std": 0.018733482351923708,
+       "surface_conductance_at_first_stage_s": 1.774141376158574e-08,
+       "calibration_labels": [
+        "pre",
+        "day7",
+        "day12"
+       ],
+       "chi_square": 0.914412,
+       "n_residuals": 3,
+       "sigma_from_constant": 17.9,
+       "sigma_from_sqrt": -8.79,
+       "interpretation": "Sigma_s ~ I^0.34 +/- 0.02 over pre, day7, day12. That is +17.9 sigma from a salinity-independent surface (b = 0) and -8.8 sigma from sqrt(I) (b = 0.5). Both fixed readings are rejected; pass b to modeling_fluid_only_chargeability.",
+       "limitations": [
+        "Assumes the surface itself did not change across the calibration stages. If a precipitate formed between them, b absorbs it and later predictions inherit the error.",
+        "With two calibration stages the fit is exactly determined: b's error comes from the two chargeability errors alone, and nothing checks the power-law form.",
+        "Ionic strength is usually the NaCl equivalent of a measured conductance."
+       ]
+      },
+      "fluid_only": {
+       "reference_label": "pre",
+       "surface_conductance_at_reference_s": 1.774132671985756e-08,
+       "points": [
+        {
+         "label": "pre",
+         "fluid_conductivity_s_m": 0.03,
+         "ionic_strength_mol_l": 0.00278268,
+         "observed_chargeability": 0.08747013566407422,
+         "observed_chargeability_std": 0.0011103574853715723,
+         "predicted_constant_surface": 0.087470136,
+         "predicted_scaled_surface": 0.087470136,
+         "prediction_std": 0.001110357499999999,
+         "residual_sigma_constant": null,
+         "residual_sigma_scaled": null,
+         "predicted_fitted_exponent": 0.087470136,
+         "predicted_fitted_exponent_std": 0.001110357499999999,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day7",
+         "fluid_conductivity_s_m": 0.7714285714,
+         "ionic_strength_mol_l": 0.08127341,
+         "observed_chargeability": 0.007030461199727295,
+         "observed_chargeability_std": 0.0047237643533436695,
+         "predicted_constant_surface": 0.0037405821,
+         "predicted_scaled_surface": 0.01986053,
+         "prediction_std": 0.004794719517895651,
+         "residual_sigma_constant": 0.489,
+         "residual_sigma_scaled": -1.906,
+         "predicted_fitted_exponent": 0.011498045,
+         "predicted_fitted_exponent_std": 0.003806710910720179,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day12",
+         "fluid_conductivity_s_m": 0.7392857143,
+         "ionic_strength_mol_l": 0.07765944,
+         "observed_chargeability": 0.011913335877518959,
+         "observed_chargeability_std": 0.0007156799226787037,
+         "predicted_constant_surface": 0.0039025267,
+         "predicted_scaled_surface": 0.02024931,
+         "prediction_std": 0.004886416288870121,
+         "residual_sigma_constant": 1.622,
+         "residual_sigma_scaled": -1.688,
+         "predicted_fitted_exponent": 0.011812287,
+         "predicted_fitted_exponent_std": 0.003907459304762125,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day30",
+         "fluid_conductivity_s_m": 0.3857142857,
+         "ionic_strength_mol_l": 0.0389619,
+         "observed_chargeability": 0.008453973346841927,
+         "observed_chargeability_std": 0.002184367040614578,
+         "predicted_constant_surface": 0.0074509042,
+         "predicted_scaled_surface": 0.027276576,
+         "prediction_std": 0.006529624385989348,
+         "residual_sigma_constant": 0.146,
+         "residual_sigma_scaled": -2.734,
+         "predicted_fitted_exponent": 0.017846549,
+         "predicted_fitted_exponent_std": 0.0058244544361229665,
+         "residual_sigma_fitted": -1.51,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day70",
+         "fluid_conductivity_s_m": 0.075,
+         "ionic_strength_mol_l": 0.0071048,
+         "observed_chargeability": 0.06686761403263658,
+         "observed_chargeability_std": 0.00486286019860449,
+         "predicted_constant_surface": 0.037079982,
+         "predicted_scaled_surface": 0.057866819,
+         "prediction_std": 0.01778105131573177,
+         "residual_sigma_constant": 1.616,
+         "residual_sigma_scaled": 0.488,
+         "predicted_fitted_exponent": 0.050034361,
+         "predicted_fitted_exponent_std": 0.015571046772577422,
+         "residual_sigma_fitted": 1.032,
+         "used_for_exponent_fit": false
+        }
+       ],
+       "verdict_constant_surface": "fluid_explains",
+       "verdict_scaled_surface": "surface_change_indicated",
+       "surface_salinity_exponent": 0.33529633693901983,
+       "surface_salinity_exponent_std": 0.018733482351923708,
+       "verdict_fitted_exponent": "fluid_explains",
+       "verdict": "fluid_explains",
+       "interpretation": "With Sigma_s ~ I^0.34 (+/- 0.02), fitted where the surface is assumed unchanged, the fluid alone reproduces all 2 tested stage(s) within 2 sigma. No change in the solid is required.",
+       "limitations": [
+        "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+        "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+        "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+       ]
+      }
+     }
+    },
+    "fluid_only_pooled_b": {
+     "reference_label": "pre",
+     "surface_conductance_at_reference_s": 1.774132671985756e-08,
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "ionic_strength_mol_l": 0.00278268,
+       "observed_chargeability": 0.08747013566407422,
+       "observed_chargeability_std": 0.0011103574853715723,
+       "predicted_constant_surface": 0.087470136,
+       "predicted_scaled_surface": 0.087470136,
+       "prediction_std": 0.001110357499999999,
+       "residual_sigma_constant": null,
+       "residual_sigma_scaled": null,
+       "predicted_fitted_exponent": 0.087470136,
+       "predicted_fitted_exponent_std": 0.001110357499999999,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.7714285714,
+       "ionic_strength_mol_l": 0.08127341,
+       "observed_chargeability": 0.007030461199727295,
+       "observed_chargeability_std": 0.0047237643533436695,
+       "predicted_constant_surface": 0.0037405821,
+       "predicted_scaled_surface": 0.01986053,
+       "prediction_std": 0.004794719517895651,
+       "residual_sigma_constant": 0.489,
+       "residual_sigma_scaled": -1.906,
+       "predicted_fitted_exponent": 0.0059945116,
+       "predicted_fitted_exponent_std": 0.003690732375161307,
+       "residual_sigma_fitted": 0.173,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.7392857143,
+       "ionic_strength_mol_l": 0.07765944,
+       "observed_chargeability": 0.011913335877518959,
+       "observed_chargeability_std": 0.0007156799226787037,
+       "predicted_constant_surface": 0.0039025267,
+       "predicted_scaled_surface": 0.02024931,
+       "prediction_std": 0.004886416288870121,
+       "residual_sigma_constant": 1.622,
+       "residual_sigma_scaled": -1.688,
+       "predicted_fitted_exponent": 0.0062138089,
+       "predicted_fitted_exponent_std": 0.0037963320564950837,
+       "residual_sigma_fitted": 1.475,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day30",
+       "fluid_conductivity_s_m": 0.3857142857,
+       "ionic_strength_mol_l": 0.0389619,
+       "observed_chargeability": 0.008453973346841927,
+       "observed_chargeability_std": 0.002184367040614578,
+       "predicted_constant_surface": 0.0074509042,
+       "predicted_scaled_surface": 0.027276576,
+       "prediction_std": 0.006529624385989348,
+       "residual_sigma_constant": 0.146,
+       "residual_sigma_scaled": -2.734,
+       "predicted_fitted_exponent": 0.01075623,
+       "predicted_fitted_exponent_std": 0.0058527098631661455,
+       "residual_sigma_fitted": -0.369,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.075,
+       "ionic_strength_mol_l": 0.0071048,
+       "observed_chargeability": 0.06686761403263658,
+       "observed_chargeability_std": 0.00486286019860449,
+       "predicted_constant_surface": 0.037079982,
+       "predicted_scaled_surface": 0.057866819,
+       "prediction_std": 0.01778105131573177,
+       "residual_sigma_constant": 1.616,
+       "residual_sigma_scaled": 0.488,
+       "predicted_fitted_exponent": 0.042062141,
+       "predicted_fitted_exponent_std": 0.017818310847321814,
+       "residual_sigma_fitted": 1.343,
+       "used_for_exponent_fit": false
+      }
+     ],
+     "verdict_constant_surface": "fluid_explains",
+     "verdict_scaled_surface": "surface_change_indicated",
+     "surface_salinity_exponent": 0.1404880714291725,
+     "surface_salinity_exponent_std": 0.12873376028893965,
+     "verdict_fitted_exponent": "fluid_explains",
+     "verdict": "fluid_explains",
+     "interpretation": "With Sigma_s ~ I^0.14 (+/- 0.13), fitted where the surface is assumed unchanged, the fluid alone reproduces all 4 tested stage(s) within 2 sigma. No change in the solid is required.",
+     "limitations": [
+      "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+      "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+      "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+     ]
+    }
+   }
+  },
+  "2": {
+   "inferred": {
+    "budget_verdict": "mostly_fluid",
+    "surface_fold": 1.205,
+    "fluid_only_verdict": "fluid_explains",
+    "n_stages_with_fluid": 2
+   },
+   "protocol": {
+    "fluid_us_cm": {
+     "pre": 300.0,
+     "day7": 6057.505788442194,
+     "day12": 5527.08340559853,
+     "day40": 2556.718061674009,
+     "day70": 390.4094749765288
+    },
+    "fluid_std_us_cm": {
+     "pre": 100.0,
+     "day30": 833.0255336986849,
+     "day40": 833.0255336986849,
+     "day70": 49.74551048154519,
+     "day7": 145.77946839726985,
+     "day12": 249.90766010960547
+    },
+    "n_stages_with_fluid": 5,
+    "budget": {
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "chargeability": 0.04967538688682335,
+       "surface_term": 0.0014902616066047006,
+       "surface_term_std": 2.5061279921003883e-05,
+       "determined": true
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.6057505788,
+       "chargeability": 0.015375653543831795,
+       "surface_term": 0.009313811033604381,
+       "surface_term_std": 0.051480238715915276,
+       "determined": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.5527083406,
+       "chargeability": 0.006052255720998772,
+       "surface_term": 0.003345132216440088,
+       "surface_term_std": 0.0013596480249199582,
+       "determined": true
+      },
+      {
+       "label": "day40",
+       "fluid_conductivity_s_m": 0.2556718062,
+       "chargeability": 0.005909859568699401,
+       "surface_term": 0.001510984470317729,
+       "surface_term_std": 0.00035179259276839765,
+       "determined": true
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.0390409475,
+       "chargeability": 0.02134447096217813,
+       "surface_term": 0.0008333083702496708,
+       "surface_term_std": 1.9444360251325494e-05,
+       "determined": true
+      }
+     ],
+     "chargeability_fold_change": 8.406,
+     "surface_term_fold_change": 4.014,
+     "surface_term_spread_pct": 60.1,
+     "excluded_from_fold_change": [
+      "day7"
+     ],
+     "explained_by_fluid": true,
+     "verdict": "mostly_fluid",
+     "interpretation": "Chargeability varies 8.4x across these points while the surface term varies only 4.0x, so most of the apparent change is the pore fluid getting fresher or saltier. Nothing about the surface need have changed, and a precipitation explanation is not required by this data.",
+     "limitations": [
+      "Left out of the fold-changes because their chargeability is not distinguishable from zero at 2 sigma: day7. They are still listed in the points.",
+      "The surface term uses the surface-conduction limit m ~ Sigma_s/(sigma_w r/3). Where the Dukhin number approaches 1 the relation saturates and m stops scaling as 1/sigma_w, so the correction under-removes the fluid.",
+      "A surviving trend identifies no mineral. Surface area, pore radius and surface chemistry all move this term, and solid-phase work is required to attribute it.",
+      "Only points carrying a measured fluid conductivity can appear here. A pre-amendment baseline usually has none, so the comparison typically starts after the amendment arrived."
+     ]
+    },
+    "fluid_only": {
+     "reference_label": "pre",
+     "surface_conductance_at_reference_s": 9.643547322931599e-09,
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "ionic_strength_mol_l": 0.00278268,
+       "observed_chargeability": 0.04967538688682335,
+       "observed_chargeability_std": 0.0008353759973667961,
+       "predicted_constant_surface": 0.049675387,
+       "predicted_scaled_surface": 0.049675387,
+       "prediction_std": 0.0008353759999999988,
+       "residual_sigma_constant": null,
+       "residual_sigma_scaled": null,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.6057505788,
+       "ionic_strength_mol_l": 0.06280653,
+       "observed_chargeability": 0.015375653543831795,
+       "observed_chargeability_std": 0.08498586797539395,
+       "predicted_constant_surface": 0.0025925981,
+       "predicted_scaled_surface": 0.012188386,
+       "prediction_std": 0.0020509304327956546,
+       "residual_sigma_constant": 0.15,
+       "residual_sigma_scaled": 0.037,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.5527083406,
+       "ionic_strength_mol_l": 0.05698274,
+       "observed_chargeability": 0.006052255720998772,
+       "observed_chargeability_std": 0.0024599737782932205,
+       "predicted_constant_surface": 0.0028406365,
+       "predicted_scaled_surface": 0.012716314,
+       "prediction_std": 0.0021520326783941966,
+       "residual_sigma_constant": 0.983,
+       "residual_sigma_scaled": -2.039,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day40",
+       "fluid_conductivity_s_m": 0.2556718062,
+       "ionic_strength_mol_l": 0.02531056,
+       "observed_chargeability": 0.005909859568699401,
+       "observed_chargeability_std": 0.0013759537979451941,
+       "predicted_constant_surface": 0.0061189255,
+       "predicted_scaled_surface": 0.018210569,
+       "prediction_std": 0.004349489827276614,
+       "residual_sigma_constant": -0.046,
+       "residual_sigma_scaled": -2.696,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.0390409475,
+       "ionic_strength_mol_l": 0.00364028,
+       "observed_chargeability": 0.02134447096217813,
+       "observed_chargeability_std": 0.0004980504187641833,
+       "predicted_constant_surface": 0.038651213,
+       "predicted_scaled_surface": 0.043944362,
+       "prediction_std": 0.01326645477529045,
+       "residual_sigma_constant": -1.304,
+       "residual_sigma_scaled": -1.702,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      }
+     ],
+     "verdict_constant_surface": "fluid_explains",
+     "verdict_scaled_surface": "surface_change_indicated",
+     "surface_salinity_exponent": null,
+     "surface_salinity_exponent_std": null,
+     "verdict_fitted_exponent": null,
+     "verdict": "depends_on_surface_scaling",
+     "interpretation": "The answer depends on how surface conductance scales with salinity: with Sigma_s constant the verdict is fluid_explains, with Sigma_s ~ sqrt(I) it is surface_change_indicated. These data cannot choose; a stage at the same salinity before and after, or a measured Sigma_s(I), would.",
+     "limitations": [
+      "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+      "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+      "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+     ]
+    },
+    "fit": {
+     "parameters": [
+      {
+       "name": "pore_radius_m",
+       "value": 5.189392974180663e-05,
+       "std": 4.842810110437981e-06,
+       "units": "m",
+       "identifiable": true
+      },
+      {
+       "name": "surface_diffusivity_m2_s",
+       "value": 1.2999999999999988e-09,
+       "std": null,
+       "units": "m^2/s",
+       "identifiable": false
+      },
+      {
+       "name": "surface_conductance_s",
+       "value": 1.7724771030303455e-08,
+       "std": 2.8550015452803327e-09,
+       "units": "S",
+       "identifiable": true
+      }
+     ],
+     "chi_square": 479.892271,
+     "reduced_chi_square": 79.982045,
+     "n_residuals": 8,
+     "n_parameters": 2,
+     "converged": true,
+     "degenerate_combinations": [
+      "surface_diffusivity_m2_s was held at its supplied value and not fitted; every other recovered value is conditional on it"
+     ],
+     "data_chi_square": 479.892271,
+     "constraint_chi_square": null,
+     "constraints": [],
+     "interpretation": "Fitted to 8 residuals from 5 timepoints (3 with a usable tau, 5 with a chargeability), chi2 = 479.89. 1 parameter direction(s) are not constrained by this data: the fit reproduces the observations but the individual values are one member of a family, not a recovered answer. Reduced chi2 is 80.0, far above 1, so the model does not reproduce these observations within their stated uncertainties at any calibration -- the fitted values are the least-bad point of a model that does not fit, and should not be read as recovered properties.",
+     "limitations": [
+      "5 point(s) were weighted by a single fit's standard error because no between-run scatter was supplied. That error describes one spectrum, not how repeatable the series is, and on these columns it runs 3 to 24 times too small -- so chi2 here is inflated by roughly its square. Supply reproducibility from characterization__series_reproducibility.",
+      "These are forward-model calibration constants, not chemistry. A good fit says the petrophysical model can reproduce the observations under some calibration; it does not establish that any mineral precipitated.",
+      "Residuals use each observation's own standard error only. Error in the digitized values, in the pore-volume mapping and in the NaCl-equivalent ionic strength is not propagated, so the intervals here are optimistic.",
+      "Per-stage fluid values are only as good as the rule that assigned them; state that rule when reporting."
+     ]
+    },
+    "exponent": {
+     "pre+day7": {
+      "fit": {
+       "exponent": 0.5756613500148244,
+       "physically_plausible": true,
+       "exponent_std": 1.8052887028163038,
+       "surface_conductance_at_first_stage_s": 9.643547478694901e-09,
+       "calibration_labels": [
+        "pre",
+        "day7"
+       ],
+       "chi_square": 0.0,
+       "n_residuals": 2,
+       "sigma_from_constant": 0.32,
+       "sigma_from_sqrt": 0.04,
+       "interpretation": "Sigma_s ~ I^0.58 +/- 1.81 over pre, day7. That is +0.3 sigma from a salinity-independent surface (b = 0) and +0.0 sigma from sqrt(I) (b = 0.5). Too uncertain to choose between the fixed readings.",
+       "limitations": [
+        "Assumes the surface itself did not change across the calibration stages. If a precipitate formed between them, b absorbs it and later predictions inherit the error.",
+        "With two calibration stages the fit is exactly determined: b's error comes from the two chargeability errors alone, and nothing checks the power-law form.",
+        "Ionic strength is usually the NaCl equivalent of a measured conductance."
+       ]
+      },
+      "fluid_only": {
+       "reference_label": "pre",
+       "surface_conductance_at_reference_s": 9.643547322931599e-09,
+       "points": [
+        {
+         "label": "pre",
+         "fluid_conductivity_s_m": 0.03,
+         "ionic_strength_mol_l": 0.00278268,
+         "observed_chargeability": 0.04967538688682335,
+         "observed_chargeability_std": 0.0008353759973667961,
+         "predicted_constant_surface": 0.049675387,
+         "predicted_scaled_surface": 0.049675387,
+         "prediction_std": 0.0008353759999999988,
+         "residual_sigma_constant": null,
+         "residual_sigma_scaled": null,
+         "predicted_fitted_exponent": 0.049675387,
+         "predicted_fitted_exponent_std": 0.0008353759999999988,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day7",
+         "fluid_conductivity_s_m": 0.6057505788,
+         "ionic_strength_mol_l": 0.06280653,
+         "observed_chargeability": 0.015375653543831795,
+         "observed_chargeability_std": 0.08498586797539395,
+         "predicted_constant_surface": 0.0025925981,
+         "predicted_scaled_surface": 0.012188386,
+         "prediction_std": 0.0020509304327956546,
+         "residual_sigma_constant": 0.15,
+         "residual_sigma_scaled": 0.037,
+         "predicted_fitted_exponent": 0.015375653,
+         "predicted_fitted_exponent_std": 0.4011711046159019,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day12",
+         "fluid_conductivity_s_m": 0.5527083406,
+         "ionic_strength_mol_l": 0.05698274,
+         "observed_chargeability": 0.006052255720998772,
+         "observed_chargeability_std": 0.0024599737782932205,
+         "predicted_constant_surface": 0.0028406365,
+         "predicted_scaled_surface": 0.012716314,
+         "prediction_std": 0.0021520326783941966,
+         "residual_sigma_constant": 0.983,
+         "residual_sigma_scaled": -2.039,
+         "predicted_fitted_exponent": 0.015923581,
+         "predicted_fitted_exponent_std": 0.3897547781518329,
+         "residual_sigma_fitted": -0.025,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day40",
+         "fluid_conductivity_s_m": 0.2556718062,
+         "ionic_strength_mol_l": 0.02531056,
+         "observed_chargeability": 0.005909859568699401,
+         "observed_chargeability_std": 0.0013759537979451941,
+         "predicted_constant_surface": 0.0061189255,
+         "predicted_scaled_surface": 0.018210569,
+         "prediction_std": 0.004349489827276614,
+         "residual_sigma_constant": -0.046,
+         "residual_sigma_scaled": -2.696,
+         "predicted_fitted_exponent": 0.021444513,
+         "predicted_fitted_exponent_std": 0.2651272446854576,
+         "residual_sigma_fitted": -0.059,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day70",
+         "fluid_conductivity_s_m": 0.0390409475,
+         "ionic_strength_mol_l": 0.00364028,
+         "observed_chargeability": 0.02134447096217813,
+         "observed_chargeability_std": 0.0004980504187641833,
+         "predicted_constant_surface": 0.038651213,
+         "predicted_scaled_surface": 0.043944362,
+         "prediction_std": 0.01326645477529045,
+         "residual_sigma_constant": -1.304,
+         "residual_sigma_scaled": -1.702,
+         "predicted_fitted_exponent": 0.044803127,
+         "predicted_fitted_exponent_std": 0.02227200313440218,
+         "residual_sigma_fitted": -1.053,
+         "used_for_exponent_fit": false
+        }
+       ],
+       "verdict_constant_surface": "fluid_explains",
+       "verdict_scaled_surface": "surface_change_indicated",
+       "surface_salinity_exponent": 0.5756613500148244,
+       "surface_salinity_exponent_std": 1.8052887028163038,
+       "verdict_fitted_exponent": "fluid_explains",
+       "verdict": "fluid_explains",
+       "interpretation": "With Sigma_s ~ I^0.58 (+/- 1.81), fitted where the surface is assumed unchanged, the fluid alone reproduces all 3 tested stage(s) within 2 sigma. No change in the solid is required.",
+       "limitations": [
+        "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+        "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+        "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+       ]
+      }
+     },
+     "pre+day7+day12": {
+      "fit": {
+       "exponent": 0.25211356649473166,
+       "physically_plausible": true,
+       "exponent_std": 0.13548845131736195,
+       "surface_conductance_at_first_stage_s": 9.64354665483829e-09,
+       "calibration_labels": [
+        "pre",
+        "day7",
+        "day12"
+       ],
+       "chi_square": 0.013055,
+       "n_residuals": 3,
+       "sigma_from_constant": 1.86,
+       "sigma_from_sqrt": -1.83,
+       "interpretation": "Sigma_s ~ I^0.25 +/- 0.14 over pre, day7, day12. That is +1.9 sigma from a salinity-independent surface (b = 0) and -1.8 sigma from sqrt(I) (b = 0.5). Too uncertain to choose between the fixed readings.",
+       "limitations": [
+        "Assumes the surface itself did not change across the calibration stages. If a precipitate formed between them, b absorbs it and later predictions inherit the error.",
+        "With two calibration stages the fit is exactly determined: b's error comes from the two chargeability errors alone, and nothing checks the power-law form.",
+        "Ionic strength is usually the NaCl equivalent of a measured conductance."
+       ]
+      },
+      "fluid_only": {
+       "reference_label": "pre",
+       "surface_conductance_at_reference_s": 9.643547322931599e-09,
+       "points": [
+        {
+         "label": "pre",
+         "fluid_conductivity_s_m": 0.03,
+         "ionic_strength_mol_l": 0.00278268,
+         "observed_chargeability": 0.04967538688682335,
+         "observed_chargeability_std": 0.0008353759973667961,
+         "predicted_constant_surface": 0.049675387,
+         "predicted_scaled_surface": 0.049675387,
+         "prediction_std": 0.0008353759999999988,
+         "residual_sigma_constant": null,
+         "residual_sigma_scaled": null,
+         "predicted_fitted_exponent": 0.049675387,
+         "predicted_fitted_exponent_std": 0.0008353759999999988,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day7",
+         "fluid_conductivity_s_m": 0.6057505788,
+         "ionic_strength_mol_l": 0.06280653,
+         "observed_chargeability": 0.015375653543831795,
+         "observed_chargeability_std": 0.08498586797539395,
+         "predicted_constant_surface": 0.0025925981,
+         "predicted_scaled_surface": 0.012188386,
+         "prediction_std": 0.0020509304327956546,
+         "residual_sigma_constant": 0.15,
+         "residual_sigma_scaled": 0.037,
+         "predicted_fitted_exponent": 0.0056692258,
+         "predicted_fitted_exponent_std": 0.0028301664090645347,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day12",
+         "fluid_conductivity_s_m": 0.5527083406,
+         "ionic_strength_mol_l": 0.05698274,
+         "observed_chargeability": 0.006052255720998772,
+         "observed_chargeability_std": 0.0024599737782932205,
+         "predicted_constant_surface": 0.0028406365,
+         "predicted_scaled_surface": 0.012716314,
+         "prediction_std": 0.0021520326783941966,
+         "residual_sigma_constant": 0.983,
+         "residual_sigma_scaled": -2.039,
+         "predicted_fitted_exponent": 0.0060601223,
+         "predicted_fitted_exponent_std": 0.0029548037712547673,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day40",
+         "fluid_conductivity_s_m": 0.2556718062,
+         "ionic_strength_mol_l": 0.02531056,
+         "observed_chargeability": 0.005909859568699401,
+         "observed_chargeability_std": 0.0013759537979451941,
+         "predicted_constant_surface": 0.0061189255,
+         "predicted_scaled_surface": 0.018210569,
+         "prediction_std": 0.004349489827276614,
+         "residual_sigma_constant": -0.046,
+         "residual_sigma_scaled": -2.696,
+         "predicted_fitted_exponent": 0.010623532,
+         "predicted_fitted_exponent_std": 0.004992731023542541,
+         "residual_sigma_fitted": -0.91,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day70",
+         "fluid_conductivity_s_m": 0.0390409475,
+         "ionic_strength_mol_l": 0.00364028,
+         "observed_chargeability": 0.02134447096217813,
+         "observed_chargeability_std": 0.0004980504187641833,
+         "predicted_constant_surface": 0.038651213,
+         "predicted_scaled_surface": 0.043944362,
+         "prediction_std": 0.01326645477529045,
+         "residual_sigma_constant": -1.304,
+         "residual_sigma_scaled": -1.702,
+         "predicted_fitted_exponent": 0.041239188,
+         "predicted_fitted_exponent_std": 0.010718527584197479,
+         "residual_sigma_fitted": -1.854,
+         "used_for_exponent_fit": false
+        }
+       ],
+       "verdict_constant_surface": "fluid_explains",
+       "verdict_scaled_surface": "surface_change_indicated",
+       "surface_salinity_exponent": 0.25211356649473166,
+       "surface_salinity_exponent_std": 0.13548845131736195,
+       "verdict_fitted_exponent": "fluid_explains",
+       "verdict": "fluid_explains",
+       "interpretation": "With Sigma_s ~ I^0.25 (+/- 0.14), fitted where the surface is assumed unchanged, the fluid alone reproduces all 2 tested stage(s) within 2 sigma. No change in the solid is required.",
+       "limitations": [
+        "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+        "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+        "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+       ]
+      }
+     }
+    },
+    "robustness_27": {
+     "budget": {
+      "surface_change_survives": 9,
+      "mostly_fluid": 18
+     },
+     "fluid_only": {
+      "fluid_explains": 9,
+      "depends_on_surface_scaling": 9,
+      "surface_change_indicated": 9
+     },
+     "fluid_only_fitted_b": {
+      "fluid_explains": 18,
+      "surface_change_indicated": 9
+     },
+     "fitted_b_min_max": [
+      0.53,
+      0.626
+     ],
+     "fluid_only_pooled_b": {
+      "fluid_explains": 18,
+      "surface_change_indicated": 9
+     }
+    },
+    "fluid_only_pooled_b": {
+     "reference_label": "pre",
+     "surface_conductance_at_reference_s": 9.643547322931599e-09,
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "ionic_strength_mol_l": 0.00278268,
+       "observed_chargeability": 0.04967538688682335,
+       "observed_chargeability_std": 0.0008353759973667961,
+       "predicted_constant_surface": 0.049675387,
+       "predicted_scaled_surface": 0.049675387,
+       "prediction_std": 0.0008353759999999988,
+       "residual_sigma_constant": null,
+       "residual_sigma_scaled": null,
+       "predicted_fitted_exponent": 0.049675387,
+       "predicted_fitted_exponent_std": 0.0008353759999999988,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.6057505788,
+       "ionic_strength_mol_l": 0.06280653,
+       "observed_chargeability": 0.015375653543831795,
+       "observed_chargeability_std": 0.08498586797539395,
+       "predicted_constant_surface": 0.0025925981,
+       "predicted_scaled_surface": 0.012188386,
+       "prediction_std": 0.0020509304327956546,
+       "residual_sigma_constant": 0.15,
+       "residual_sigma_scaled": 0.037,
+       "predicted_fitted_exponent": 0.004010701,
+       "predicted_fitted_exponent_std": 0.00200818893808533,
+       "residual_sigma_fitted": 0.134,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.5527083406,
+       "ionic_strength_mol_l": 0.05698274,
+       "observed_chargeability": 0.006052255720998772,
+       "observed_chargeability_std": 0.0024599737782932205,
+       "predicted_constant_surface": 0.0028406365,
+       "predicted_scaled_surface": 0.012716314,
+       "prediction_std": 0.0021520326783941966,
+       "residual_sigma_constant": 0.983,
+       "residual_sigma_scaled": -2.039,
+       "predicted_fitted_exponent": 0.0043343853,
+       "predicted_fitted_exponent_std": 0.0021267994544254022,
+       "residual_sigma_fitted": 0.528,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day40",
+       "fluid_conductivity_s_m": 0.2556718062,
+       "ionic_strength_mol_l": 0.02531056,
+       "observed_chargeability": 0.005909859568699401,
+       "observed_chargeability_std": 0.0013759537979451941,
+       "predicted_constant_surface": 0.0061189255,
+       "predicted_scaled_surface": 0.018210569,
+       "prediction_std": 0.004349489827276614,
+       "residual_sigma_constant": -0.046,
+       "residual_sigma_scaled": -2.696,
+       "predicted_fitted_exponent": 0.0083240155,
+       "predicted_fitted_exponent_std": 0.004215290329170747,
+       "residual_sigma_fitted": -0.544,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.0390409475,
+       "ionic_strength_mol_l": 0.00364028,
+       "observed_chargeability": 0.02134447096217813,
+       "observed_chargeability_std": 0.0004980504187641833,
+       "predicted_constant_surface": 0.038651213,
+       "predicted_scaled_surface": 0.043944362,
+       "prediction_std": 0.01326645477529045,
+       "residual_sigma_constant": -1.304,
+       "residual_sigma_scaled": -1.702,
+       "predicted_fitted_exponent": 0.040073554,
+       "predicted_fitted_exponent_std": 0.011913327091390185,
+       "residual_sigma_fitted": -1.571,
+       "used_for_exponent_fit": false
+      }
+     ],
+     "verdict_constant_surface": "fluid_explains",
+     "verdict_scaled_surface": "surface_change_indicated",
+     "surface_salinity_exponent": 0.1404880714291725,
+     "surface_salinity_exponent_std": 0.12873376028893965,
+     "verdict_fitted_exponent": "fluid_explains",
+     "verdict": "fluid_explains",
+     "interpretation": "With Sigma_s ~ I^0.14 (+/- 0.13), fitted where the surface is assumed unchanged, the fluid alone reproduces all 4 tested stage(s) within 2 sigma. No change in the solid is required.",
+     "limitations": [
+      "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+      "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+      "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+     ]
+    }
+   },
+   "bulk": {
+    "derivation": {
+     "reference_label": "pre",
+     "apparent_formation_factor": 9.090909090909092,
+     "apparent_formation_factor_std": 3.0303030303030303,
+     "surface_conductivity_us_cm": 0.0,
+     "stages": [
+      {
+       "label": "pre",
+       "sigma_bulk_us_cm": 33.0,
+       "fluid_conductivity_us_cm": 300.0,
+       "fluid_conductivity_std_us_cm": 100.0,
+       "fluid_conductivity_s_m": 0.030000000000000002,
+       "ionic_strength_mol_l": 0.00278268
+      },
+      {
+       "label": "day7",
+       "sigma_bulk_us_cm": 725.0,
+       "fluid_conductivity_us_cm": 6590.909090909092,
+       "fluid_conductivity_std_us_cm": 2196.969696969697,
+       "fluid_conductivity_s_m": 0.6590909090909092,
+       "ionic_strength_mol_l": 0.06870754
+      },
+      {
+       "label": "day12",
+       "sigma_bulk_us_cm": 700.0,
+       "fluid_conductivity_us_cm": 6363.636363636364,
+       "fluid_conductivity_std_us_cm": 2121.212121212121,
+       "fluid_conductivity_s_m": 0.6363636363636365,
+       "ionic_strength_mol_l": 0.0661879
+      },
+      {
+       "label": "day40",
+       "sigma_bulk_us_cm": 495.0,
+       "fluid_conductivity_us_cm": 4500.0,
+       "fluid_conductivity_std_us_cm": 1500.0,
+       "fluid_conductivity_s_m": 0.45,
+       "ionic_strength_mol_l": 0.04583951
+      },
+      {
+       "label": "day70",
+       "sigma_bulk_us_cm": 110.0,
+       "fluid_conductivity_us_cm": 1000.0000000000001,
+       "fluid_conductivity_std_us_cm": 333.33333333333337,
+       "fluid_conductivity_s_m": 0.10000000000000002,
+       "ionic_strength_mol_l": 0.00955369
+      }
+     ],
+     "checks": [
+      {
+       "label": "day40",
+       "derived_us_cm": 4500.0,
+       "derived_std_us_cm": 1500.0,
+       "independent_us_cm": 2556.718061674009,
+       "independent_std_us_cm": 833.0255336986849,
+       "ratio": 1.7600689209562783,
+       "residual_sigma": 1.133,
+       "consistent": true
+      },
+      {
+       "label": "day70",
+       "derived_us_cm": 1000.0000000000001,
+       "derived_std_us_cm": 333.33333333333337,
+       "independent_us_cm": 390.4094749765288,
+       "independent_std_us_cm": 49.74551048154519,
+       "ratio": 2.561413244543103,
+       "residual_sigma": 1.809,
+       "consistent": true
+      }
+     ],
+     "lab_formation_factor": 3.75,
+     "lab_formation_factor_conflict_sigma": 1.76,
+     "interpretation": "Apparent formation factor 9.09 +/- 3.03, fixed by pre (300 uS/cm water at sigma' 33). Every independent fluid check agrees within 2 sigma: the bulk changes are explained by the pore fluid with F and the surface term unchanged.",
+     "limitations": [
+      "Assumes F and the surface term stay as at the reference stage. Precipitation that reduces porosity raises F; coatings change surface conduction. The checks test this only where an independent fluid measurement exists.",
+      "Derived sigma_w uses sigma' itself, so it is not independent of the SIP data; m x sigma_w from it is the normalized chargeability, m x sigma' scaled by F.",
+      "Ionic strength is the NaCl equivalent of the derived conductance."
+     ]
+    },
+    "n_stages_with_fluid": 5,
+    "budget": {
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "chargeability": 0.04967538688682335,
+       "surface_term": 0.0014902616066047006,
+       "surface_term_std": 2.5061279921003883e-05,
+       "determined": true
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.6590909091,
+       "chargeability": 0.015375653543831795,
+       "surface_term": 0.010133953472210735,
+       "surface_term_std": 0.05601341298455498,
+       "determined": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.6363636364,
+       "chargeability": 0.006052255720998772,
+       "surface_term": 0.0038514354590374828,
+       "surface_term_std": 0.0015654378590033212,
+       "determined": true
+      },
+      {
+       "label": "day40",
+       "fluid_conductivity_s_m": 0.45,
+       "chargeability": 0.005909859568699401,
+       "surface_term": 0.0026594368059147306,
+       "surface_term_std": 0.0006191792090753374,
+       "determined": true
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.1,
+       "chargeability": 0.02134447096217813,
+       "surface_term": 0.002134447096217813,
+       "surface_term_std": 4.980504187641833e-05,
+       "determined": true
+      }
+     ],
+     "chargeability_fold_change": 8.406,
+     "surface_term_fold_change": 2.584,
+     "surface_term_spread_pct": 44.2,
+     "excluded_from_fold_change": [
+      "day7"
+     ],
+     "explained_by_fluid": true,
+     "verdict": "mostly_fluid",
+     "interpretation": "Chargeability varies 8.4x across these points while the surface term varies only 2.6x, so most of the apparent change is the pore fluid getting fresher or saltier. Nothing about the surface need have changed, and a precipitation explanation is not required by this data.",
+     "limitations": [
+      "Left out of the fold-changes because their chargeability is not distinguishable from zero at 2 sigma: day7. They are still listed in the points.",
+      "The surface term uses the surface-conduction limit m ~ Sigma_s/(sigma_w r/3). Where the Dukhin number approaches 1 the relation saturates and m stops scaling as 1/sigma_w, so the correction under-removes the fluid.",
+      "A surviving trend identifies no mineral. Surface area, pore radius and surface chemistry all move this term, and solid-phase work is required to attribute it.",
+      "Only points carrying a measured fluid conductivity can appear here. A pre-amendment baseline usually has none, so the comparison typically starts after the amendment arrived."
+     ]
+    },
+    "fluid_only": {
+     "reference_label": "pre",
+     "surface_conductance_at_reference_s": 9.643547322931599e-09,
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "ionic_strength_mol_l": 0.00278268,
+       "observed_chargeability": 0.04967538688682335,
+       "observed_chargeability_std": 0.0008353759973667961,
+       "predicted_constant_surface": 0.049675387,
+       "predicted_scaled_surface": 0.049675387,
+       "prediction_std": 0.0008353759999999988,
+       "residual_sigma_constant": null,
+       "residual_sigma_scaled": null,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.6590909091,
+       "ionic_strength_mol_l": 0.06870754,
+       "observed_chargeability": 0.015375653543831795,
+       "observed_chargeability_std": 0.08498586797539395,
+       "predicted_constant_surface": 0.002383322,
+       "predicted_scaled_surface": 0.011722409,
+       "prediction_std": 0.002859083851340758,
+       "residual_sigma_constant": 0.153,
+       "residual_sigma_scaled": 0.043,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.6363636364,
+       "ionic_strength_mol_l": 0.0661879,
+       "observed_chargeability": 0.006052255720998772,
+       "observed_chargeability_std": 0.0024599737782932205,
+       "predicted_constant_surface": 0.0024682124,
+       "predicted_scaled_surface": 0.011913862,
+       "prediction_std": 0.002905149568912806,
+       "residual_sigma_constant": 0.941,
+       "residual_sigma_scaled": -1.54,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day40",
+       "fluid_conductivity_s_m": 0.45,
+       "ionic_strength_mol_l": 0.04583951,
+       "observed_chargeability": 0.005909859568699401,
+       "observed_chargeability_std": 0.0013759537979451941,
+       "predicted_constant_surface": 0.0034865301,
+       "predicted_scaled_surface": 0.013988948,
+       "prediction_std": 0.003403140303962539,
+       "residual_sigma_constant": 0.66,
+       "residual_sigma_scaled": -2.201,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.1,
+       "ionic_strength_mol_l": 0.00955369,
+       "observed_chargeability": 0.02134447096217813,
+       "observed_chargeability_std": 0.0004980504187641833,
+       "predicted_constant_surface": 0.01548438,
+       "predicted_scaled_surface": 0.028286727,
+       "prediction_std": 0.007636700006570344,
+       "residual_sigma_constant": 0.766,
+       "residual_sigma_scaled": -0.907,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      }
+     ],
+     "verdict_constant_surface": "fluid_explains",
+     "verdict_scaled_surface": "surface_change_indicated",
+     "surface_salinity_exponent": null,
+     "surface_salinity_exponent_std": null,
+     "verdict_fitted_exponent": null,
+     "verdict": "depends_on_surface_scaling",
+     "interpretation": "The answer depends on how surface conductance scales with salinity: with Sigma_s constant the verdict is fluid_explains, with Sigma_s ~ sqrt(I) it is surface_change_indicated. These data cannot choose; a stage at the same salinity before and after, or a measured Sigma_s(I), would.",
+     "limitations": [
+      "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+      "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+      "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+     ]
+    },
+    "fit": {
+     "parameters": [
+      {
+       "name": "pore_radius_m",
+       "value": 5.189869778996392e-05,
+       "std": 2.676629884830811e-06,
+       "units": "m",
+       "identifiable": true
+      },
+      {
+       "name": "surface_diffusivity_m2_s",
+       "value": 1.2999999999999988e-09,
+       "std": null,
+       "units": "m^2/s",
+       "identifiable": false
+      },
+      {
+       "name": "surface_conductance_s",
+       "value": 2.726603786667938e-08,
+       "std": 2.3960122244695164e-09,
+       "units": "S",
+       "identifiable": true
+      }
+     ],
+     "chi_square": 146.568232,
+     "reduced_chi_square": 24.428039,
+     "n_residuals": 8,
+     "n_parameters": 2,
+     "converged": true,
+     "degenerate_combinations": [
+      "surface_diffusivity_m2_s was held at its supplied value and not fitted; every other recovered value is conditional on it"
+     ],
+     "data_chi_square": 146.568232,
+     "constraint_chi_square": null,
+     "constraints": [],
+     "interpretation": "Fitted to 8 residuals from 5 timepoints (3 with a usable tau, 5 with a chargeability), chi2 = 146.57. 1 parameter direction(s) are not constrained by this data: the fit reproduces the observations but the individual values are one member of a family, not a recovered answer. Reduced chi2 is 24.4, far above 1, so the model does not reproduce these observations within their stated uncertainties at any calibration -- the fitted values are the least-bad point of a model that does not fit, and should not be read as recovered properties.",
+     "limitations": [
+      "5 point(s) were weighted by a single fit's standard error because no between-run scatter was supplied. That error describes one spectrum, not how repeatable the series is, and on these columns it runs 3 to 24 times too small -- so chi2 here is inflated by roughly its square. Supply reproducibility from characterization__series_reproducibility.",
+      "These are forward-model calibration constants, not chemistry. A good fit says the petrophysical model can reproduce the observations under some calibration; it does not establish that any mineral precipitated.",
+      "Residuals use each observation's own standard error only. Error in the digitized values, in the pore-volume mapping and in the NaCl-equivalent ionic strength is not propagated, so the intervals here are optimistic.",
+      "Per-stage fluid values are only as good as the rule that assigned them; state that rule when reporting."
+     ]
+    },
+    "exponent": {
+     "pre+day7": {
+      "fit": {
+       "exponent": 0.5858591993961662,
+       "physically_plausible": true,
+       "exponent_std": 1.7531690583351411,
+       "surface_conductance_at_first_stage_s": 9.643547501019763e-09,
+       "calibration_labels": [
+        "pre",
+        "day7"
+       ],
+       "chi_square": 0.0,
+       "n_residuals": 2,
+       "sigma_from_constant": 0.33,
+       "sigma_from_sqrt": 0.05,
+       "interpretation": "Sigma_s ~ I^0.59 +/- 1.75 over pre, day7. That is +0.3 sigma from a salinity-independent surface (b = 0) and +0.0 sigma from sqrt(I) (b = 0.5). Too uncertain to choose between the fixed readings.",
+       "limitations": [
+        "Assumes the surface itself did not change across the calibration stages. If a precipitate formed between them, b absorbs it and later predictions inherit the error.",
+        "With two calibration stages the fit is exactly determined: b's error comes from the two chargeability errors alone, and nothing checks the power-law form.",
+        "Ionic strength is usually the NaCl equivalent of a measured conductance."
+       ]
+      },
+      "fluid_only": {
+       "reference_label": "pre",
+       "surface_conductance_at_reference_s": 9.643547322931599e-09,
+       "points": [
+        {
+         "label": "pre",
+         "fluid_conductivity_s_m": 0.03,
+         "ionic_strength_mol_l": 0.00278268,
+         "observed_chargeability": 0.04967538688682335,
+         "observed_chargeability_std": 0.0008353759973667961,
+         "predicted_constant_surface": 0.049675387,
+         "predicted_scaled_surface": 0.049675387,
+         "prediction_std": 0.0008353759999999988,
+         "residual_sigma_constant": null,
+         "residual_sigma_scaled": null,
+         "predicted_fitted_exponent": 0.049675387,
+         "predicted_fitted_exponent_std": 0.0008353759999999988,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day7",
+         "fluid_conductivity_s_m": 0.6590909091,
+         "ionic_strength_mol_l": 0.06870754,
+         "observed_chargeability": 0.015375653543831795,
+         "observed_chargeability_std": 0.08498586797539395,
+         "predicted_constant_surface": 0.002383322,
+         "predicted_scaled_surface": 0.011722409,
+         "prediction_std": 0.002859083851340758,
+         "residual_sigma_constant": 0.153,
+         "residual_sigma_scaled": 0.043,
+         "predicted_fitted_exponent": 0.015375653,
+         "predicted_fitted_exponent_std": 0.4007847702815343,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day12",
+         "fluid_conductivity_s_m": 0.6363636364,
+         "ionic_strength_mol_l": 0.0661879,
+         "observed_chargeability": 0.006052255720998772,
+         "observed_chargeability_std": 0.0024599737782932205,
+         "predicted_constant_surface": 0.0024682124,
+         "predicted_scaled_surface": 0.011913862,
+         "prediction_std": 0.002905149568912806,
+         "residual_sigma_constant": 0.941,
+         "residual_sigma_scaled": -1.54,
+         "predicted_fitted_exponent": 0.015576552,
+         "predicted_fitted_exponent_std": 0.3966159702296059,
+         "residual_sigma_fitted": -0.024,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day40",
+         "fluid_conductivity_s_m": 0.45,
+         "ionic_strength_mol_l": 0.04583951,
+         "observed_chargeability": 0.005909859568699401,
+         "observed_chargeability_std": 0.0013759537979451941,
+         "predicted_constant_surface": 0.0034865301,
+         "predicted_scaled_surface": 0.013988948,
+         "prediction_std": 0.003403140303962539,
+         "residual_sigma_constant": 0.66,
+         "residual_sigma_scaled": -2.201,
+         "predicted_fitted_exponent": 0.017720243,
+         "predicted_fitted_exponent_std": 0.3491771065675875,
+         "residual_sigma_fitted": -0.034,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day70",
+         "fluid_conductivity_s_m": 0.1,
+         "ionic_strength_mol_l": 0.00955369,
+         "observed_chargeability": 0.02134447096217813,
+         "observed_chargeability_std": 0.0004980504187641833,
+         "predicted_constant_surface": 0.01548438,
+         "predicted_scaled_surface": 0.028286727,
+         "prediction_std": 0.007636700006570344,
+         "residual_sigma_constant": 0.766,
+         "residual_sigma_scaled": -0.907,
+         "predicted_fitted_exponent": 0.031339858,
+         "predicted_fitted_exponent_std": 0.10673802091532317,
+         "residual_sigma_fitted": -0.094,
+         "used_for_exponent_fit": false
+        }
+       ],
+       "verdict_constant_surface": "fluid_explains",
+       "verdict_scaled_surface": "surface_change_indicated",
+       "surface_salinity_exponent": 0.5858591993961662,
+       "surface_salinity_exponent_std": 1.7531690583351411,
+       "verdict_fitted_exponent": "fluid_explains",
+       "verdict": "fluid_explains",
+       "interpretation": "With Sigma_s ~ I^0.59 (+/- 1.75), fitted where the surface is assumed unchanged, the fluid alone reproduces all 3 tested stage(s) within 2 sigma. No change in the solid is required.",
+       "limitations": [
+        "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+        "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+        "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+       ]
+      }
+     },
+     "pre+day7+day12": {
+      "fit": {
+       "exponent": 0.28467169252417873,
+       "physically_plausible": true,
+       "exponent_std": 0.12903522158215067,
+       "surface_conductance_at_first_stage_s": 9.64354708263278e-09,
+       "calibration_labels": [
+        "pre",
+        "day7",
+        "day12"
+       ],
+       "chi_square": 0.012403,
+       "n_residuals": 3,
+       "sigma_from_constant": 2.21,
+       "sigma_from_sqrt": -1.67,
+       "interpretation": "Sigma_s ~ I^0.28 +/- 0.13 over pre, day7, day12. That is +2.2 sigma from a salinity-independent surface (b = 0) and -1.7 sigma from sqrt(I) (b = 0.5). Consistent with sqrt(I).",
+       "limitations": [
+        "Assumes the surface itself did not change across the calibration stages. If a precipitate formed between them, b absorbs it and later predictions inherit the error.",
+        "With two calibration stages the fit is exactly determined: b's error comes from the two chargeability errors alone, and nothing checks the power-law form.",
+        "Ionic strength is usually the NaCl equivalent of a measured conductance."
+       ]
+      },
+      "fluid_only": {
+       "reference_label": "pre",
+       "surface_conductance_at_reference_s": 9.643547322931599e-09,
+       "points": [
+        {
+         "label": "pre",
+         "fluid_conductivity_s_m": 0.03,
+         "ionic_strength_mol_l": 0.00278268,
+         "observed_chargeability": 0.04967538688682335,
+         "observed_chargeability_std": 0.0008353759973667961,
+         "predicted_constant_surface": 0.049675387,
+         "predicted_scaled_surface": 0.049675387,
+         "prediction_std": 0.0008353759999999988,
+         "residual_sigma_constant": null,
+         "residual_sigma_scaled": null,
+         "predicted_fitted_exponent": 0.049675387,
+         "predicted_fitted_exponent_std": 0.0008353759999999988,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day7",
+         "fluid_conductivity_s_m": 0.6590909091,
+         "ionic_strength_mol_l": 0.06870754,
+         "observed_chargeability": 0.015375653543831795,
+         "observed_chargeability_std": 0.08498586797539395,
+         "predicted_constant_surface": 0.002383322,
+         "predicted_scaled_surface": 0.011722409,
+         "prediction_std": 0.002859083851340758,
+         "residual_sigma_constant": 0.153,
+         "residual_sigma_scaled": 0.043,
+         "predicted_fitted_exponent": 0.0059146178,
+         "predicted_fitted_exponent_std": 0.0032555035795657434,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day12",
+         "fluid_conductivity_s_m": 0.6363636364,
+         "ionic_strength_mol_l": 0.0661879,
+         "observed_chargeability": 0.006052255720998772,
+         "observed_chargeability_std": 0.0024599737782932205,
+         "predicted_constant_surface": 0.0024682124,
+         "predicted_scaled_surface": 0.011913862,
+         "prediction_std": 0.002905149568912806,
+         "residual_sigma_constant": 0.941,
+         "residual_sigma_scaled": -1.54,
+         "predicted_fitted_exponent": 0.0060600833,
+         "predicted_fitted_exponent_std": 0.0033109264232036935,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day40",
+         "fluid_conductivity_s_m": 0.45,
+         "ionic_strength_mol_l": 0.04583951,
+         "observed_chargeability": 0.005909859568699401,
+         "observed_chargeability_std": 0.0013759537979451941,
+         "predicted_constant_surface": 0.0034865301,
+         "predicted_scaled_surface": 0.013988948,
+         "prediction_std": 0.003403140303962539,
+         "residual_sigma_constant": 0.66,
+         "residual_sigma_scaled": -2.201,
+         "predicted_fitted_exponent": 0.0077050244,
+         "predicted_fitted_exponent_std": 0.003912919033692277,
+         "residual_sigma_fitted": -0.433,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day70",
+         "fluid_conductivity_s_m": 0.1,
+         "ionic_strength_mol_l": 0.00955369,
+         "observed_chargeability": 0.02134447096217813,
+         "observed_chargeability_std": 0.0004980504187641833,
+         "predicted_constant_surface": 0.01548438,
+         "predicted_scaled_surface": 0.028286727,
+         "prediction_std": 0.007636700006570344,
+         "residual_sigma_constant": 0.766,
+         "residual_sigma_scaled": -0.907,
+         "predicted_fitted_exponent": 0.021844449,
+         "predicted_fitted_exponent_std": 0.008296851433559044,
+         "residual_sigma_fitted": -0.06,
+         "used_for_exponent_fit": false
+        }
+       ],
+       "verdict_constant_surface": "fluid_explains",
+       "verdict_scaled_surface": "surface_change_indicated",
+       "surface_salinity_exponent": 0.28467169252417873,
+       "surface_salinity_exponent_std": 0.12903522158215067,
+       "verdict_fitted_exponent": "fluid_explains",
+       "verdict": "fluid_explains",
+       "interpretation": "With Sigma_s ~ I^0.28 (+/- 0.13), fitted where the surface is assumed unchanged, the fluid alone reproduces all 2 tested stage(s) within 2 sigma. No change in the solid is required.",
+       "limitations": [
+        "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+        "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+        "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+       ]
+      }
+     }
+    },
+    "fluid_only_pooled_b": {
+     "reference_label": "pre",
+     "surface_conductance_at_reference_s": 9.643547322931599e-09,
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "ionic_strength_mol_l": 0.00278268,
+       "observed_chargeability": 0.04967538688682335,
+       "observed_chargeability_std": 0.0008353759973667961,
+       "predicted_constant_surface": 0.049675387,
+       "predicted_scaled_surface": 0.049675387,
+       "prediction_std": 0.0008353759999999988,
+       "residual_sigma_constant": null,
+       "residual_sigma_scaled": null,
+       "predicted_fitted_exponent": 0.049675387,
+       "predicted_fitted_exponent_std": 0.0008353759999999988,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.6590909091,
+       "ionic_strength_mol_l": 0.06870754,
+       "observed_chargeability": 0.015375653543831795,
+       "observed_chargeability_std": 0.08498586797539395,
+       "predicted_constant_surface": 0.002383322,
+       "predicted_scaled_surface": 0.011722409,
+       "prediction_std": 0.002859083851340758,
+       "residual_sigma_constant": 0.153,
+       "residual_sigma_scaled": 0.043,
+       "predicted_fitted_exponent": 0.0037340388,
+       "predicted_fitted_exponent_std": 0.002243441177915225,
+       "residual_sigma_fitted": 0.137,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.6363636364,
+       "ionic_strength_mol_l": 0.0661879,
+       "observed_chargeability": 0.006052255720998772,
+       "observed_chargeability_std": 0.0024599737782932205,
+       "predicted_constant_surface": 0.0024682124,
+       "predicted_scaled_surface": 0.011913862,
+       "prediction_std": 0.002905149568912806,
+       "residual_sigma_constant": 0.941,
+       "residual_sigma_scaled": -1.54,
+       "predicted_fitted_exponent": 0.0038466787,
+       "predicted_fitted_exponent_std": 0.0022968019059773017,
+       "residual_sigma_fitted": 0.655,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day40",
+       "fluid_conductivity_s_m": 0.45,
+       "ionic_strength_mol_l": 0.04583951,
+       "observed_chargeability": 0.005909859568699401,
+       "observed_chargeability_std": 0.0013759537979451941,
+       "predicted_constant_surface": 0.0034865301,
+       "predicted_scaled_surface": 0.013988948,
+       "prediction_std": 0.003403140303962539,
+       "residual_sigma_constant": 0.66,
+       "residual_sigma_scaled": -2.201,
+       "predicted_fitted_exponent": 0.00515874,
+       "predicted_fitted_exponent_std": 0.002899402630559342,
+       "residual_sigma_fitted": 0.234,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.1,
+       "ionic_strength_mol_l": 0.00955369,
+       "observed_chargeability": 0.02134447096217813,
+       "observed_chargeability_std": 0.0004980504187641833,
+       "predicted_constant_surface": 0.01548438,
+       "predicted_scaled_surface": 0.028286727,
+       "prediction_std": 0.007636700006570344,
+       "residual_sigma_constant": 0.766,
+       "residual_sigma_scaled": -0.907,
+       "predicted_fitted_exponent": 0.018355993,
+       "predicted_fitted_exponent_std": 0.008219103370523848,
+       "residual_sigma_fitted": 0.363,
+       "used_for_exponent_fit": false
+      }
+     ],
+     "verdict_constant_surface": "fluid_explains",
+     "verdict_scaled_surface": "surface_change_indicated",
+     "surface_salinity_exponent": 0.1404880714291725,
+     "surface_salinity_exponent_std": 0.12873376028893965,
+     "verdict_fitted_exponent": "fluid_explains",
+     "verdict": "fluid_explains",
+     "interpretation": "With Sigma_s ~ I^0.14 (+/- 0.13), fitted where the surface is assumed unchanged, the fluid alone reproduces all 4 tested stage(s) within 2 sigma. No change in the solid is required.",
+     "limitations": [
+      "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+      "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+      "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+     ]
+    }
+   }
+  },
+  "3": {
+   "inferred": {
+    "budget_verdict": "mostly_fluid",
+    "surface_fold": 1.941,
+    "fluid_only_verdict": "surface_change_indicated",
+    "n_stages_with_fluid": 2
+   },
+   "protocol": {
+    "fluid_us_cm": {
+     "pre": 300.0,
+     "day7": 6057.505788442194,
+     "day12": 5527.08340559853,
+     "day30": 2556.718061674009,
+     "day70": 390.4094749765288
+    },
+    "fluid_std_us_cm": {
+     "pre": 100.0,
+     "day30": 833.0255336986849,
+     "day40": 833.0255336986849,
+     "day70": 49.74551048154519,
+     "day7": 145.77946839726985,
+     "day12": 249.90766010960547
+    },
+    "n_stages_with_fluid": 5,
+    "budget": {
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "chargeability": 0.042071202662430696,
+       "surface_term": 0.0012621360798729209,
+       "surface_term_std": 2.7481832051077028e-05,
+       "determined": true
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.6057505788,
+       "chargeability": 0.003369939507070935,
+       "surface_term": 0.0020413428069292056,
+       "surface_term_std": 0.000814630946907384,
+       "determined": true
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.5527083406,
+       "chargeability": 0.003401520055208912,
+       "surface_term": 0.001880048505232138,
+       "surface_term_std": 0.0006480336432862418,
+       "determined": true
+      },
+      {
+       "label": "day30",
+       "fluid_conductivity_s_m": 0.2556718062,
+       "chargeability": 0.004395511314439297,
+       "surface_term": 0.0011238083169352313,
+       "surface_term_std": 0.0003635053368948277,
+       "determined": true
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.0390409475,
+       "chargeability": 0.03579553645200824,
+       "surface_term": 0.00139749165935719,
+       "surface_term_std": 0.00017018723465124651,
+       "determined": true
+      }
+     ],
+     "chargeability_fold_change": 12.484,
+     "surface_term_fold_change": 1.816,
+     "surface_term_spread_pct": 29.0,
+     "excluded_from_fold_change": [],
+     "explained_by_fluid": true,
+     "verdict": "mostly_fluid",
+     "interpretation": "Chargeability varies 12.5x across these points while the surface term varies only 1.8x, so most of the apparent change is the pore fluid getting fresher or saltier. Nothing about the surface need have changed, and a precipitation explanation is not required by this data.",
+     "limitations": [
+      "The surface term uses the surface-conduction limit m ~ Sigma_s/(sigma_w r/3). Where the Dukhin number approaches 1 the relation saturates and m stops scaling as 1/sigma_w, so the correction under-removes the fluid.",
+      "A surviving trend identifies no mineral. Surface area, pore radius and surface chemistry all move this term, and solid-phase work is required to attribute it.",
+      "Only points carrying a measured fluid conductivity can appear here. A pre-amendment baseline usually has none, so the comparison typically starts after the amendment arrived."
+     ]
+    },
+    "fluid_only": {
+     "reference_label": "pre",
+     "surface_conductance_at_reference_s": 8.097205685726445e-09,
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "ionic_strength_mol_l": 0.00278268,
+       "observed_chargeability": 0.042071202662430696,
+       "observed_chargeability_std": 0.0009160610683692343,
+       "predicted_constant_surface": 0.042071203,
+       "predicted_scaled_surface": 0.042071203,
+       "prediction_std": 0.0009160609999999993,
+       "residual_sigma_constant": null,
+       "residual_sigma_scaled": null,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.6057505788,
+       "ionic_strength_mol_l": 0.06280653,
+       "observed_chargeability": 0.003369939507070935,
+       "observed_chargeability_std": 0.001344829002922587,
+       "predicted_constant_surface": 0.0021778589,
+       "predicted_scaled_surface": 0.010255719,
+       "prediction_std": 0.0017353486954878327,
+       "residual_sigma_constant": 0.543,
+       "residual_sigma_scaled": -3.136,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.5527083406,
+       "ionic_strength_mol_l": 0.05698274,
+       "observed_chargeability": 0.003401520055208912,
+       "observed_chargeability_std": 0.0011724694485029123,
+       "predicted_constant_surface": 0.0023863215,
+       "predicted_scaled_surface": 0.010700919,
+       "prediction_std": 0.0018211447644940267,
+       "residual_sigma_constant": 0.469,
+       "residual_sigma_scaled": -3.37,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day30",
+       "fluid_conductivity_s_m": 0.2556718062,
+       "ionic_strength_mol_l": 0.02531056,
+       "observed_chargeability": 0.004395511314439297,
+       "observed_chargeability_std": 0.001421765435530559,
+       "predicted_constant_surface": 0.0051432355,
+       "predicted_scaled_surface": 0.015339039,
+       "prediction_std": 0.0036818926598426597,
+       "residual_sigma_constant": -0.189,
+       "residual_sigma_scaled": -2.773,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.0390409475,
+       "ionic_strength_mol_l": 0.00364028,
+       "observed_chargeability": 0.03579553645200824,
+       "observed_chargeability_std": 0.004359198368616605,
+       "predicted_constant_surface": 0.032672171,
+       "predicted_scaled_surface": 0.037180577,
+       "prediction_std": 0.011300652939316272,
+       "residual_sigma_constant": 0.258,
+       "residual_sigma_scaled": -0.114,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      }
+     ],
+     "verdict_constant_surface": "fluid_explains",
+     "verdict_scaled_surface": "surface_change_indicated",
+     "surface_salinity_exponent": null,
+     "surface_salinity_exponent_std": null,
+     "verdict_fitted_exponent": null,
+     "verdict": "depends_on_surface_scaling",
+     "interpretation": "The answer depends on how surface conductance scales with salinity: with Sigma_s constant the verdict is fluid_explains, with Sigma_s ~ sqrt(I) it is surface_change_indicated. These data cannot choose; a stage at the same salinity before and after, or a measured Sigma_s(I), would.",
+     "limitations": [
+      "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+      "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+      "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+     ]
+    },
+    "fit": {
+     "parameters": [
+      {
+       "name": "pore_radius_m",
+       "value": 5.476511937986666e-05,
+       "std": 1.667454048181428e-06,
+       "units": "m",
+       "identifiable": true
+      },
+      {
+       "name": "surface_diffusivity_m2_s",
+       "value": 1.2999999999999988e-09,
+       "std": null,
+       "units": "m^2/s",
+       "identifiable": false
+      },
+      {
+       "name": "surface_conductance_s",
+       "value": 2.2237792025117783e-08,
+       "std": 1.233777603589114e-09,
+       "units": "S",
+       "identifiable": true
+      }
+     ],
+     "chi_square": 34.6689,
+     "reduced_chi_square": 4.333613,
+     "n_residuals": 10,
+     "n_parameters": 2,
+     "converged": true,
+     "degenerate_combinations": [
+      "surface_diffusivity_m2_s was held at its supplied value and not fitted; every other recovered value is conditional on it"
+     ],
+     "data_chi_square": 34.6689,
+     "constraint_chi_square": null,
+     "constraints": [],
+     "interpretation": "Fitted to 10 residuals from 5 timepoints (5 with a usable tau, 5 with a chargeability), chi2 = 34.67. 1 parameter direction(s) are not constrained by this data: the fit reproduces the observations but the individual values are one member of a family, not a recovered answer. Reduced chi2 is 4.3, far above 1, so the model does not reproduce these observations within their stated uncertainties at any calibration -- the fitted values are the least-bad point of a model that does not fit, and should not be read as recovered properties.",
+     "limitations": [
+      "5 point(s) were weighted by a single fit's standard error because no between-run scatter was supplied. That error describes one spectrum, not how repeatable the series is, and on these columns it runs 3 to 24 times too small -- so chi2 here is inflated by roughly its square. Supply reproducibility from characterization__series_reproducibility.",
+      "These are forward-model calibration constants, not chemistry. A good fit says the petrophysical model can reproduce the observations under some calibration; it does not establish that any mineral precipitated.",
+      "Residuals use each observation's own standard error only. Error in the digitized values, in the pore-volume mapping and in the NaCl-equivalent ionic strength is not propagated, so the intervals here are optimistic.",
+      "Per-stage fluid values are only as good as the rule that assigned them; state that rule when reporting."
+     ]
+    },
+    "exponent": {
+     "pre+day7": {
+      "fit": {
+       "exponent": 0.1404880714291725,
+       "physically_plausible": true,
+       "exponent_std": 0.12873376028893965,
+       "surface_conductance_at_first_stage_s": 8.097205786596996e-09,
+       "calibration_labels": [
+        "pre",
+        "day7"
+       ],
+       "chi_square": 0.0,
+       "n_residuals": 2,
+       "sigma_from_constant": 1.09,
+       "sigma_from_sqrt": -2.79,
+       "interpretation": "Sigma_s ~ I^0.14 +/- 0.13 over pre, day7. That is +1.1 sigma from a salinity-independent surface (b = 0) and -2.8 sigma from sqrt(I) (b = 0.5). Consistent with a salinity-independent surface.",
+       "limitations": [
+        "Assumes the surface itself did not change across the calibration stages. If a precipitate formed between them, b absorbs it and later predictions inherit the error.",
+        "With two calibration stages the fit is exactly determined: b's error comes from the two chargeability errors alone, and nothing checks the power-law form.",
+        "Ionic strength is usually the NaCl equivalent of a measured conductance."
+       ]
+      },
+      "fluid_only": {
+       "reference_label": "pre",
+       "surface_conductance_at_reference_s": 8.097205685726445e-09,
+       "points": [
+        {
+         "label": "pre",
+         "fluid_conductivity_s_m": 0.03,
+         "ionic_strength_mol_l": 0.00278268,
+         "observed_chargeability": 0.042071202662430696,
+         "observed_chargeability_std": 0.0009160610683692343,
+         "predicted_constant_surface": 0.042071203,
+         "predicted_scaled_surface": 0.042071203,
+         "prediction_std": 0.0009160609999999993,
+         "residual_sigma_constant": null,
+         "residual_sigma_scaled": null,
+         "predicted_fitted_exponent": 0.042071203,
+         "predicted_fitted_exponent_std": 0.0009160609999999993,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day7",
+         "fluid_conductivity_s_m": 0.6057505788,
+         "ionic_strength_mol_l": 0.06280653,
+         "observed_chargeability": 0.003369939507070935,
+         "observed_chargeability_std": 0.001344829002922587,
+         "predicted_constant_surface": 0.0021778589,
+         "predicted_scaled_surface": 0.010255719,
+         "prediction_std": 0.0017353486954878327,
+         "residual_sigma_constant": 0.543,
+         "residual_sigma_scaled": -3.136,
+         "predicted_fitted_exponent": 0.0033699394,
+         "predicted_fitted_exponent_std": 0.0016893376878541672,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day12",
+         "fluid_conductivity_s_m": 0.5527083406,
+         "ionic_strength_mol_l": 0.05698274,
+         "observed_chargeability": 0.003401520055208912,
+         "observed_chargeability_std": 0.0011724694485029123,
+         "predicted_constant_surface": 0.0023863215,
+         "predicted_scaled_surface": 0.010700919,
+         "prediction_std": 0.0018211447644940267,
+         "residual_sigma_constant": 0.469,
+         "residual_sigma_scaled": -3.37,
+         "predicted_fitted_exponent": 0.0036421163,
+         "predicted_fitted_exponent_std": 0.001789343884736357,
+         "residual_sigma_fitted": -0.112,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day30",
+         "fluid_conductivity_s_m": 0.2556718062,
+         "ionic_strength_mol_l": 0.02531056,
+         "observed_chargeability": 0.004395511314439297,
+         "observed_chargeability_std": 0.001421765435530559,
+         "predicted_constant_surface": 0.0051432355,
+         "predicted_scaled_surface": 0.015339039,
+         "prediction_std": 0.0036818926598426597,
+         "residual_sigma_constant": -0.189,
+         "residual_sigma_scaled": -2.773,
+         "predicted_fitted_exponent": 0.0069994002,
+         "predicted_fitted_exponent_std": 0.0035514789342061944,
+         "residual_sigma_fitted": -0.681,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day70",
+         "fluid_conductivity_s_m": 0.0390409475,
+         "ionic_strength_mol_l": 0.00364028,
+         "observed_chargeability": 0.03579553645200824,
+         "observed_chargeability_std": 0.004359198368616605,
+         "predicted_constant_surface": 0.032672171,
+         "predicted_scaled_surface": 0.037180577,
+         "prediction_std": 0.011300652939316272,
+         "residual_sigma_constant": 0.258,
+         "residual_sigma_scaled": -0.114,
+         "predicted_fitted_exponent": 0.033882834,
+         "predicted_fitted_exponent_std": 0.010152591159441107,
+         "residual_sigma_fitted": 0.173,
+         "used_for_exponent_fit": false
+        }
+       ],
+       "verdict_constant_surface": "fluid_explains",
+       "verdict_scaled_surface": "surface_change_indicated",
+       "surface_salinity_exponent": 0.1404880714291725,
+       "surface_salinity_exponent_std": 0.12873376028893965,
+       "verdict_fitted_exponent": "fluid_explains",
+       "verdict": "fluid_explains",
+       "interpretation": "With Sigma_s ~ I^0.14 (+/- 0.13), fitted where the surface is assumed unchanged, the fluid alone reproduces all 3 tested stage(s) within 2 sigma. No change in the solid is required.",
+       "limitations": [
+        "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+        "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+        "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+       ]
+      }
+     },
+     "pre+day7+day12": {
+      "fit": {
+       "exponent": 0.12725784408296248,
+       "physically_plausible": true,
+       "exponent_std": 0.08588619101358337,
+       "surface_conductance_at_first_stage_s": 8.09717150841981e-09,
+       "calibration_labels": [
+        "pre",
+        "day7",
+        "day12"
+       ],
+       "chi_square": 0.017235,
+       "n_residuals": 3,
+       "sigma_from_constant": 1.48,
+       "sigma_from_sqrt": -4.34,
+       "interpretation": "Sigma_s ~ I^0.13 +/- 0.09 over pre, day7, day12. That is +1.5 sigma from a salinity-independent surface (b = 0) and -4.3 sigma from sqrt(I) (b = 0.5). Consistent with a salinity-independent surface.",
+       "limitations": [
+        "Assumes the surface itself did not change across the calibration stages. If a precipitate formed between them, b absorbs it and later predictions inherit the error.",
+        "With two calibration stages the fit is exactly determined: b's error comes from the two chargeability errors alone, and nothing checks the power-law form.",
+        "Ionic strength is usually the NaCl equivalent of a measured conductance."
+       ]
+      },
+      "fluid_only": {
+       "reference_label": "pre",
+       "surface_conductance_at_reference_s": 8.097205685726445e-09,
+       "points": [
+        {
+         "label": "pre",
+         "fluid_conductivity_s_m": 0.03,
+         "ionic_strength_mol_l": 0.00278268,
+         "observed_chargeability": 0.042071202662430696,
+         "observed_chargeability_std": 0.0009160610683692343,
+         "predicted_constant_surface": 0.042071203,
+         "predicted_scaled_surface": 0.042071203,
+         "prediction_std": 0.0009160609999999993,
+         "residual_sigma_constant": null,
+         "residual_sigma_scaled": null,
+         "predicted_fitted_exponent": 0.042071203,
+         "predicted_fitted_exponent_std": 0.0009160609999999993,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day7",
+         "fluid_conductivity_s_m": 0.6057505788,
+         "ionic_strength_mol_l": 0.06280653,
+         "observed_chargeability": 0.003369939507070935,
+         "observed_chargeability_std": 0.001344829002922587,
+         "predicted_constant_surface": 0.0021778589,
+         "predicted_scaled_surface": 0.010255719,
+         "prediction_std": 0.0017353486954878327,
+         "residual_sigma_constant": 0.543,
+         "residual_sigma_scaled": -3.136,
+         "predicted_fitted_exponent": 0.0032342877,
+         "predicted_fitted_exponent_std": 0.0012867912406939693,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day12",
+         "fluid_conductivity_s_m": 0.5527083406,
+         "ionic_strength_mol_l": 0.05698274,
+         "observed_chargeability": 0.003401520055208912,
+         "observed_chargeability_std": 0.0011724694485029123,
+         "predicted_constant_surface": 0.0023863215,
+         "predicted_scaled_surface": 0.010700919,
+         "prediction_std": 0.0018211447644940267,
+         "residual_sigma_constant": 0.469,
+         "residual_sigma_scaled": -3.37,
+         "predicted_fitted_exponent": 0.0035000363,
+         "predicted_fitted_exponent_std": 0.001376806477192836,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day30",
+         "fluid_conductivity_s_m": 0.2556718062,
+         "ionic_strength_mol_l": 0.02531056,
+         "observed_chargeability": 0.004395511314439297,
+         "observed_chargeability_std": 0.001421765435530559,
+         "predicted_constant_surface": 0.0051432355,
+         "predicted_scaled_surface": 0.015339039,
+         "prediction_std": 0.0036818926598426597,
+         "residual_sigma_constant": -0.189,
+         "residual_sigma_scaled": -2.773,
+         "predicted_fitted_exponent": 0.0067993934,
+         "predicted_fitted_exponent_std": 0.00316997270438684,
+         "residual_sigma_fitted": -0.692,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day70",
+         "fluid_conductivity_s_m": 0.0390409475,
+         "ionic_strength_mol_l": 0.00364028,
+         "observed_chargeability": 0.03579553645200824,
+         "observed_chargeability_std": 0.004359198368616605,
+         "predicted_constant_surface": 0.032672171,
+         "predicted_scaled_surface": 0.037180577,
+         "prediction_std": 0.011300652939316272,
+         "residual_sigma_constant": 0.258,
+         "residual_sigma_scaled": -0.114,
+         "predicted_fitted_exponent": 0.033767004,
+         "predicted_fitted_exponent_std": 0.010234948631483672,
+         "residual_sigma_fitted": 0.182,
+         "used_for_exponent_fit": false
+        }
+       ],
+       "verdict_constant_surface": "fluid_explains",
+       "verdict_scaled_surface": "surface_change_indicated",
+       "surface_salinity_exponent": 0.12725784408296248,
+       "surface_salinity_exponent_std": 0.08588619101358337,
+       "verdict_fitted_exponent": "fluid_explains",
+       "verdict": "fluid_explains",
+       "interpretation": "With Sigma_s ~ I^0.13 (+/- 0.09), fitted where the surface is assumed unchanged, the fluid alone reproduces all 2 tested stage(s) within 2 sigma. No change in the solid is required.",
+       "limitations": [
+        "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+        "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+        "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+       ]
+      }
+     }
+    },
+    "robustness_27": {
+     "budget": {
+      "mostly_fluid": 27
+     },
+     "fluid_only": {
+      "depends_on_surface_scaling": 27
+     },
+     "fluid_only_fitted_b": {
+      "fluid_explains": 27
+     },
+     "fitted_b_min_max": [
+      0.045,
+      0.244
+     ],
+     "fluid_only_pooled_b": {
+      "fluid_explains": 27
+     }
+    },
+    "fluid_only_pooled_b": {
+     "reference_label": "pre",
+     "surface_conductance_at_reference_s": 8.097205685726445e-09,
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "ionic_strength_mol_l": 0.00278268,
+       "observed_chargeability": 0.042071202662430696,
+       "observed_chargeability_std": 0.0009160610683692343,
+       "predicted_constant_surface": 0.042071203,
+       "predicted_scaled_surface": 0.042071203,
+       "prediction_std": 0.0009160609999999993,
+       "residual_sigma_constant": null,
+       "residual_sigma_scaled": null,
+       "predicted_fitted_exponent": 0.042071203,
+       "predicted_fitted_exponent_std": 0.0009160609999999993,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.6057505788,
+       "ionic_strength_mol_l": 0.06280653,
+       "observed_chargeability": 0.003369939507070935,
+       "observed_chargeability_std": 0.001344829002922587,
+       "predicted_constant_surface": 0.0021778589,
+       "predicted_scaled_surface": 0.010255719,
+       "prediction_std": 0.0017353486954878327,
+       "residual_sigma_constant": 0.543,
+       "residual_sigma_scaled": -3.136,
+       "predicted_fitted_exponent": 0.0033699394,
+       "predicted_fitted_exponent_std": 0.0016893376878541672,
+       "residual_sigma_fitted": 0.0,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.5527083406,
+       "ionic_strength_mol_l": 0.05698274,
+       "observed_chargeability": 0.003401520055208912,
+       "observed_chargeability_std": 0.0011724694485029123,
+       "predicted_constant_surface": 0.0023863215,
+       "predicted_scaled_surface": 0.010700919,
+       "prediction_std": 0.0018211447644940267,
+       "residual_sigma_constant": 0.469,
+       "residual_sigma_scaled": -3.37,
+       "predicted_fitted_exponent": 0.0036421163,
+       "predicted_fitted_exponent_std": 0.001789343884736357,
+       "residual_sigma_fitted": -0.112,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day30",
+       "fluid_conductivity_s_m": 0.2556718062,
+       "ionic_strength_mol_l": 0.02531056,
+       "observed_chargeability": 0.004395511314439297,
+       "observed_chargeability_std": 0.001421765435530559,
+       "predicted_constant_surface": 0.0051432355,
+       "predicted_scaled_surface": 0.015339039,
+       "prediction_std": 0.0036818926598426597,
+       "residual_sigma_constant": -0.189,
+       "residual_sigma_scaled": -2.773,
+       "predicted_fitted_exponent": 0.0069994002,
+       "predicted_fitted_exponent_std": 0.0035514789342061944,
+       "residual_sigma_fitted": -0.681,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.0390409475,
+       "ionic_strength_mol_l": 0.00364028,
+       "observed_chargeability": 0.03579553645200824,
+       "observed_chargeability_std": 0.004359198368616605,
+       "predicted_constant_surface": 0.032672171,
+       "predicted_scaled_surface": 0.037180577,
+       "prediction_std": 0.011300652939316272,
+       "residual_sigma_constant": 0.258,
+       "residual_sigma_scaled": -0.114,
+       "predicted_fitted_exponent": 0.033882834,
+       "predicted_fitted_exponent_std": 0.010152591159441107,
+       "residual_sigma_fitted": 0.173,
+       "used_for_exponent_fit": false
+      }
+     ],
+     "verdict_constant_surface": "fluid_explains",
+     "verdict_scaled_surface": "surface_change_indicated",
+     "surface_salinity_exponent": 0.1404880714291725,
+     "surface_salinity_exponent_std": 0.12873376028893965,
+     "verdict_fitted_exponent": "fluid_explains",
+     "verdict": "fluid_explains",
+     "interpretation": "With Sigma_s ~ I^0.14 (+/- 0.13), fitted where the surface is assumed unchanged, the fluid alone reproduces all 4 tested stage(s) within 2 sigma. No change in the solid is required.",
+     "limitations": [
+      "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+      "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+      "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+     ]
+    }
+   },
+   "bulk": {
+    "derivation": {
+     "reference_label": "pre",
+     "apparent_formation_factor": 8.571428571428571,
+     "apparent_formation_factor_std": 2.8571428571428568,
+     "surface_conductivity_us_cm": 0.0,
+     "stages": [
+      {
+       "label": "pre",
+       "sigma_bulk_us_cm": 35.0,
+       "fluid_conductivity_us_cm": 300.0,
+       "fluid_conductivity_std_us_cm": 100.0,
+       "fluid_conductivity_s_m": 0.030000000000000002,
+       "ionic_strength_mol_l": 0.00278268
+      },
+      {
+       "label": "day7",
+       "sigma_bulk_us_cm": 735.0,
+       "fluid_conductivity_us_cm": 6300.0,
+       "fluid_conductivity_std_us_cm": 2100.0,
+       "fluid_conductivity_s_m": 0.63,
+       "ionic_strength_mol_l": 0.06548381
+      },
+      {
+       "label": "day12",
+       "sigma_bulk_us_cm": 695.0,
+       "fluid_conductivity_us_cm": 5957.142857142857,
+       "fluid_conductivity_std_us_cm": 1985.7142857142856,
+       "fluid_conductivity_s_m": 0.5957142857142858,
+       "ionic_strength_mol_l": 0.06170115
+      },
+      {
+       "label": "day30",
+       "sigma_bulk_us_cm": 555.0,
+       "fluid_conductivity_us_cm": 4757.142857142857,
+       "fluid_conductivity_std_us_cm": 1585.7142857142856,
+       "fluid_conductivity_s_m": 0.4757142857142857,
+       "ionic_strength_mol_l": 0.04861207
+      },
+      {
+       "label": "day70",
+       "sigma_bulk_us_cm": 85.0,
+       "fluid_conductivity_us_cm": 728.5714285714286,
+       "fluid_conductivity_std_us_cm": 242.85714285714283,
+       "fluid_conductivity_s_m": 0.07285714285714286,
+       "ionic_strength_mol_l": 0.00689629
+      }
+     ],
+     "checks": [
+      {
+       "label": "day30",
+       "derived_us_cm": 4757.142857142857,
+       "derived_std_us_cm": 1585.7142857142856,
+       "independent_us_cm": 2556.718061674009,
+       "independent_std_us_cm": 833.0255336986849,
+       "ratio": 1.8606442878680656,
+       "residual_sigma": 1.228,
+       "consistent": true
+      },
+      {
+       "label": "day70",
+       "derived_us_cm": 728.5714285714286,
+       "derived_std_us_cm": 242.85714285714283,
+       "independent_us_cm": 390.4094749765288,
+       "independent_std_us_cm": 49.74551048154519,
+       "ratio": 1.8661725067385462,
+       "residual_sigma": 1.364,
+       "consistent": true
+      }
+     ],
+     "lab_formation_factor": 3.75,
+     "lab_formation_factor_conflict_sigma": 1.69,
+     "interpretation": "Apparent formation factor 8.57 +/- 2.86, fixed by pre (300 uS/cm water at sigma' 35). Every independent fluid check agrees within 2 sigma: the bulk changes are explained by the pore fluid with F and the surface term unchanged.",
+     "limitations": [
+      "Assumes F and the surface term stay as at the reference stage. Precipitation that reduces porosity raises F; coatings change surface conduction. The checks test this only where an independent fluid measurement exists.",
+      "Derived sigma_w uses sigma' itself, so it is not independent of the SIP data; m x sigma_w from it is the normalized chargeability, m x sigma' scaled by F.",
+      "Ionic strength is the NaCl equivalent of the derived conductance."
+     ]
+    },
+    "n_stages_with_fluid": 5,
+    "budget": {
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "chargeability": 0.042071202662430696,
+       "surface_term": 0.0012621360798729209,
+       "surface_term_std": 2.7481832051077028e-05,
+       "determined": true
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.63,
+       "chargeability": 0.003369939507070935,
+       "surface_term": 0.002123061889454689,
+       "surface_term_std": 0.0008472422718412298,
+       "determined": true
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.5957142857,
+       "chargeability": 0.003401520055208912,
+       "surface_term": 0.0020263340899830014,
+       "surface_term_std": 0.0006984568000199853,
+       "determined": true
+      },
+      {
+       "label": "day30",
+       "fluid_conductivity_s_m": 0.4757142857,
+       "chargeability": 0.004395511314439297,
+       "surface_term": 0.0020910075252347582,
+       "surface_term_std": 0.0006763541285963693,
+       "determined": true
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.0728571429,
+       "chargeability": 0.03579553645200824,
+       "surface_term": 0.0026079605144661237,
+       "surface_term_std": 0.0003175987384717469,
+       "determined": true
+      }
+     ],
+     "chargeability_fold_change": 12.484,
+     "surface_term_fold_change": 2.066,
+     "surface_term_spread_pct": 34.8,
+     "excluded_from_fold_change": [],
+     "explained_by_fluid": true,
+     "verdict": "mostly_fluid",
+     "interpretation": "Chargeability varies 12.5x across these points while the surface term varies only 2.1x, so most of the apparent change is the pore fluid getting fresher or saltier. Nothing about the surface need have changed, and a precipitation explanation is not required by this data.",
+     "limitations": [
+      "The surface term uses the surface-conduction limit m ~ Sigma_s/(sigma_w r/3). Where the Dukhin number approaches 1 the relation saturates and m stops scaling as 1/sigma_w, so the correction under-removes the fluid.",
+      "A surviving trend identifies no mineral. Surface area, pore radius and surface chemistry all move this term, and solid-phase work is required to attribute it.",
+      "Only points carrying a measured fluid conductivity can appear here. A pre-amendment baseline usually has none, so the comparison typically starts after the amendment arrived."
+     ]
+    },
+    "fluid_only": {
+     "reference_label": "pre",
+     "surface_conductance_at_reference_s": 8.097205685726445e-09,
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "ionic_strength_mol_l": 0.00278268,
+       "observed_chargeability": 0.042071202662430696,
+       "observed_chargeability_std": 0.0009160610683692343,
+       "predicted_constant_surface": 0.042071203,
+       "predicted_scaled_surface": 0.042071203,
+       "prediction_std": 0.0009160609999999993,
+       "residual_sigma_constant": null,
+       "residual_sigma_scaled": null,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.63,
+       "ionic_strength_mol_l": 0.06548381,
+       "observed_chargeability": 0.003369939507070935,
+       "observed_chargeability_std": 0.001344829002922587,
+       "predicted_constant_surface": 0.0020942214,
+       "predicted_scaled_surface": 0.010070986,
+       "prediction_std": 0.002465018982140311,
+       "residual_sigma_constant": 0.454,
+       "residual_sigma_scaled": -2.386,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.5957142857,
+       "ionic_strength_mol_l": 0.06170115,
+       "observed_chargeability": 0.003401520055208912,
+       "observed_chargeability_std": 0.0011724694485029123,
+       "predicted_constant_surface": 0.0022144621,
+       "predicted_scaled_surface": 0.010335422,
+       "prediction_std": 0.0025289867765356114,
+       "residual_sigma_constant": 0.426,
+       "residual_sigma_scaled": -2.487,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day30",
+       "fluid_conductivity_s_m": 0.4757142857,
+       "ionic_strength_mol_l": 0.04861207,
+       "observed_chargeability": 0.004395511314439297,
+       "observed_chargeability_std": 0.001421765435530559,
+       "predicted_constant_surface": 0.0027713834,
+       "predicted_scaled_surface": 0.011473683,
+       "prediction_std": 0.0028038955289755962,
+       "residual_sigma_constant": 0.517,
+       "residual_sigma_scaled": -2.251,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.0728571429,
+       "ionic_strength_mol_l": 0.00689629,
+       "observed_chargeability": 0.03579553645200824,
+       "observed_chargeability_std": 0.004359198368616605,
+       "predicted_constant_surface": 0.017799611,
+       "predicted_scaled_surface": 0.027714573,
+       "prediction_std": 0.008756954538252353,
+       "residual_sigma_constant": 1.84,
+       "residual_sigma_scaled": 0.826,
+       "predicted_fitted_exponent": null,
+       "predicted_fitted_exponent_std": null,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      }
+     ],
+     "verdict_constant_surface": "fluid_explains",
+     "verdict_scaled_surface": "surface_change_indicated",
+     "surface_salinity_exponent": null,
+     "surface_salinity_exponent_std": null,
+     "verdict_fitted_exponent": null,
+     "verdict": "depends_on_surface_scaling",
+     "interpretation": "The answer depends on how surface conductance scales with salinity: with Sigma_s constant the verdict is fluid_explains, with Sigma_s ~ sqrt(I) it is surface_change_indicated. These data cannot choose; a stage at the same salinity before and after, or a measured Sigma_s(I), would.",
+     "limitations": [
+      "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+      "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+      "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+     ]
+    },
+    "fit": {
+     "parameters": [
+      {
+       "name": "pore_radius_m",
+       "value": 5.4765467453491275e-05,
+       "std": 2.0496050203022983e-06,
+       "units": "m",
+       "identifiable": true
+      },
+      {
+       "name": "surface_diffusivity_m2_s",
+       "value": 1.2999999999999988e-09,
+       "std": null,
+       "units": "m^2/s",
+       "identifiable": false
+      },
+      {
+       "name": "surface_conductance_s",
+       "value": 2.241799305564178e-08,
+       "std": 1.533713331332758e-09,
+       "units": "S",
+       "identifiable": true
+      }
+     ],
+     "chi_square": 52.38064,
+     "reduced_chi_square": 6.54758,
+     "n_residuals": 10,
+     "n_parameters": 2,
+     "converged": true,
+     "degenerate_combinations": [
+      "surface_diffusivity_m2_s was held at its supplied value and not fitted; every other recovered value is conditional on it"
+     ],
+     "data_chi_square": 52.38064,
+     "constraint_chi_square": null,
+     "constraints": [],
+     "interpretation": "Fitted to 10 residuals from 5 timepoints (5 with a usable tau, 5 with a chargeability), chi2 = 52.38. 1 parameter direction(s) are not constrained by this data: the fit reproduces the observations but the individual values are one member of a family, not a recovered answer. Reduced chi2 is 6.5, far above 1, so the model does not reproduce these observations within their stated uncertainties at any calibration -- the fitted values are the least-bad point of a model that does not fit, and should not be read as recovered properties.",
+     "limitations": [
+      "5 point(s) were weighted by a single fit's standard error because no between-run scatter was supplied. That error describes one spectrum, not how repeatable the series is, and on these columns it runs 3 to 24 times too small -- so chi2 here is inflated by roughly its square. Supply reproducibility from characterization__series_reproducibility.",
+      "These are forward-model calibration constants, not chemistry. A good fit says the petrophysical model can reproduce the observations under some calibration; it does not establish that any mineral precipitated.",
+      "Residuals use each observation's own standard error only. Error in the digitized values, in the pore-volume mapping and in the NaCl-equivalent ionic strength is not propagated, so the intervals here are optimistic.",
+      "Per-stage fluid values are only as good as the rule that assigned them; state that rule when reporting."
+     ]
+    },
+    "exponent": {
+     "pre+day7": {
+      "fit": {
+       "exponent": 0.15105891535613034,
+       "physically_plausible": true,
+       "exponent_std": 0.1271734070613598,
+       "surface_conductance_at_first_stage_s": 8.097205714687072e-09,
+       "calibration_labels": [
+        "pre",
+        "day7"
+       ],
+       "chi_square": 0.0,
+       "n_residuals": 2,
+       "sigma_from_constant": 1.19,
+       "sigma_from_sqrt": -2.74,
+       "interpretation": "Sigma_s ~ I^0.15 +/- 0.13 over pre, day7. That is +1.2 sigma from a salinity-independent surface (b = 0) and -2.7 sigma from sqrt(I) (b = 0.5). Consistent with a salinity-independent surface.",
+       "limitations": [
+        "Assumes the surface itself did not change across the calibration stages. If a precipitate formed between them, b absorbs it and later predictions inherit the error.",
+        "With two calibration stages the fit is exactly determined: b's error comes from the two chargeability errors alone, and nothing checks the power-law form.",
+        "Ionic strength is usually the NaCl equivalent of a measured conductance."
+       ]
+      },
+      "fluid_only": {
+       "reference_label": "pre",
+       "surface_conductance_at_reference_s": 8.097205685726445e-09,
+       "points": [
+        {
+         "label": "pre",
+         "fluid_conductivity_s_m": 0.03,
+         "ionic_strength_mol_l": 0.00278268,
+         "observed_chargeability": 0.042071202662430696,
+         "observed_chargeability_std": 0.0009160610683692343,
+         "predicted_constant_surface": 0.042071203,
+         "predicted_scaled_surface": 0.042071203,
+         "prediction_std": 0.0009160609999999993,
+         "residual_sigma_constant": null,
+         "residual_sigma_scaled": null,
+         "predicted_fitted_exponent": 0.042071203,
+         "predicted_fitted_exponent_std": 0.0009160609999999993,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day7",
+         "fluid_conductivity_s_m": 0.63,
+         "ionic_strength_mol_l": 0.06548381,
+         "observed_chargeability": 0.003369939507070935,
+         "observed_chargeability_std": 0.001344829002922587,
+         "predicted_constant_surface": 0.0020942214,
+         "predicted_scaled_surface": 0.010070986,
+         "prediction_std": 0.002465018982140311,
+         "residual_sigma_constant": 0.454,
+         "residual_sigma_scaled": -2.386,
+         "predicted_fitted_exponent": 0.0033699389,
+         "predicted_fitted_exponent_std": 0.001984857184547966,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day12",
+         "fluid_conductivity_s_m": 0.5957142857,
+         "ionic_strength_mol_l": 0.06170115,
+         "observed_chargeability": 0.003401520055208912,
+         "observed_chargeability_std": 0.0011724694485029123,
+         "predicted_constant_surface": 0.0022144621,
+         "predicted_scaled_surface": 0.010335422,
+         "prediction_std": 0.0025289867765356114,
+         "residual_sigma_constant": 0.426,
+         "residual_sigma_scaled": -2.487,
+         "predicted_fitted_exponent": 0.0035313817,
+         "predicted_fitted_exponent_std": 0.002059616095993977,
+         "residual_sigma_fitted": -0.055,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day30",
+         "fluid_conductivity_s_m": 0.4757142857,
+         "ionic_strength_mol_l": 0.04861207,
+         "observed_chargeability": 0.004395511314439297,
+         "observed_chargeability_std": 0.001421765435530559,
+         "predicted_constant_surface": 0.0027713834,
+         "predicted_scaled_surface": 0.011473683,
+         "prediction_std": 0.0028038955289755962,
+         "residual_sigma_constant": 0.517,
+         "residual_sigma_scaled": -2.251,
+         "predicted_fitted_exponent": 0.0042623413,
+         "predicted_fitted_exponent_std": 0.0023907201481853323,
+         "residual_sigma_fitted": 0.048,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day70",
+         "fluid_conductivity_s_m": 0.0728571429,
+         "ionic_strength_mol_l": 0.00689629,
+         "observed_chargeability": 0.03579553645200824,
+         "observed_chargeability_std": 0.004359198368616605,
+         "predicted_constant_surface": 0.017799611,
+         "predicted_scaled_surface": 0.027714573,
+         "prediction_std": 0.008756954538252353,
+         "residual_sigma_constant": 1.84,
+         "residual_sigma_scaled": 0.826,
+         "predicted_fitted_exponent": 0.020357396,
+         "predicted_fitted_exponent_std": 0.008728116133447053,
+         "residual_sigma_fitted": 1.582,
+         "used_for_exponent_fit": false
+        }
+       ],
+       "verdict_constant_surface": "fluid_explains",
+       "verdict_scaled_surface": "surface_change_indicated",
+       "surface_salinity_exponent": 0.15105891535613034,
+       "surface_salinity_exponent_std": 0.1271734070613598,
+       "verdict_fitted_exponent": "fluid_explains",
+       "verdict": "fluid_explains",
+       "interpretation": "With Sigma_s ~ I^0.15 (+/- 0.13), fitted where the surface is assumed unchanged, the fluid alone reproduces all 3 tested stage(s) within 2 sigma. No change in the solid is required.",
+       "limitations": [
+        "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+        "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+        "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+       ]
+      }
+     },
+     "pre+day7+day12": {
+      "fit": {
+       "exponent": 0.14405275729175035,
+       "physically_plausible": true,
+       "exponent_std": 0.08414924771962107,
+       "surface_conductance_at_first_stage_s": 8.097195214321647e-09,
+       "calibration_labels": [
+        "pre",
+        "day7",
+        "day12"
+       ],
+       "chi_square": 0.005131,
+       "n_residuals": 3,
+       "sigma_from_constant": 1.71,
+       "sigma_from_sqrt": -4.23,
+       "interpretation": "Sigma_s ~ I^0.14 +/- 0.08 over pre, day7, day12. That is +1.7 sigma from a salinity-independent surface (b = 0) and -4.2 sigma from sqrt(I) (b = 0.5). Consistent with a salinity-independent surface.",
+       "limitations": [
+        "Assumes the surface itself did not change across the calibration stages. If a precipitate formed between them, b absorbs it and later predictions inherit the error.",
+        "With two calibration stages the fit is exactly determined: b's error comes from the two chargeability errors alone, and nothing checks the power-law form.",
+        "Ionic strength is usually the NaCl equivalent of a measured conductance."
+       ]
+      },
+      "fluid_only": {
+       "reference_label": "pre",
+       "surface_conductance_at_reference_s": 8.097205685726445e-09,
+       "points": [
+        {
+         "label": "pre",
+         "fluid_conductivity_s_m": 0.03,
+         "ionic_strength_mol_l": 0.00278268,
+         "observed_chargeability": 0.042071202662430696,
+         "observed_chargeability_std": 0.0009160610683692343,
+         "predicted_constant_surface": 0.042071203,
+         "predicted_scaled_surface": 0.042071203,
+         "prediction_std": 0.0009160609999999993,
+         "residual_sigma_constant": null,
+         "residual_sigma_scaled": null,
+         "predicted_fitted_exponent": 0.042071203,
+         "predicted_fitted_exponent_std": 0.0009160609999999993,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day7",
+         "fluid_conductivity_s_m": 0.63,
+         "ionic_strength_mol_l": 0.06548381,
+         "observed_chargeability": 0.003369939507070935,
+         "observed_chargeability_std": 0.001344829002922587,
+         "predicted_constant_surface": 0.0020942214,
+         "predicted_scaled_surface": 0.010070986,
+         "prediction_std": 0.002465018982140311,
+         "residual_sigma_constant": 0.454,
+         "residual_sigma_scaled": -2.386,
+         "predicted_fitted_exponent": 0.0032964514,
+         "predicted_fitted_exponent_std": 0.0016580595327250775,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day12",
+         "fluid_conductivity_s_m": 0.5957142857,
+         "ionic_strength_mol_l": 0.06170115,
+         "observed_chargeability": 0.003401520055208912,
+         "observed_chargeability_std": 0.0011724694485029123,
+         "predicted_constant_surface": 0.0022144621,
+         "predicted_scaled_surface": 0.010335422,
+         "prediction_std": 0.0025289867765356114,
+         "residual_sigma_constant": 0.426,
+         "residual_sigma_scaled": -2.487,
+         "predicted_fitted_exponent": 0.0034558218,
+         "predicted_fitted_exponent_std": 0.0017284629412254483,
+         "residual_sigma_fitted": null,
+         "used_for_exponent_fit": true
+        },
+        {
+         "label": "day30",
+         "fluid_conductivity_s_m": 0.4757142857,
+         "ionic_strength_mol_l": 0.04861207,
+         "observed_chargeability": 0.004395511314439297,
+         "observed_chargeability_std": 0.001421765435530559,
+         "predicted_constant_surface": 0.0027713834,
+         "predicted_scaled_surface": 0.011473683,
+         "prediction_std": 0.0028038955289755962,
+         "residual_sigma_constant": 0.517,
+         "residual_sigma_scaled": -2.251,
+         "predicted_fitted_exponent": 0.0041781545,
+         "predicted_fitted_exponent_std": 0.002044086836391175,
+         "residual_sigma_fitted": 0.087,
+         "used_for_exponent_fit": false
+        },
+        {
+         "label": "day70",
+         "fluid_conductivity_s_m": 0.0728571429,
+         "ionic_strength_mol_l": 0.00689629,
+         "observed_chargeability": 0.03579553645200824,
+         "observed_chargeability_std": 0.004359198368616605,
+         "predicted_constant_surface": 0.017799611,
+         "predicted_scaled_surface": 0.027714573,
+         "prediction_std": 0.008756954538252353,
+         "residual_sigma_constant": 1.84,
+         "residual_sigma_scaled": 0.826,
+         "predicted_fitted_exponent": 0.020231189,
+         "predicted_fitted_exponent_std": 0.008573457059618629,
+         "residual_sigma_fitted": 1.618,
+         "used_for_exponent_fit": false
+        }
+       ],
+       "verdict_constant_surface": "fluid_explains",
+       "verdict_scaled_surface": "surface_change_indicated",
+       "surface_salinity_exponent": 0.14405275729175035,
+       "surface_salinity_exponent_std": 0.08414924771962107,
+       "verdict_fitted_exponent": "fluid_explains",
+       "verdict": "fluid_explains",
+       "interpretation": "With Sigma_s ~ I^0.14 (+/- 0.08), fitted where the surface is assumed unchanged, the fluid alone reproduces all 2 tested stage(s) within 2 sigma. No change in the solid is required.",
+       "limitations": [
+        "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+        "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+        "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+       ]
+      }
+     }
+    },
+    "fluid_only_pooled_b": {
+     "reference_label": "pre",
+     "surface_conductance_at_reference_s": 8.097205685726445e-09,
+     "points": [
+      {
+       "label": "pre",
+       "fluid_conductivity_s_m": 0.03,
+       "ionic_strength_mol_l": 0.00278268,
+       "observed_chargeability": 0.042071202662430696,
+       "observed_chargeability_std": 0.0009160610683692343,
+       "predicted_constant_surface": 0.042071203,
+       "predicted_scaled_surface": 0.042071203,
+       "prediction_std": 0.0009160609999999993,
+       "residual_sigma_constant": null,
+       "residual_sigma_scaled": null,
+       "predicted_fitted_exponent": 0.042071203,
+       "predicted_fitted_exponent_std": 0.0009160609999999993,
+       "residual_sigma_fitted": null,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day7",
+       "fluid_conductivity_s_m": 0.63,
+       "ionic_strength_mol_l": 0.06548381,
+       "observed_chargeability": 0.003369939507070935,
+       "observed_chargeability_std": 0.001344829002922587,
+       "predicted_constant_surface": 0.0020942214,
+       "predicted_scaled_surface": 0.010070986,
+       "prediction_std": 0.002465018982140311,
+       "residual_sigma_constant": 0.454,
+       "residual_sigma_scaled": -2.386,
+       "predicted_fitted_exponent": 0.0032596766,
+       "predicted_fitted_exponent_std": 0.0019448970015669249,
+       "residual_sigma_fitted": 0.047,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day12",
+       "fluid_conductivity_s_m": 0.5957142857,
+       "ionic_strength_mol_l": 0.06170115,
+       "observed_chargeability": 0.003401520055208912,
+       "observed_chargeability_std": 0.0011724694485029123,
+       "predicted_constant_surface": 0.0022144621,
+       "predicted_scaled_surface": 0.010335422,
+       "prediction_std": 0.0025289867765356114,
+       "residual_sigma_constant": 0.426,
+       "residual_sigma_scaled": -2.487,
+       "predicted_fitted_exponent": 0.0034179978,
+       "predicted_fitted_exponent_std": 0.0020194086990418273,
+       "residual_sigma_fitted": -0.007,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day30",
+       "fluid_conductivity_s_m": 0.4757142857,
+       "ionic_strength_mol_l": 0.04861207,
+       "observed_chargeability": 0.004395511314439297,
+       "observed_chargeability_std": 0.001421765435530559,
+       "predicted_constant_surface": 0.0027713834,
+       "predicted_scaled_surface": 0.011473683,
+       "prediction_std": 0.0028038955289755962,
+       "residual_sigma_constant": 0.517,
+       "residual_sigma_scaled": -2.251,
+       "predicted_fitted_exponent": 0.0041359582,
+       "predicted_fitted_exponent_std": 0.0023499276237229196,
+       "residual_sigma_fitted": 0.095,
+       "used_for_exponent_fit": false
+      },
+      {
+       "label": "day70",
+       "fluid_conductivity_s_m": 0.0728571429,
+       "ionic_strength_mol_l": 0.00689629,
+       "observed_chargeability": 0.03579553645200824,
+       "observed_chargeability_std": 0.004359198368616605,
+       "predicted_constant_surface": 0.017799611,
+       "predicted_scaled_surface": 0.027714573,
+       "prediction_std": 0.008756954538252353,
+       "residual_sigma_constant": 1.84,
+       "residual_sigma_scaled": 0.826,
+       "predicted_fitted_exponent": 0.02016727,
+       "predicted_fitted_exponent_std": 0.008758882211279458,
+       "residual_sigma_fitted": 1.597,
+       "used_for_exponent_fit": false
+      }
+     ],
+     "verdict_constant_surface": "fluid_explains",
+     "verdict_scaled_surface": "surface_change_indicated",
+     "surface_salinity_exponent": 0.1404880714291725,
+     "surface_salinity_exponent_std": 0.12873376028893965,
+     "verdict_fitted_exponent": "fluid_explains",
+     "verdict": "fluid_explains",
+     "interpretation": "With Sigma_s ~ I^0.14 (+/- 0.13), fitted where the surface is assumed unchanged, the fluid alone reproduces all 4 tested stage(s) within 2 sigma. No change in the solid is required.",
+     "limitations": [
+      "The reference stage is reproduced by construction, so it tests nothing; its own uncertainty is carried into every other prediction.",
+      "Only chargeability is tested. Relaxation time does not move with the fluid in this model, so a tau change is not explained by any fluid change.",
+      "Fluid conductivity and ionic strength are the timeline's, usually a NaCl-equivalent from effluent conductivity; a Ca/phosphate water has a higher ionic strength at the same conductance."
+     ]
+    }
+   }
+  }
+ },
+ "pooled_exponent": {
+  "b": 0.1404880714291725,
+  "b_std": 0.12873376028893965,
+  "n_pairs": 1,
+  "tool": {
+   "exponent": 0.1404880714291725,
+   "exponent_std": 0.12873376028893965,
+   "used_labels": [
+    "3"
+   ],
+   "excluded_labels": [
+    "1",
+    "2"
+   ],
+   "chi_square": 0.0,
+   "degrees_of_freedom": 0,
+   "consistent": true,
+   "residual_sigma": {
+    "3": 0.0
+   },
+   "interpretation": "Pooled over 1 fit(s) (3): b = 0.140 +/- 0.129. Left out as too uncertain: 1, 2.",
+   "limitations": [
+    "Pooling assumes the fits share one sediment and one Sigma_s(I). It cannot check that, and a column packed with different material is a different b.",
+    "Only one fit qualified, so this is that fit, not a pooled value."
+   ]
+  }
+ }
+}

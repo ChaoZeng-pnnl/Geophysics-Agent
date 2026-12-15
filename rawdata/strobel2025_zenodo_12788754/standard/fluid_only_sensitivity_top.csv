@@ -1,0 +1,7 @@
+fluid_error_frac,pore_radius_m,verdict,verdict_constant_surface,verdict_scaled_surface
+0.05,1e-05,fluid_explains,fluid_explains,fluid_explains
+0.05,0.0001,fluid_explains,fluid_explains,fluid_explains
+0.05,0.001,fluid_explains,fluid_explains,fluid_explains
+0.01,1e-05,fluid_explains,fluid_explains,fluid_explains
+0.01,0.0001,fluid_explains,fluid_explains,fluid_explains
+0.01,0.001,fluid_explains,fluid_explains,fluid_explains

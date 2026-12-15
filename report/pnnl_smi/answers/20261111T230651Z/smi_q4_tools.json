@@ -1,0 +1,16 @@
+[
+ {
+  "name": "search_hybrid",
+  "input": {
+   "question": "Hanford sediment layer after 100 wt.% SMI column SIP imaginary conductivity increase over time iron oxide sulfidated micro-iron effluent iron release",
+   "size": 8
+  }
+ },
+ {
+  "name": "search_hybrid",
+  "input": {
+   "question": "chargeability and relaxation time dependence on pore fluid salinity and surface conductance; distinguishing fluid conductivity from surface change in SIP",
+   "size": 6
+  }
+ }
+]

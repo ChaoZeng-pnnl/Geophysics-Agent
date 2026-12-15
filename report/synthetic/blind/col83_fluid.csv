@@ -1,0 +1,8 @@
+series,days,value,method
+solution_conductivity_uScm,0,299.3,direct
+solution_conductivity_uScm,5,2523.8,direct
+solution_conductivity_uScm,10,1800.0,direct
+solution_conductivity_uScm,20,872.3,direct
+solution_conductivity_uScm,30,604.7,direct
+solution_conductivity_uScm,45,446.6,direct
+solution_conductivity_uScm,60,435.4,direct

@@ -1,0 +1,1625 @@
+{
+ "design": {
+  "days": [
+   0,
+   5,
+   10,
+   20,
+   30,
+   45,
+   60
+  ],
+  "pore_radius_m": 1e-05,
+  "spread": 0.3,
+  "porosity": 0.35,
+  "b_true": 0.35,
+  "sigma_s_ref_s": 4e-09,
+  "i_ref_mol_l": 0.003,
+  "formation_factor": 5.0,
+  "c_main": 0.35,
+  "hf_peak_hz": 300.0,
+  "hf_c": 0.5,
+  "hf_levels_of_reference_main": {
+   "matched": 0.0,
+   "hf_quarter": 0.25,
+   "hf_half": 0.5,
+   "hf_equal": 1.0
+  },
+  "fluid_error": 0.05,
+  "replicates": 3,
+  "seed": 20261110
+ },
+ "variants": {
+  "matched": {
+   "scenarios": {
+    "A_fluid_only": {
+     "expected": "fluid_explains",
+     "verdict": "fluid_explains",
+     "verdict_right": true,
+     "budget": [
+      "surface_change_survives",
+      2.254,
+      []
+     ],
+     "score": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.03990412929321646,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.011085503,
+       "m_fit": 0.011101512292199635,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.013276742,
+       "m_fit": 0.013308021895010928,
+       "residual_sigma": 1.167,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.020495696,
+       "m_fit": 0.020697020085753064,
+       "residual_sigma": 1.563,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.026398441,
+       "m_fit": 0.02633473868284092,
+       "residual_sigma": 0.354,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.031567685,
+       "m_fit": 0.03150136486174359,
+       "residual_sigma": 0.111,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.033957765,
+       "m_fit": 0.03401182002566113,
+       "residual_sigma": -0.108,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "fluid_explains": 0.333,
+       "surface_change_indicated": 0.667
+      },
+      "robust": false
+     },
+     "tolerance": {
+      "flip": null,
+      "repeatability": null
+     },
+     "replicate_scatter_over_fit_error": 0.4692872363167556
+    },
+    "B_surface_only": {
+     "expected": "surface_change_indicated",
+     "verdict": "surface_change_indicated",
+     "verdict_right": true,
+     "budget": [
+      "surface_change_survives",
+      1.654,
+      []
+     ],
+     "score": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.04060248282694769,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.040555767,
+       "m_fit": 0.04066067548887161,
+       "residual_sigma": -1.461,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.040555767,
+       "m_fit": 0.04041556805394171,
+       "residual_sigma": -1.345,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.046335142,
+       "m_fit": 0.04657032832774337,
+       "residual_sigma": 2.461,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.052039998,
+       "m_fit": 0.05224786955379093,
+       "residual_sigma": 5.931,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.057671871,
+       "m_fit": 0.05692885698802191,
+       "residual_sigma": 9.8,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.063232254,
+       "m_fit": 0.06368792353116765,
+       "residual_sigma": 10.744,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "surface_change_indicated": 1.0
+      },
+      "robust": true
+     },
+     "tolerance": {
+      "flip": null,
+      "repeatability": null
+     },
+     "replicate_scatter_over_fit_error": 0.7655750906578719
+    },
+    "C_both": {
+     "expected": "surface_change_indicated",
+     "verdict": "surface_change_indicated",
+     "verdict_right": true,
+     "budget": [
+      "mostly_fluid",
+      2.308,
+      []
+     ],
+     "score": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.04068432984828578,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.011085503,
+       "m_fit": 0.01113519337130008,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.013276742,
+       "m_fit": 0.013293943345986662,
+       "residual_sigma": -0.56,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.020495696,
+       "m_fit": 0.020708286508415337,
+       "residual_sigma": -0.562,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.031498326,
+       "m_fit": 0.03135868175683276,
+       "residual_sigma": 3.929,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.043600416,
+       "m_fit": 0.0434385995410546,
+       "residual_sigma": 7.813,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.053164263,
+       "m_fit": 0.05284239671896385,
+       "residual_sigma": 13.483,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "surface_change_indicated": 1.0
+      },
+      "robust": true
+     },
+     "tolerance": {
+      "flip": null,
+      "repeatability": null
+     },
+     "replicate_scatter_over_fit_error": 0.6480698959138746
+    },
+    "D_null_noisy": {
+     "expected": "fluid_explains",
+     "verdict": "fluid_explains",
+     "verdict_right": true,
+     "budget": [
+      "mostly_fluid",
+      1.163,
+      []
+     ],
+     "score": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.039383431971495686,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.040555767,
+       "m_fit": 0.039797147115029935,
+       "residual_sigma": 0.588,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.040555767,
+       "m_fit": 0.04210910355246496,
+       "residual_sigma": 0.439,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.040555767,
+       "m_fit": 0.04020677840143536,
+       "residual_sigma": -0.353,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.040555767,
+       "m_fit": 0.03955001175548104,
+       "residual_sigma": 0.046,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.040555767,
+       "m_fit": 0.04058827437850014,
+       "residual_sigma": -0.295,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.040555767,
+       "m_fit": 0.04092122847730449,
+       "residual_sigma": -0.805,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "fluid_explains": 1.0
+      },
+      "robust": true
+     },
+     "tolerance": {
+      "flip": null,
+      "repeatability": null
+     },
+     "replicate_scatter_over_fit_error": 0.8207756945991895
+    }
+   },
+   "two_term_fraction": 0.0,
+   "b": {
+    "pooled": [
+     0.36425250429564154,
+     0.004401859951145966
+    ],
+    "used": [
+     "A_fluid_only",
+     "C_both"
+    ],
+    "excluded": [],
+    "flagged_implausible": false,
+    "per_scenario": {
+     "A_fluid_only": [
+      0.36225236308590153,
+      0.006753068383452358
+     ],
+     "C_both": [
+      0.36573016656704976,
+      0.0058044144015172395
+     ]
+    }
+   }
+  },
+  "hf_quarter": {
+   "scenarios": {
+    "A_fluid_only": {
+     "expected": "fluid_explains",
+     "verdict": "surface_change_indicated",
+     "verdict_right": false,
+     "budget": [
+      "surface_change_survives",
+      4.72,
+      []
+     ],
+     "score": {
+      "tp": 0,
+      "fp": 3,
+      "fn": 0,
+      "tn": 2
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.05340893155204511,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.011085503,
+       "m_fit": 0.027721015645425114,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.013276742,
+       "m_fit": 0.016007723432492724,
+       "residual_sigma": -3.172,
+       "tested": true,
+       "detected": true,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.020495696,
+       "m_fit": 0.03404177010325355,
+       "residual_sigma": -0.408,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.026398441,
+       "m_fit": 0.02863208758293722,
+       "residual_sigma": -2.16,
+       "tested": true,
+       "detected": true,
+       "surface_changed": false
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.031567685,
+       "m_fit": 0.04374522042856912,
+       "residual_sigma": -0.887,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.033957765,
+       "m_fit": 0.03680974968144563,
+       "residual_sigma": -2.661,
+       "tested": true,
+       "detected": true,
+       "surface_changed": false
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "surface_change_indicated": 1.0
+      },
+      "robust": true
+     },
+     "tolerance": {
+      "flip": 1.77,
+      "repeatability": 0.3133
+     },
+     "replicate_scatter_over_fit_error": 0.9234299983357914
+    },
+    "B_surface_only": {
+     "expected": "surface_change_indicated",
+     "verdict": "surface_change_indicated",
+     "verdict_right": true,
+     "budget": [
+      "surface_change_survives",
+      1.514,
+      []
+     ],
+     "score": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "tn": 2
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.05290991205610833,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.040555767,
+       "m_fit": 0.05329074561511598,
+       "residual_sigma": -0.361,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.040555767,
+       "m_fit": 0.05256926020865161,
+       "residual_sigma": -0.08,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.046335142,
+       "m_fit": 0.05915125141954936,
+       "residual_sigma": 1.047,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.052039998,
+       "m_fit": 0.06378408950011089,
+       "residual_sigma": 0.365,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.057671871,
+       "m_fit": 0.06830141067940512,
+       "residual_sigma": 3.929,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.063232254,
+       "m_fit": 0.07363776519287524,
+       "residual_sigma": 4.483,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "surface_change_indicated": 1.0
+      },
+      "robust": true
+     },
+     "tolerance": {
+      "flip": 2.33,
+      "repeatability": 0.0237
+     },
+     "replicate_scatter_over_fit_error": 0.4760665741089586
+    },
+    "C_both": {
+     "expected": "surface_change_indicated",
+     "verdict": "fluid_explains",
+     "verdict_right": false,
+     "budget": [
+      "surface_change_survives",
+      2.827,
+      [
+       "day0"
+      ]
+     ],
+     "score": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "tn": 2
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.04212106198899376,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.011085503,
+       "m_fit": 0.027109029947697146,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.013276742,
+       "m_fit": 0.029782155968361635,
+       "residual_sigma": 0.262,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.020495696,
+       "m_fit": 0.03287487816985028,
+       "residual_sigma": 0.105,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.031498326,
+       "m_fit": 0.043112853131919926,
+       "residual_sigma": 0.303,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.043600416,
+       "m_fit": 0.05419739116887194,
+       "residual_sigma": 0.501,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.053164263,
+       "m_fit": 0.06476504877824205,
+       "residual_sigma": 0.795,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "fluid_explains": 0.333,
+       "surface_change_indicated": 0.667
+      },
+      "robust": false
+     },
+     "tolerance": {
+      "flip": null,
+      "repeatability": null
+     },
+     "replicate_scatter_over_fit_error": 1.0699543081800966
+    },
+    "D_null_noisy": {
+     "expected": "fluid_explains",
+     "verdict": "fluid_explains",
+     "verdict_right": true,
+     "budget": [
+      "mostly_fluid",
+      1.177,
+      []
+     ],
+     "score": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.05484764700767166,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.040555767,
+       "m_fit": 0.05281839358005428,
+       "residual_sigma": -0.477,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.040555767,
+       "m_fit": 0.05115056324309097,
+       "residual_sigma": -1.789,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.040555767,
+       "m_fit": 0.05162805724487197,
+       "residual_sigma": -1.399,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.040555767,
+       "m_fit": 0.05275036217336981,
+       "residual_sigma": -0.657,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.040555767,
+       "m_fit": 0.05229674855069861,
+       "residual_sigma": -1.378,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.040555767,
+       "m_fit": 0.05378516415395501,
+       "residual_sigma": -1.148,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "fluid_explains": 1.0
+      },
+      "robust": true
+     },
+     "tolerance": {
+      "flip": null,
+      "repeatability": null
+     },
+     "replicate_scatter_over_fit_error": 0.6013826382186973
+    }
+   },
+   "two_term_fraction": 0.11904761904761904,
+   "b": {
+    "pooled": [
+     0.6530675490686327,
+     0.039058013632117354
+    ],
+    "used": [
+     "A_fluid_only"
+    ],
+    "excluded": [
+     "C_both"
+    ],
+    "flagged_implausible": true,
+    "per_scenario": {
+     "A_fluid_only": [
+      0.6530675490686327,
+      0.039058013632117354
+     ],
+     "C_both": [
+      0.7623094740994221,
+      0.4664867251751681
+     ]
+    }
+   }
+  },
+  "hf_half": {
+   "scenarios": {
+    "A_fluid_only": {
+     "expected": "fluid_explains",
+     "verdict": "fluid_explains",
+     "verdict_right": true,
+     "budget": [
+      "surface_change_survives",
+      5.667,
+      []
+     ],
+     "score": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.06640743822886819,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.011085503,
+       "m_fit": 0.04645582718649919,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.013276742,
+       "m_fit": 0.04422373301315635,
+       "residual_sigma": -0.393,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.020495696,
+       "m_fit": 0.052625812581105234,
+       "residual_sigma": -0.305,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.026398441,
+       "m_fit": 0.05726076507873399,
+       "residual_sigma": -0.285,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.031567685,
+       "m_fit": 0.058584668478468244,
+       "residual_sigma": -1.905,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.033957765,
+       "m_fit": 0.06001563030003054,
+       "residual_sigma": -0.812,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "fluid_explains": 0.333,
+       "surface_change_indicated": 0.667
+      },
+      "robust": false
+     },
+     "tolerance": {
+      "flip": null,
+      "repeatability": null
+     },
+     "replicate_scatter_over_fit_error": 1.3486819704707156
+    },
+    "B_surface_only": {
+     "expected": "surface_change_indicated",
+     "verdict": "surface_change_indicated",
+     "verdict_right": true,
+     "budget": [
+      "mostly_fluid",
+      1.456,
+      []
+     ],
+     "score": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "tn": 2
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.06526201021797437,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.040555767,
+       "m_fit": 0.06533833678397899,
+       "residual_sigma": -0.156,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.040555767,
+       "m_fit": 0.06656659012234861,
+       "residual_sigma": 0.152,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.046335142,
+       "m_fit": 0.073674400957261,
+       "residual_sigma": 0.964,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.052039998,
+       "m_fit": 0.07638217511129249,
+       "residual_sigma": 1.629,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.057671871,
+       "m_fit": 0.08053442275425203,
+       "residual_sigma": 0.452,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.063232254,
+       "m_fit": 0.08554958621713644,
+       "residual_sigma": 9.733,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "surface_change_indicated": 1.0
+      },
+      "robust": true
+     },
+     "tolerance": {
+      "flip": 5.34,
+      "repeatability": 0.0825
+     },
+     "replicate_scatter_over_fit_error": 0.6851379766196604
+    },
+    "C_both": {
+     "expected": "surface_change_indicated",
+     "verdict": "fluid_explains",
+     "verdict_right": false,
+     "budget": [
+      "surface_change_survives",
+      7.57,
+      [
+       "day30"
+      ]
+     ],
+     "score": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "tn": 2
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.052401380116322525,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.011085503,
+       "m_fit": 0.04704951637427537,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.013276742,
+       "m_fit": 0.05333275091904664,
+       "residual_sigma": 1.086,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.020495696,
+       "m_fit": 0.05012390672031656,
+       "residual_sigma": 0.625,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.031498326,
+       "m_fit": 0.05171182561202989,
+       "residual_sigma": 0.032,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.043600416,
+       "m_fit": 0.06903324686556157,
+       "residual_sigma": 1.705,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.053164263,
+       "m_fit": 0.07878336888135755,
+       "residual_sigma": 0.852,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "fluid_explains": 0.333,
+       "surface_change_indicated": 0.667
+      },
+      "robust": false
+     },
+     "tolerance": {
+      "flip": null,
+      "repeatability": null
+     },
+     "replicate_scatter_over_fit_error": 0.6723993143438463
+    },
+    "D_null_noisy": {
+     "expected": "fluid_explains",
+     "verdict": "fluid_explains",
+     "verdict_right": true,
+     "budget": [
+      "mostly_fluid",
+      1.16,
+      []
+     ],
+     "score": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.06543812168900724,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.040555767,
+       "m_fit": 0.06647721562268959,
+       "residual_sigma": 0.1,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.040555767,
+       "m_fit": 0.07285404286296054,
+       "residual_sigma": 1.171,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.040555767,
+       "m_fit": 0.06762539401810165,
+       "residual_sigma": 0.311,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.040555767,
+       "m_fit": 0.06670085779641,
+       "residual_sigma": 0.24,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.040555767,
+       "m_fit": 0.06553065145755078,
+       "residual_sigma": -0.096,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.040555767,
+       "m_fit": 0.06850333973415854,
+       "residual_sigma": 0.289,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "fluid_explains": 1.0
+      },
+      "robust": true
+     },
+     "tolerance": {
+      "flip": null,
+      "repeatability": null
+     },
+     "replicate_scatter_over_fit_error": 0.6827952241902645
+    }
+   },
+   "two_term_fraction": 0.10714285714285714,
+   "b": {
+    "pooled": [
+     0.8181799308788202,
+     0.04888534730732084
+    ],
+    "used": [
+     "A_fluid_only",
+     "C_both"
+    ],
+    "excluded": [],
+    "flagged_implausible": true,
+    "per_scenario": {
+     "A_fluid_only": [
+      0.7944258126502327,
+      0.02447338524503739
+     ],
+     "C_both": [
+      0.9187846832152523,
+      0.05036557981132226
+     ]
+    }
+   }
+  },
+  "hf_equal": {
+   "scenarios": {
+    "A_fluid_only": {
+     "expected": "fluid_explains",
+     "verdict": "fluid_explains",
+     "verdict_right": true,
+     "budget": [
+      "surface_change_survives",
+      9.783,
+      []
+     ],
+     "score": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.06615222525735866,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.011085503,
+       "m_fit": 0.07988335973589147,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.013276742,
+       "m_fit": 0.07904323370759309,
+       "residual_sigma": 0.709,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.020495696,
+       "m_fit": 0.052154544862942076,
+       "residual_sigma": -0.376,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.026398441,
+       "m_fit": 0.08803293631543561,
+       "residual_sigma": 1.105,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.031567685,
+       "m_fit": 0.0985282760763011,
+       "residual_sigma": 1.557,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.033957765,
+       "m_fit": 0.1000155499164088,
+       "residual_sigma": 1.6,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "fluid_explains": 0.333,
+       "surface_change_indicated": 0.667
+      },
+      "robust": false
+     },
+     "tolerance": {
+      "flip": null,
+      "repeatability": null
+     },
+     "replicate_scatter_over_fit_error": 1.980413545869674
+    },
+    "B_surface_only": {
+     "expected": "surface_change_indicated",
+     "verdict": "surface_change_indicated",
+     "verdict_right": true,
+     "budget": [
+      "surface_change_survives",
+      2.112,
+      []
+     ],
+     "score": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 0,
+      "tn": 1
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.054136748244392914,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.040555767,
+       "m_fit": 0.10375535019819039,
+       "residual_sigma": 2.229,
+       "tested": true,
+       "detected": true,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.040555767,
+       "m_fit": 0.06401925704206504,
+       "residual_sigma": 0.559,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.046335142,
+       "m_fit": 0.1003316480162752,
+       "residual_sigma": 3.255,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.052039998,
+       "m_fit": 0.10511161840195574,
+       "residual_sigma": 2.068,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.057671871,
+       "m_fit": 0.10852630126972465,
+       "residual_sigma": 3.852,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.063232254,
+       "m_fit": 0.11522325772504659,
+       "residual_sigma": 4.289,
+       "tested": true,
+       "detected": true,
+       "surface_changed": true
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "surface_change_indicated": 1.0
+      },
+      "robust": true
+     },
+     "tolerance": {
+      "flip": 2.15,
+      "repeatability": 0.0464
+     },
+     "replicate_scatter_over_fit_error": 1.0634862200826212
+    },
+    "C_both": {
+     "expected": "surface_change_indicated",
+     "verdict": "fluid_explains",
+     "verdict_right": false,
+     "budget": [
+      "surface_change_survives",
+      6.245,
+      []
+     ],
+     "score": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "tn": 2
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.10379534162270794,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.011085503,
+       "m_fit": 0.06924262076846942,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.013276742,
+       "m_fit": 0.07925385416653963,
+       "residual_sigma": -0.524,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.020495696,
+       "m_fit": 0.09653561866208869,
+       "residual_sigma": -0.079,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.031498326,
+       "m_fit": 0.0462763537900542,
+       "residual_sigma": -1.951,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.043600416,
+       "m_fit": 0.1008093340064387,
+       "residual_sigma": -0.035,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.053164263,
+       "m_fit": 0.1065071063954153,
+       "residual_sigma": 0.202,
+       "tested": true,
+       "detected": false,
+       "surface_changed": true
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "fluid_explains": 0.333,
+       "surface_change_indicated": 0.667
+      },
+      "robust": false
+     },
+     "tolerance": {
+      "flip": null,
+      "repeatability": null
+     },
+     "replicate_scatter_over_fit_error": 1.1868107734850144
+    },
+    "D_null_noisy": {
+     "expected": "fluid_explains",
+     "verdict": "fluid_explains",
+     "verdict_right": true,
+     "budget": [
+      "mostly_fluid",
+      1.443,
+      []
+     ],
+     "score": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6
+     },
+     "stages": [
+      {
+       "stage": "day0",
+       "m_true": 0.040555767,
+       "m_fit": 0.09421848565485712,
+       "residual_sigma": null,
+       "tested": false,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day5",
+       "m_true": 0.040555767,
+       "m_fit": 0.11006491647216654,
+       "residual_sigma": 1.512,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day10",
+       "m_true": 0.040555767,
+       "m_fit": 0.08477926412862773,
+       "residual_sigma": -1.274,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day20",
+       "m_true": 0.040555767,
+       "m_fit": 0.10406696293718322,
+       "residual_sigma": 0.957,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day30",
+       "m_true": 0.040555767,
+       "m_fit": 0.09172935309912225,
+       "residual_sigma": -0.291,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day45",
+       "m_true": 0.040555767,
+       "m_fit": 0.10764816487324635,
+       "residual_sigma": 0.907,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      },
+      {
+       "stage": "day60",
+       "m_true": 0.040555767,
+       "m_fit": 0.10153167626271406,
+       "residual_sigma": 0.657,
+       "tested": true,
+       "detected": false,
+       "surface_changed": false
+      }
+     ],
+     "robustness": {
+      "fluid_only": {
+       "fluid_explains": 1.0
+      },
+      "robust": true
+     },
+     "tolerance": {
+      "flip": null,
+      "repeatability": null
+     },
+     "replicate_scatter_over_fit_error": 0.7365774399814398
+    }
+   },
+   "two_term_fraction": 0.11904761904761904,
+   "b": {
+    "pooled": [
+     0.9230505090491901,
+     0.1488911644995461
+    ],
+    "used": [
+     "A_fluid_only",
+     "C_both"
+    ],
+    "excluded": [],
+    "flagged_implausible": true,
+    "per_scenario": {
+     "A_fluid_only": [
+      1.065793236834275,
+      0.16450233299946232
+     ],
+     "C_both": [
+      0.7677460728091307,
+      0.17158803326260458
+     ]
+    }
+   }
+  }
+ }
+}
