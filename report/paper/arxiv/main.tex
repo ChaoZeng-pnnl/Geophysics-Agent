@@ -13,6 +13,8 @@
 \usepackage[numbers,sort&compress]{natbib}
 \usepackage{xcolor}
 \usepackage{microtype}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\scriptsize,columns=fullflexible,frame=lines,showstringspaces=false,keywordstyle=\bfseries}
 \usepackage[section]{placeins}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
@@ -165,6 +167,36 @@ Figure~\ref{fig:ui} shows the interface: the welcome page with the choice of res
 \label{fig:ui}
 \end{figure}
 
+\subsection{Implementation}
+\label{sec:implementation}
+
+Every tool has a typed contract. Inputs and outputs are Pydantic models: the input schema is published to the model through MCP, and the output is returned as structured JSON in which the conditions for using a number are fields next to it. Listing~\ref{lst:schema} shows part of the output of the $\sigq$ spectrum fit. The relaxation time is returned together with the flags that decide whether it may be interpreted: whether the peak lies inside the measured band, the relative error of $\tau$, and a Boolean \texttt{tau\_is\_identifiable} that is true only when the peak is in band and the relative error is at most 50\%. A two-term fit adds the change in BIC and a flag for an ambiguous split between the terms. Warnings are a list in the output rather than log messages, so the model sees them. Invalid inputs raise errors that are returned to the model as tool errors; they are not retried automatically.
+
+\begin{lstlisting}[language=Python,float=!htbp,label=lst:schema,caption={Part of the output contract of the $\sigq$ spectrum fit (abridged from \texttt{Characterization-tool/src/schema.py}). The flags that govern interpretation are fields of the result, not log messages.}]
+class SigmaImagSpectrumFit(BaseModel):
+    tau_s: float = Field(description="Relaxation time (s). "
+        "Read tau_is_identifiable before using it.")
+    tau_s_std: Optional[float]          # None when unsupportable
+    peak_in_band: bool                  # False: one flank observed
+    relative_tau_error: Optional[float]
+    tau_is_identifiable: bool = Field(description="True only when "
+        "the peak is in band AND the relative error on tau is at "
+        "most 50%. When False, tau ... must not be used to "
+        "constrain chemistry.")
+    n_terms: int                        # 2 when BIC prefers it by > 10
+    main_term_ambiguous: bool
+    delta_bic_two_terms: Optional[float]
+    warnings: List[str]
+\end{lstlisting}
+
+The agent is the prebuilt LangGraph ReAct agent (LangGraph~0.3.21) with the tools loaded from the three MCP services through the LangChain MCP adapters (0.1.7). All 54 tools are bound to the model at once; with this number of tools no retrieval over tool descriptions was needed. The model is Claude Sonnet~5.5 (Bedrock inference profile \texttt{us.anthropic.claude-sonnet-5-5}) with at most 16{,}000 output tokens per call and the provider's default sampling, since the model rejects a temperature setting. A turn may take at most 150 graph steps. The conversation sent to the model keeps the last six user turns with their tool calls, and drops the reasoning blocks of earlier turns. The code sandbox is called with a single attempt and a fixed timeout, because automatic retries against a stalled session multiplied the wait without recovering it.
+
+Each service runs as a container on Amazon ECS (Fargate) behind an internal load balancer: the agent and the frontend with 1~vCPU and 2~GB, the tool services with 2~vCPU and 4~GB, each scaling between one task and two to four tasks on load. Because tools are stateless and read from the store, services scale independently of the agent. The deployment serves a small research group; it has not been load-tested, and the latency reported in Section~\ref{sec:discussion} is dominated by model calls rather than by tool computation.
+
+The system runs inside a single project account. The load balancer is not internet-facing: the frontend is reachable only from the institutional network, and the application itself has no user authentication or per-user data separation, which a multi-group deployment would need. Each service has its own IAM role, limited to the buckets, indices and model it uses. Model-written code runs in the managed AgentCore code interpreter, in a session separate from the services, and sees only the tool outputs passed to it. Model calls stay within the Bedrock region, and traces, prompts and answers are stored in the self-hosted Langfuse stack rather than with a third party. Retrieved literature enters the model's context as text, so instructions embedded in a document could influence an answer; the system has no specific defence against this, and the risk has not been tested.
+
+The results in this paper were produced with the code at the repository listed under Code and data availability, including the infrastructure code for both stacks. The versions that matter for reproduction are the model identifier above, LangGraph~0.3.21, Langfuse~3.224.4 with ClickHouse~24.12, and the PHREEQC thermodynamic database shipped with the modeling service (a corrected \texttt{wateq4f}). The tool services and their tests run locally without AWS; only the ingest, the store, the sandbox and the model require the cloud account. Model behaviour is not deterministic, and the deployed model will change over time; the tool outputs, by contrast, are reproducible from the inputs.
+
 % =====================================================================
 \section{Verification}
 \label{sec:verification}
@@ -301,7 +333,7 @@ The comparison exposed physics the tool library lacked, and the library was exte
 
 \subsection{Operating an agent in the cloud}
 
-Operating the system taught practical lessons that matter as much as model choice. Idle network connections in the agent backend died silently, so the first call after a quiet period waited for its full timeout; deployments are therefore tested after ten idle minutes, not only when warm. Model end-of-life dates force migrations, and the regression suite is what makes them safe to carry out. Observability needs maintenance of its own: a floating image tag pulled a Langfuse release whose database migration required a newer ClickHouse than the deployed one, which stopped the tracing service until the versions were pinned. Tracing is only useful if it is monitored like any other service. Answers in the live system took about one to two minutes; From the Langfuse traces of 73 question turns on Claude Sonnet~5.5 between 5~November and 15~December 2026 (47 conversations, median one question each), a question took a median of 61~s from submission to answer (90th percentile 132~s, maximum 270~s; 92 timed turns) and six model calls. Its median token use was 326{,}000 input and 4{,}500 output tokens, about US\$0.71 at Anthropic's list price of \$2 and \$10 per million input and output tokens (90th percentile \$1.35); a conversation cost a median of \$0.79 (90th percentile \$3.22). Input tokens dominate because the whole tool history is resent on every call and no prompt caching was enabled; caching is the obvious next saving. Bedrock prices may differ from the list price..
+Operating the system taught practical lessons that matter as much as model choice. Idle network connections in the agent backend died silently, so the first call after a quiet period waited for its full timeout; deployments are therefore tested after ten idle minutes, not only when warm. Model end-of-life dates force migrations, and the regression suite is what makes them safe to carry out. Observability needs maintenance of its own: a floating image tag pulled a Langfuse release whose database migration required a newer ClickHouse than the deployed one, which stopped the tracing service until the versions were pinned. Tracing is only useful if it is monitored like any other service. From the Langfuse traces of 73 question turns on Claude Sonnet~5.5 between 5~November and 15~December 2026 (47 conversations, median one question each), a question took a median of 61~s from submission to answer (90th percentile 132~s, maximum 270~s; 92 timed turns) and six model calls. Its median token use was 326{,}000 input and 4{,}500 output tokens, about US\$0.71 at Anthropic's list price of \$2 and \$10 per million input and output tokens (90th percentile \$1.35); a conversation cost a median of \$0.79 (90th percentile \$3.22). Input tokens dominate because the whole tool history is resent on every call and no prompt caching was enabled; caching is the obvious next saving. Bedrock prices may differ from the list price.
 
 \subsection{Limitations}
 
