@@ -2,7 +2,7 @@
 
 A cloud-based agentic system for spectral induced polarization (SIP) laboratory data. The language model plans, calls tools and explains; every number comes from a tool.
 
-Companion code for: C. Zeng, *Numbers from tools, words from the model: a cloud-based agentic system for spectral induced polarization, validated against an independent reactive-transport model* (arXiv preprint).
+Companion code for: C. Zeng, *A cloud-based scientific agentic system for geophysics analysis* (arXiv preprint).
 
 ## Layout
 

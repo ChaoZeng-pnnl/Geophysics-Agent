@@ -24,11 +24,9 @@
 \newcommand{\todo}[1]{\textcolor{red}{[#1]}}
 \newcommand{\tool}[1]{\texttt{\detokenize{#1}}}
 
-\title{Numbers from tools, words from the model:\\
-a cloud-based agentic system for spectral induced polarization,\\
-validated against an independent reactive-transport model}
+\title{A cloud-based scientific agentic system for geophysics analysis}
 
-\author{Chao Zeng\\[2pt]\small Pacific Northwest National Laboratory, Richland, WA, USA}
+\author{Chao Zeng\\[2pt]\small Pacific Northwest National Laboratory, Richland, WA, USA\\\small \href{mailto:chao.zeng@pnnl.gov}{chao.zeng@pnnl.gov}}
 \date{}
 
 \begin{document}
@@ -48,22 +46,11 @@ Interpreting a laboratory geophysical experiment is rarely one calculation. In s
 
 Large-language-model (LLM) agents that plan and call tools~\citep{yao2023react,schick2023toolformer} could run such chains, and agents for chemistry and laboratory automation have shown the potential~\citep{bran2024chemcrow,boiko2023coscientist,wang2023discovery}. Their failure modes are as well known as their promise. They produce numbers no tool computed~\citep{ji2023hallucination}. They apply defaults silently. Their reasoning cannot be checked step by step. And they are usually evaluated on whether their answers look right to a reader, not on whether the results match data.
 
-This paper describes a deployed agent for SIP laboratory data designed around these failure modes, and it validates the agent the way one would validate a scientific model. Our position has three parts:
-\begin{enumerate}
-\item \textbf{Words from the model, numbers from tools.} The language model plans, selects tools and explains. Every number in an answer is the output of a typed, deterministic tool or a value in the input data.
-\item \textbf{Typed, separately deployed, testable services.} Each scientific capability is a small service behind a schema-validated contract, tested on its own, including against inputs that should make it refuse.
-\item \textbf{The right to say ``undetermined''.} A relaxation time that the data do not resolve, an effect within its error bar, or a verdict that changes under plausible input variations is reported as undetermined, not smoothed over.
-\end{enumerate}
+This paper describes a deployed agent for SIP laboratory data designed around these failure modes, and it validates the agent the way one would validate a scientific model. The design rests on three positions. First, the language model plans, selects tools and explains, but every number in an answer is the output of a typed, deterministic tool or a value in the input data. Second, each scientific capability is a small, separately deployed service behind a schema-validated contract, so that it can be tested on its own, including against inputs that should make it refuse. Third, the system may answer ``undetermined'': a relaxation time that the data do not resolve, an effect within its error bar, or a verdict that changes under plausible variations of the input is reported as such rather than smoothed over.
 
 Design principles are necessary but not sufficient. An agent that answers questions about measured data is, in effect, a model of those data, and it should be judged as one: on measured data, against an independent reference, with data held out of anything it was fitted to. We therefore test the system against an open SIP column experiment and its published reactive-transport interpretation~\citep{strobel2025,strobel2024data}, using the published model only as an independent verifier.
 
-Our contributions are:
-\begin{enumerate}
-\item A deployed cloud architecture for agentic analysis of geophysical laboratory data: web frontend, event-driven ingest with immutable raw data and recorded provenance, a curated store, a ReAct agent with a code sandbox, three tool services (characterization, modeling, literature) behind Model Context Protocol (MCP) contracts~\citep{mcp2024}, and self-hosted observability that records every model and tool call of every conversation.
-\item A guardrail design in which the model never produces a number, tool inputs and outputs are schema-validated, ``undetermined'' is a valid answer, and data exclusions are recorded.
-\item A verification method for such a system: unit and contract tests, mutation tests that each remove one guardrail, a synthetic column with known truth, and live regression on the deployed agent.
-\item A validation on open data against an independent published model, with held-out frequencies, a held-out time window and transfer to other experiments on the same column.
-\end{enumerate}
+The paper makes four contributions. It describes a deployed cloud architecture for agentic analysis of geophysical laboratory data, comprising a web frontend, event-driven ingest that keeps raw data immutable and records provenance, a curated store, a ReAct agent with a code sandbox, three tool services (characterization, modeling and literature) behind Model Context Protocol (MCP) contracts~\citep{mcp2024}, and self-hosted observability that records every model and tool call. It sets out a guardrail design in which the model never produces a number, tool inputs and outputs are schema-validated, ``undetermined'' is a valid answer and data exclusions are recorded. It proposes a verification method for such a system that combines unit and contract tests, mutation tests that each remove one guardrail, a synthetic column with known truth and live regression on the deployed agent. Finally, it validates the system on open data against an independent published model, with held-out frequencies, a held-out time window and transfer to other experiments on the same column.
 
 Section~\ref{sec:background} gives background. Section~\ref{sec:system} describes the system and Section~\ref{sec:verification} its verification. Section~\ref{sec:case} presents the case study. Section~\ref{sec:discussion} discusses what made the agent trustworthy, the limitations, and how the design generalizes.
 
@@ -91,15 +78,7 @@ Reproducible analysis needs immutable raw data, recorded transformations and mac
 
 \subsection{Design principles}
 
-Each principle is enforced by a mechanism, not by instructions to the model:
-\begin{enumerate}
-\item \textbf{No model-generated numbers.} Numerical results come only from tool outputs or input data; the system prompt forbids invented values, and the live regression checks the tool inputs and outputs behind real answers (Section~\ref{sec:verification}).
-\item \textbf{Observation, model result and interpretation are kept apart} in every answer, and literature claims carry citations from retrieved sources.
-\item \textbf{Fail loudly.} Tools raise explicit errors on missing columns or invalid inputs; fits that hit parameter bounds or do not resolve a parameter return flags; the agent reports refusals to the user.
-\item \textbf{Immutable raw data with recorded provenance}, and every exclusion of data (a frequency band, a sweep) recorded as a quality-control (QC) flag.
-\item \textbf{Small, deterministic, single-purpose tools} that do not call an LLM.
-\item \textbf{Schema-validated contracts} (Pydantic) at every boundary between agent, services and store.
-\end{enumerate}
+Each principle is enforced by a mechanism rather than by instructions to the model. Numerical results come only from tool outputs or input data: the system prompt forbids invented values, and the live regression checks the tool inputs and outputs behind real answers (Section~\ref{sec:verification}). Every answer keeps observations, model results and interpretations apart, and literature claims carry citations from retrieved sources. Failures are loud: tools raise explicit errors on missing columns or invalid inputs, fits that reach a parameter bound or leave a parameter unresolved return flags, and the agent reports refusals to the user. Raw data are immutable and their provenance is recorded, and every exclusion of data, such as a frequency band or a sweep, is recorded as a quality-control (QC) flag. The tools themselves are small, deterministic and single-purpose, and none calls an LLM. Finally, schema-validated contracts (Pydantic) govern every boundary between the agent, the services and the store.
 
 \subsection{Deployed architecture}
 
@@ -107,7 +86,7 @@ Figure~\ref{fig:system} (top) shows the deployment on Amazon Web Services; Table
 
 Three tool services run as separate containers behind MCP: \emph{characterization} (18 tools), \emph{modeling} (33 tools) and \emph{literature} (3 tools). Each wraps its engines: relaxation fitting and Kramers--Kronig tests; PHREEQC~\citep{parkhurst2013}; pore-network models in OpenPNM~\citep{gostick2016}, electrical double-layer physics and exchange transport; and hybrid search over a corpus of 1,652 documents in OpenSearch Serverless. Separate services isolate heavy and conflicting dependencies, can be sized and scaled independently, are tested independently, and can be replaced without touching the agent. All calls carry timeouts and retries have hard limits.
 
-\paragraph{Observability.} The fourth capability is not a tool but a record. A self-hosted Langfuse~\citep{langfuse} stack, deployed with its own infrastructure code on the same container platform (web and worker services, ClickHouse for traces, Postgres for metadata, Redis for queues), receives a trace for every conversation turn. Each trace holds the model generations with their token counts and latency, and each tool call with its inputs, outputs and duration, grouped by conversation and tagged with the response depth. The traces serve three purposes: they are the provenance of every number in an answer, since each number can be followed back to the tool call that returned it; they are the material of the live regression (Section~\ref{sec:verification}); and they give the cost and latency of the system (Section~\ref{sec:discussion}). Self-hosting keeps prompts, data and answers inside the project's cloud account.
+The fourth capability is not a tool but a record. A self-hosted Langfuse~\citep{langfuse} stack, deployed with its own infrastructure code on the same container platform (web and worker services, ClickHouse for traces, Postgres for metadata, Redis for queues), receives a trace for every conversation turn. Each trace holds the model generations with their token counts and latency, and each tool call with its inputs, outputs and duration, grouped by conversation and tagged with the response depth. The traces serve three purposes: they are the provenance of every number in an answer, since each number can be followed back to the tool call that returned it; they are the material of the live regression (Section~\ref{sec:verification}); and they give the cost and latency of the system (Section~\ref{sec:discussion}). Self-hosting keeps prompts, data and answers inside the project's cloud account.
 
 \begin{figure}[!htbp]
 \centering
@@ -148,7 +127,7 @@ The agent follows an interpretation sequence (Fig.~\ref{fig:system}, bottom) rat
 
 \subsection{Tool services}
 
-\paragraph{Literature.} The corpus holds 1,652 documents on SIP, complex conductivity, remediation and related topics (Fig.~\ref{fig:corpus}). Three tools search it: BM25 keyword search, neural search with 1024-dimensional Titan text embeddings, and a hybrid ($0.3\times$BM25 $+$ $0.7\times$neural, min--max normalized). Results are citable chunks of text, figures and tables with title, authors, DOI and page. Retrieval never supplies a number to an answer.
+The corpus holds 1,652 documents on SIP, complex conductivity, remediation and related topics (Fig.~\ref{fig:corpus}). Three tools search it: BM25 keyword search, neural search with 1024-dimensional Titan text embeddings, and a hybrid ($0.3\times$BM25 $+$ $0.7\times$neural, min--max normalized). Results are citable chunks of text, figures and tables with title, authors, DOI and page. Retrieval never supplies a number to an answer.
 
 \begin{figure}[!htbp]
 \centering
@@ -157,7 +136,7 @@ The agent follows an interpretation sequence (Fig.~\ref{fig:system}, bottom) rat
 \label{fig:corpus}
 \end{figure}
 
-\paragraph{Characterization.} Figure~\ref{fig:char} shows the characterization tools on the case-study data. A linear Kramers--Kronig test~\citep{boukamp1995} checks every sweep before anything is fitted (Fig.~\ref{fig:char}a,b). Cole--Cole models are fitted with the number of terms selected by the Bayesian information criterion and the runner-up reported when close (c). The $\sigq$ spectrum is fitted with one or two terms, and the tool reports whether $\tau$ is resolved, that is, whether its peak lies inside the measured band with a bounded error (d, e). Repeatability is computed from repeated sweeps and compared with the within-fit error (f): for the bottom pair of the case study, the within-fit error of the change is about four times the between-sweep scatter, so fitting errors alone would misstate what the data can resolve.
+Figure~\ref{fig:char} shows the characterization tools on the case-study data. A linear Kramers--Kronig test~\citep{boukamp1995} checks every sweep before anything is fitted (Fig.~\ref{fig:char}a,b). Cole--Cole models are fitted with the number of terms selected by the Bayesian information criterion and the runner-up reported when close (c). The $\sigq$ spectrum is fitted with one or two terms, and the tool reports whether $\tau$ is resolved, that is, whether its peak lies inside the measured band with a bounded error (d, e). Repeatability is computed from repeated sweeps and compared with the within-fit error (f): for the bottom pair of the case study, the within-fit error of the change is about four times the between-sweep scatter, so fitting errors alone would misstate what the data can resolve.
 
 \begin{figure}[!htbp]
 \centering
@@ -166,7 +145,7 @@ The agent follows an interpretation sequence (Fig.~\ref{fig:system}, bottom) rat
 \label{fig:char}
 \end{figure}
 
-\paragraph{Modeling.} The modeling tools (Fig.~\ref{fig:model}) cover geochemistry, forward models, calibration, pore fluid, fluid-versus-surface attribution, robustness, inversion and experimental design, and the coupling between column transport and SIP. Pore-fluid conductivity is estimated from bulk conductivity per sweep with a formation factor checked against effluent analyses (a); PHREEQC converts conductivity to an ionic strength using an ion recipe (b). A one-dimensional advection--dispersion model with cation exchange simulates the column (c) and hands the exchange-site state at each electrode (d) to the SIP model. The SIP model is a distribution of Debye relaxations over pore radii, $\tau = r^2/(2D)$, calibrated on a measured reference spectrum (e), and predicts the change spectrum for a given change in fluid and sites; fluid and surface changes leave different spectral signatures (f). A pore-network tool (OpenPNM) solves conduction on a network and tunes it to the measured formation factor (g, h), and relates network pore sizes to the calibrated relaxation-time distribution (i).
+The modeling tools (Fig.~\ref{fig:model}) cover geochemistry, forward models, calibration, pore fluid, fluid-versus-surface attribution, robustness, inversion and experimental design, and the coupling between column transport and SIP. Pore-fluid conductivity is estimated from bulk conductivity per sweep with a formation factor checked against effluent analyses (a); PHREEQC converts conductivity to an ionic strength using an ion recipe (b). A one-dimensional advection--dispersion model with cation exchange simulates the column (c) and hands the exchange-site state at each electrode (d) to the SIP model. The SIP model is a distribution of Debye relaxations over pore radii, $\tau = r^2/(2D)$, calibrated on a measured reference spectrum (e), and predicts the change spectrum for a given change in fluid and sites; fluid and surface changes leave different spectral signatures (f). A pore-network tool (OpenPNM) solves conduction on a network and tunes it to the measured formation factor (g, h), and relates network pore sizes to the calibrated relaxation-time distribution (i).
 
 \begin{figure}[!htbp]
 \centering
@@ -190,15 +169,15 @@ Figure~\ref{fig:ui} shows the interface: the welcome page with the choice of res
 \section{Verification}
 \label{sec:verification}
 
-\paragraph{Unit and contract tests.} The five code bases---characterization, modeling, literature, ETL and the agent---carry 583 test functions (121, 295, 5, 44 and 118). Tests assert values, not only that a result exists, and include missing columns, invalid inputs and inputs that must be refused. LLM responses are mocked in unit tests.
+The five code bases---characterization, modeling, literature, ETL and the agent---carry 583 test functions (121, 295, 5, 44 and 118). Tests assert values, not only that a result exists, and include missing columns, invalid inputs and inputs that must be refused. LLM responses are mocked in unit tests.
 
-\paragraph{Mutation tests.} A test that passes against both the correct code and a defective version proves nothing. A mutation script reintroduces 131 defects, each removing one guardrail or reverting one fix (for example dropping a QC flag, re-enabling a silent default, or swapping a geometric factor for its reciprocal), runs the test file that should notice, requires a failure, and restores the source byte for byte.
+A test that passes against both the correct code and a defective version proves nothing. A mutation script reintroduces 131 defects, each removing one guardrail or reverting one fix (for example dropping a QC flag, re-enabling a silent default, or swapping a geometric factor for its reciprocal), runs the test file that should notice, requires a failure, and restores the source byte for byte.
 
-\paragraph{Synthetic column with known truth.} A synthetic column with four scenarios---fluid change only, surface change only, both, and neither---checks that the interpretation sequence returns the right verdict in each. Two defects in the attribution logic were found only this way: each produced plausible but wrong verdicts on realistic data, which no review of the answers would have caught (Supplement).
+A synthetic column with four scenarios---fluid change only, surface change only, both, and neither---checks that the interpretation sequence returns the right verdict in each. Two defects in the attribution logic were found only this way: each produced plausible but wrong verdicts on realistic data, which no review of the answers would have caught (Supplement).
 
-\paragraph{Live regression on the deployed agent.} Using the Langfuse traces, real conversations are replayed against the deployment and scored on structured content: which tools were called, with which inputs, and what they returned. A probe exercises each deployed tool.
+Using the Langfuse traces, real conversations are replayed against the deployment and scored on structured content: which tools were called, with which inputs, and what they returned. A probe exercises each deployed tool.
 
-\paragraph{Acceptance rule.} A change to retrieval or modeling is accepted only if it improves a held-out evaluation---retrieval evaluation set, SIP fitting benchmark, PHREEQC benchmark and workflow regression---not because one live answer looks better.
+A change to retrieval or modeling is accepted only if it improves a held-out evaluation---retrieval evaluation set, SIP fitting benchmark, PHREEQC benchmark and workflow regression---not because one live answer looks better.
 
 % =====================================================================
 \section{Case study: comparison with an independent published model}
@@ -221,9 +200,9 @@ The data were converted to the system's standard format with no special adapter:
 
 Table~\ref{tab:models} compares the models.
 
-\textbf{The published model}~\citep{strobel2025} is a Bayesian reactive-transport model with cation exchange, coupled to SIP at 1~Hz by $\dsigq = a\,c_\mathrm{tracer} + p\,s_\mathrm{Zn}$, with $c_\mathrm{tracer}$ the tracer concentration and $s_\mathrm{Zn}$ the sorbed Zn. We use the posterior median as published. Being calibrated at one frequency, it predicts the same change at every frequency. We did not use the paper's model code; its published outputs serve only as the independent reference.
+The published model~\citep{strobel2025} is a Bayesian reactive-transport model with cation exchange, coupled to SIP at 1~Hz by $\dsigq = a\,c_\mathrm{tracer} + p\,s_\mathrm{Zn}$, with $c_\mathrm{tracer}$ the tracer concentration and $s_\mathrm{Zn}$ the sorbed Zn. We use the posterior median as published. Being calibrated at one frequency, it predicts the same change at every frequency. We did not use the paper's model code; its published outputs serve only as the independent reference.
 
-\textbf{The agent's model} is built from the deployed modeling tools. Transport is one-dimensional advection--dispersion with exchange of Me (Ca+Mg) and Zn and a Zn precipitation term, fitted jointly to outflow chemistry and SIP. The electrical model is the pore-scale SIP model of Section~\ref{sec:system}: a lognormal distribution of pore radii, each pore a Debye relaxation with $\tau = r^2/(2D)$ and $D = 1.3\times10^{-9}$~m$^2$\,s$^{-1}$, with amplitude $\propto 3\Sigma_s/(\sigma_w r)$ (so the spectrum weights pores by $1/r$), calibrated on each pair's pre-injection spectrum. During the experiment, surface conductance $\Sigma_s$ scales with ionic strength as $I^{b}$ and with the Zn share of the exchange sites through a factor $(1+\kappa\,\theta_\mathrm{Zn})$; relaxation times shorten with pore-water salinity (one exponent $q$ per pair) and with Zn on the sites (exponent $\lambda$), and follow the fluid with a fitted lag. Effluent conductivity is converted to ionic strength with PHREEQC and a meter factor of 1.357, obtained from four pre-injection samples and checked against the full ion analyses.
+The agent's model is built from the deployed modeling tools. Transport is one-dimensional advection--dispersion with exchange of Me (Ca+Mg) and Zn and a Zn precipitation term, fitted jointly to outflow chemistry and SIP. The electrical model is the pore-scale SIP model of Section~\ref{sec:system}: a lognormal distribution of pore radii, each pore a Debye relaxation with $\tau = r^2/(2D)$ and $D = 1.3\times10^{-9}$~m$^2$\,s$^{-1}$, with amplitude $\propto 3\Sigma_s/(\sigma_w r)$ (so the spectrum weights pores by $1/r$), calibrated on each pair's pre-injection spectrum. During the experiment, surface conductance $\Sigma_s$ scales with ionic strength as $I^{b}$ and with the Zn share of the exchange sites through a factor $(1+\kappa\,\theta_\mathrm{Zn})$; relaxation times shorten with pore-water salinity (one exponent $q$ per pair) and with Zn on the sites (exponent $\lambda$), and follow the fluid with a fitted lag. Effluent conductivity is converted to ionic strength with PHREEQC and a meter factor of 1.357, obtained from four pre-injection samples and checked against the full ion analyses.
 
 \begin{table}[!htbp]
 \centering
@@ -245,17 +224,12 @@ Electrical parameters & $a$, $p$ & $\kappa$, $b$ and $q$ per pair, $\lambda$, la
 
 \subsection{Protocol}
 
-The agent was given the experimental conditions and the measured column properties, never the paper's posterior or parameter values. The joint fit used six frequencies (0.1, 0.316, 1, 3.16, 10 and 31.6~Hz) of all three pairs and the ZnBr$_2$ outflow chemistry. Three kinds of data were held out:
-\begin{enumerate}
-\item the other frequencies up to 50~Hz (5~Hz for the bottom pair);
-\item the flush window 48--62~h, in a separate fit that excluded it;
-\item the NaBr and CaBr$_2$ experiments on the same column, predicted with the column parameters from the ZnBr$_2$ fit and only the species-specific exchange constants refitted.
-\end{enumerate}
+The agent was given the experimental conditions and the measured column properties, never the paper's posterior or parameter values. The joint fit used six frequencies (0.1, 0.316, 1, 3.16, 10 and 31.6~Hz) of all three pairs and the ZnBr$_2$ outflow chemistry. Three kinds of data were held out: the remaining frequencies up to 50~Hz (5~Hz for the bottom pair); the flush window from 48 to 62~h, through a separate fit that excluded it; and the NaBr and CaBr$_2$ experiments on the same column, which were predicted with the column parameters from the ZnBr$_2$ fit, refitting only the species-specific exchange constants.
 Frequencies above 50~Hz (top, mid) and above 5~Hz (bottom), where the spectra fail the quality checks, are logged as QC exclusions for all models. The change $\dsigq$ is taken relative to the mean of the pre-injection sweeps. The paper's choice of 1~Hz was inferred from its data and code. Two starting points reach the same optimum.
 
 \subsection{Results}
 
-\paragraph{Through time.} Figure~\ref{fig:time} shows $\dsigq$ at three frequencies for each pair. The agent's model follows the rise at the Zn front, the plateau, and the drop at the flush; its RMSE is lower than or equal to the published model's in 7 of 9 panels. The published model is close at 1~Hz, where it was calibrated, and for the bottom pair at 0.1 and 1~Hz, where it is lower by 0.01~$\mu$S\,cm$^{-1}$. Away from 1~Hz its frequency-independent prediction overshoots at 0.1~Hz and undershoots at 10~Hz.
+Figure~\ref{fig:time} shows $\dsigq$ at three frequencies for each pair. The agent's model follows the rise at the Zn front, the plateau, and the drop at the flush; its RMSE is lower than or equal to the published model's in 7 of 9 panels. The published model is close at 1~Hz, where it was calibrated, and for the bottom pair at 0.1 and 1~Hz, where it is lower by 0.01~$\mu$S\,cm$^{-1}$. Away from 1~Hz its frequency-independent prediction overshoots at 0.1~Hz and undershoots at 10~Hz.
 
 \begin{figure}[!htbp]
 \centering
@@ -264,7 +238,7 @@ Frequencies above 50~Hz (top, mid) and above 5~Hz (bottom), where the spectra fa
 \label{fig:time}
 \end{figure}
 
-\paragraph{Across frequency.} Figure~\ref{fig:spectra} shows the change spectra at the Zn front (10~h), on the plateau (30~h) and after the flush (80~h). The measured change rises with frequency during injection and turns negative after the flush. The agent's model reproduces this shape; the published model, by construction, predicts a flat line. The agent's RMSE is lower or equal in all nine panels (the bottom pair at 80~h ties at 0.04~$\mu$S\,cm$^{-1}$).
+Figure~\ref{fig:spectra} shows the change spectra at the Zn front (10~h), on the plateau (30~h) and after the flush (80~h). The measured change rises with frequency during injection and turns negative after the flush. The agent's model reproduces this shape; the published model, by construction, predicts a flat line. The agent's RMSE is lower or equal in all nine panels (the bottom pair at 80~h ties at 0.04~$\mu$S\,cm$^{-1}$).
 
 \begin{figure}[!htbp]
 \centering
@@ -273,7 +247,7 @@ Frequencies above 50~Hz (top, mid) and above 5~Hz (bottom), where the spectra fa
 \label{fig:spectra}
 \end{figure}
 
-\paragraph{Held-out evidence.} Table~\ref{tab:results} summarizes the comparison and Fig.~\ref{fig:eval} the held-out tests. Over the QC band the agent's RMSE is 0.076, 0.086 and 0.117~$\mu$S\,cm$^{-1}$ for top, mid and bottom against 0.213, 0.236 and 0.149 for the published model. On the frequencies not used in the fit the agent's RMSE is the same to within 0.001, so the fit does not rely on the fitted frequencies (Fig.~\ref{fig:eval}a). In the flush window, which the agent's held-out fit never saw, its RMSE is 0.130, 0.205 and 0.234 against 0.207, 0.289 and 0.248 for the published model, which was fitted on all times (b). For the outflow of the ZnBr$_2$ experiment the agent's transport model has RMSE 0.92~mmol\,L$^{-1}$ for Br$^-$ and 0.44 for Ca$^{2+}$+Mg$^{2+}$, against 1.15 and 0.62 for the published model (Fig.~\ref{fig:setup}d). Predicting the NaBr and CaBr$_2$ experiments from the ZnBr$_2$ column parameters, the agent's errors are lower than those of the published model, which was fitted to those data, for five of six ions; the exception is Br$^-$ in CaBr$_2$ (0.95 against 0.77~mmol\,L$^{-1}$) (c).
+Table~\ref{tab:results} summarizes the comparison and Fig.~\ref{fig:eval} the held-out tests. Over the QC band the agent's RMSE is 0.076, 0.086 and 0.117~$\mu$S\,cm$^{-1}$ for top, mid and bottom against 0.213, 0.236 and 0.149 for the published model. On the frequencies not used in the fit the agent's RMSE is the same to within 0.001, so the fit does not rely on the fitted frequencies (Fig.~\ref{fig:eval}a). In the flush window, which the agent's held-out fit never saw, its RMSE is 0.130, 0.205 and 0.234 against 0.207, 0.289 and 0.248 for the published model, which was fitted on all times (b). For the outflow of the ZnBr$_2$ experiment the agent's transport model has RMSE 0.92~mmol\,L$^{-1}$ for Br$^-$ and 0.44 for Ca$^{2+}$+Mg$^{2+}$, against 1.15 and 0.62 for the published model (Fig.~\ref{fig:setup}d). Predicting the NaBr and CaBr$_2$ experiments from the ZnBr$_2$ column parameters, the agent's errors are lower than those of the published model, which was fitted to those data, for five of six ions; the exception is Br$^-$ in CaBr$_2$ (0.95 against 0.77~mmol\,L$^{-1}$) (c).
 
 \begin{table}[!htbp]
 \centering
@@ -303,15 +277,15 @@ CaBr$_2$ (agent predicted, paper fitted): Ca$^{2+}$ / Mg$^{2+}$ / Br$^-$ & \text
 
 \subsection{Analysis}
 
-\paragraph{What the agent's model says.} In the fitted model the spectral change comes from two effects: salinity shortening the relaxation times and changing surface conductance, and the composition of the exchange sites. Zn on the sites lowers surface conductance ($\kappa = -0.29$) and shortens relaxation times further ($\lambda = -0.40$). Relaxation times follow the fluid with a lag of about 3~h (2.8~h in the fit to all data, 4.5~h with the flush window held out). The salinity exponent of $\tau$ differs between pairs: 1.69 and 1.78 for top and mid, 0.55 for the bottom pair. It is fitted, not predicted, and points to a property of each electrode volume. The calibrated relaxation-time distribution peaks at $10^{-1.2}$~s with half of its $\sigq$ weight inside the measured band (Fig.~\ref{fig:model}i).
+In the fitted model the spectral change comes from two effects: salinity shortening the relaxation times and changing surface conductance, and the composition of the exchange sites. Zn on the sites lowers surface conductance ($\kappa = -0.29$) and shortens relaxation times further ($\lambda = -0.40$). Relaxation times follow the fluid with a lag of about 3~h (2.8~h in the fit to all data, 4.5~h with the flush window held out). The salinity exponent of $\tau$ differs between pairs: 1.69 and 1.78 for top and mid, 0.55 for the bottom pair. It is fitted, not predicted, and points to a property of each electrode volume. The calibrated relaxation-time distribution peaks at $10^{-1.2}$~s with half of its $\sigq$ weight inside the measured band (Fig.~\ref{fig:model}i).
 
-\paragraph{Where both models fail.} Neither model captures the transient at the start of the flush, when $\dsigq$ spikes for a few hours (Fig.~\ref{fig:time}); both have their largest errors there. Neither reproduces the bottom pair's spectral shape, flat between 0.1 and 1~Hz and rising above (Fig.~\ref{fig:spectra}). The calibrated reference spectra themselves leave a structural misfit of 0.08--0.10~$\mu$S\,cm$^{-1}$, three to four times the measurement error: a lognormal pore-size distribution with $\tau = r^2/(2D)$ cannot match the flat low-frequency part of the pre-injection spectra. Two alternatives were tested under the acceptance rule: a Cole--Cole-shaped distribution made the held-out cost worse and was rejected, and fitting the distribution jointly with the transport changed the held-out errors by 2\% or less, so the simpler calibration was kept.
+Neither model captures the transient at the start of the flush, when $\dsigq$ spikes for a few hours (Fig.~\ref{fig:time}); both have their largest errors there. Neither reproduces the bottom pair's spectral shape, flat between 0.1 and 1~Hz and rising above (Fig.~\ref{fig:spectra}). The calibrated reference spectra themselves leave a structural misfit of 0.08--0.10~$\mu$S\,cm$^{-1}$, three to four times the measurement error: a lognormal pore-size distribution with $\tau = r^2/(2D)$ cannot match the flat low-frequency part of the pre-injection spectra. Two alternatives were tested under the acceptance rule: a Cole--Cole-shaped distribution made the held-out cost worse and was rejected, and fitting the distribution jointly with the transport changed the held-out errors by 2\% or less, so the simpler calibration was kept.
 
-\paragraph{Identifiability.} The Zn exchange constant $k_{d,\mathrm{Zn}}$ sits at its bound, and the Me exchange constant is poorly constrained; these parameters should not be interpreted. The exchange-site interpretation is conditional on the transport model.
+The Zn exchange constant $k_{d,\mathrm{Zn}}$ sits at its bound, and the Me exchange constant is poorly constrained; these parameters should not be interpreted. The exchange-site interpretation is conditional on the transport model.
 
-\paragraph{What can and cannot be claimed.} The comparison does not identify a mineral or a sorption mechanism; SIP alone cannot do that, and no solid-phase data were used. It is one experiment on one column, and the agent's model has more electrical parameters than the published one (Table~\ref{tab:models}). What the held-out tests do support is narrower: a model that uses the full spectrum and an explicit fluid state predicts frequencies, a time window and companion experiments that it was not fitted to, and does so better than a single-frequency linear proxy calibrated on more data. For the question Strobel et al.\ asked, this suggests that SIP does carry information about the exchange-site state, but reading it requires the whole spectrum and a model of the pore fluid.
+The comparison does not identify a mineral or a sorption mechanism; SIP alone cannot do that, and no solid-phase data were used. It is one experiment on one column, and the agent's model has more electrical parameters than the published one (Table~\ref{tab:models}). What the held-out tests do support is narrower: a model that uses the full spectrum and an explicit fluid state predicts frequencies, a time window and companion experiments that it was not fitted to, and does so better than a single-frequency linear proxy calibrated on more data. For the question Strobel et al.\ asked, this suggests that SIP does carry information about the exchange-site state, but reading it requires the whole spectrum and a model of the pore fluid.
 
-\paragraph{How the case was run.} The case used the modeling service's tool functions, but the joint fits were run as scripts calling those functions, not through conversations with the deployed agent: the column--SIP coupling tools are not yet deployed. Registering them and running the case end to end through the agent is the next step.
+The case used the modeling service's tool functions, but the joint fits were run as scripts calling those functions, not through conversations with the deployed agent: the column--SIP coupling tools are not yet deployed. Registering them and running the case end to end through the agent is the next step.
 
 % =====================================================================
 \section{Discussion}
