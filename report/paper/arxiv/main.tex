@@ -173,7 +173,7 @@ The five code bases---characterization, modeling, literature, ETL and the agent-
 
 A test that passes against both the correct code and a defective version proves nothing. A mutation script reintroduces 131 defects, each removing one guardrail or reverting one fix (for example dropping a QC flag, re-enabling a silent default, or swapping a geometric factor for its reciprocal), runs the test file that should notice, requires a failure, and restores the source byte for byte.
 
-A synthetic column with four scenarios---fluid change only, surface change only, both, and neither---checks that the interpretation sequence returns the right verdict in each. Two defects in the attribution logic were found only this way: each produced plausible but wrong verdicts on realistic data, which no review of the answers would have caught (Supplement).
+A synthetic column with four scenarios---fluid change only, surface change only, both, and neither---checks that the interpretation sequence returns the right verdict in each. Two defects in the attribution logic were found only this way: each produced plausible but wrong verdicts on realistic data, which no review of the answers would have caught. The scenarios, the expected verdicts and the agent's answers are in the code repository (\texttt{report/synthetic}; see Code and data availability).
 
 Using the Langfuse traces, real conversations are replayed against the deployment and scored on structured content: which tools were called, with which inputs, and what they returned. A probe exercises each deployed tool.
 
